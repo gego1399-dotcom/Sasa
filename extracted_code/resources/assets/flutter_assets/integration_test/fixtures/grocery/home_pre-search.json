@@ -1,0 +1,614 @@
+{
+    "highlighted_vendors": {
+        "config": "grocery-big-brands",
+        "experiments": null,
+        "request_id": "9b23fc5ca751d2456293bc534d4ba19d",
+        "swimlanes": [
+            {
+                "background_color": "",
+                "background_image": "",
+                "foreground_image": "",
+                "has_fof_vendor": false,
+                "hero_image_url": "",
+                "layout": "Horizontal",
+                "position": 0,
+                "slug": "AE - Top vendors (popular stores)",
+                "sort_order": "",
+                "strategy": {
+                    "custom_strategy": "big_brands_near_you",
+                    "recommendation_strategy": "76a38e3e-f807-4179-8c9c-bbe0bcd0fefb",
+                    "request_id": "9b23fc5ca751d2456293bc534d4ba19d",
+                    "sorting_strategy": "DarkStoreFirst"
+                },
+                "sub_headline": "",
+                "title": "Big brands near you",
+                "vendors": [
+                    {
+                        "avd": "15-25 mins",
+                        "bid": 600398,
+                        "css": "Grocery, Convenience Store, Supermarket",
+                        "cus": [
+                            {
+                                "id": 392,
+                                "na": "Grocery",
+                                "sl": "grocery"
+                            },
+                            {
+                                "id": 943,
+                                "na": "Convenience Store",
+                                "sl": "convenience-store"
+                            },
+                            {
+                                "id": 947,
+                                "na": "Supermarket",
+                                "sl": "supermarket"
+                            }
+                        ],
+                        "dch": 6.99,
+                        "dtim": 20,
+                        "dtxt": "60% off select items",
+                        "explanation": "legacy-dynamic-ranking",
+                        "ftgs": [],
+                        "gid": 0,
+                        "gtl": "https://images.deliveryhero.io/image/talabat/restaurants/Header638659630985063292.jpg",
+                        "hsp": false,
+                        "id": 25065,
+                        "ida": true,
+                        "ipa": false,
+                        "isEnrolledInStampCard": false,
+                        "isTalabatPro": true,
+                        "is_fast_delivery": true,
+                        "is_tstar": false,
+                        "isds": true,
+                        "isfof": false,
+                        "ismgrtd": false,
+                        "isn": false,
+                        "iss": false,
+                        "itg": true,
+                        "lg": "https://images.deliveryhero.io/image/talabat/restaurants/Small_logo638731419411192097.jpg",
+                        "mentyp": 2,
+                        "mna": 20,
+                        "mofs": 0,
+                        "na": "talabat mart",
+                        "otxt": "60% off select items",
+                        "pickupDistance": "100km",
+                        "prtg": 0,
+                        "ptxt": "",
+                        "rat": 5,
+                        "reliability": null,
+                        "requiredStamps": 0,
+                        "rgrl": false,
+                        "rtxt": "Awesome",
+                        "spd": {
+                            "cat": "",
+                            "token": "",
+                            "type": ""
+                        },
+                        "st": "0",
+                        "stampVoucherDiscount": 0,
+                        "stampsCollected": 0,
+                        "stampsProgress": 0,
+                        "stt": 0,
+                        "time_estimation": "15-25 mins",
+                        "trts": "1000",
+                        "verticalType": 1,
+                        "verticals": [
+                            1
+                        ]
+                    },
+                    {
+                        "avd": "20-40 mins",
+                        "bid": 656896,
+                        "css": "Grocery, Hypermarket, Supermarket",
+                        "cus": [
+                            {
+                                "id": 392,
+                                "na": "Grocery",
+                                "sl": "grocery"
+                            },
+                            {
+                                "id": 945,
+                                "na": "Hypermarket",
+                                "sl": "hypermarket"
+                            },
+                            {
+                                "id": 947,
+                                "na": "Supermarket",
+                                "sl": "supermarket"
+                            }
+                        ],
+                        "dch": 6.9,
+                        "dtim": 30,
+                        "dtxt": "50% off select items",
+                        "explanation": "legacy-dynamic-ranking",
+                        "ftgs": [],
+                        "gid": 0,
+                        "gtl": "https://images.deliveryhero.io/image/talabat/restaurants/cover_(3)_637676524878866191.jpg",
+                        "hsp": false,
+                        "id": 634298,
+                        "ida": true,
+                        "ipa": false,
+                        "isEnrolledInStampCard": false,
+                        "isTalabatPro": true,
+                        "is_tstar": false,
+                        "isds": false,
+                        "isfof": false,
+                        "ismgrtd": true,
+                        "isn": false,
+                        "iss": true,
+                        "itg": true,
+                        "lg": "https://images.deliveryhero.io/image/talabat/restaurants/Viva_logo638422842474358539.png",
+                        "mentyp": 1,
+                        "mna": 30,
+                        "mofs": 0,
+                        "na": "Viva Supermarket",
+                        "otxt": "50% off select items",
+                        "pickupDistance": "100km",
+                        "prtg": 0,
+                        "ptxt": "",
+                        "rat": 4.5,
+                        "reliability": null,
+                        "requiredStamps": 0,
+                        "rgrl": false,
+                        "rtxt": "Very good",
+                        "spd": {
+                            "cat": "organic_placements",
+                            "token": "HHBFHscy7Z/x+scsW9wkEqegvzdN/WxHIBtYPvyJUag6r1YgnjYszpB1BcRMEYDQupeHtgfzVZ6M5rQSngvqpYo46bfIUM1kJIrdKWZ37bEaWor2WNQgTwv4HM2tD/X4fwndyD0eIncsYAgKxgQm80J8sgTEKcI8SEsFEu/cbDL8T41rrXIHD4ZxtL/I69mWOLhk3UGuoFlLwsea/4KrNK8xCF9zZrJjpB6t5cvRvUyFSJOHAkDiNElRKqqLnjt6hoIJc2mhNSAtMQk7ZQ==",
+                            "type": "cpc"
+                        },
+                        "st": "0",
+                        "stampVoucherDiscount": 0,
+                        "stampsCollected": 0,
+                        "stampsProgress": 0,
+                        "stt": 0,
+                        "time_estimation": "20-40 mins",
+                        "trts": "1000",
+                        "verticalType": 1,
+                        "verticals": [
+                            1
+                        ]
+                    },
+                    {
+                        "avd": "35-55 mins",
+                        "bid": 704665,
+                        "css": "Grocery, Supermarket",
+                        "cus": [
+                            {
+                                "id": 392,
+                                "na": "Grocery",
+                                "sl": "grocery"
+                            },
+                            {
+                                "id": 947,
+                                "na": "Supermarket",
+                                "sl": "supermarket"
+                            }
+                        ],
+                        "dch": 7.9,
+                        "dtim": 45,
+                        "dtxt": "",
+                        "explanation": "legacy-dynamic-ranking",
+                        "ftgs": [],
+                        "gid": 0,
+                        "gtl": "https://images.deliveryhero.io/image/talabat/restaurants/cover_-_Copy_637489124851793085.jpg",
+                        "hsp": false,
+                        "id": 619472,
+                        "ida": false,
+                        "ipa": false,
+                        "isEnrolledInStampCard": false,
+                        "isTalabatPro": true,
+                        "is_tstar": false,
+                        "isds": false,
+                        "isfof": false,
+                        "ismgrtd": true,
+                        "isn": false,
+                        "iss": true,
+                        "itg": true,
+                        "lg": "https://images.deliveryhero.io/image/talabat/restaurants/NWM_LOGO_2638170679346432001.jpg",
+                        "mentyp": 2,
+                        "mna": 30,
+                        "mofs": 0,
+                        "na": "New W Mart",
+                        "otxt": "",
+                        "pickupDistance": "100km",
+                        "prtg": 0,
+                        "ptxt": "",
+                        "rat": 4.7,
+                        "reliability": null,
+                        "requiredStamps": 0,
+                        "rgrl": false,
+                        "rtxt": "Awesome",
+                        "spd": {
+                            "cat": "organic_placements",
+                            "token": "drTNPRPEwjxyiAOD7x9a+5QpuweZK2j7GdZGMa3q+Mng6X5V+OT0U0+o3E1ZWC98OBK5TcshBM0PWBfplJ4yN+KXWcx5cgI6RRAB0p1oaT+lackOjqomKN/4szbbti8diGpUtRVKb3MI9y2zfV45Ze73chCI5jmtJyW6q6fPQXJlu9D3SUn+XcL1QcK0LJcDrKmDB9LuE1UawlhY1axwBjQWH6TjLCTKrsaP7QRDOR5BBfbgmhT1NKRU1MB+mwGLTn7zOv8glOOzaBWqVzR/",
+                            "type": "cpc"
+                        },
+                        "st": "0",
+                        "stampVoucherDiscount": 0,
+                        "stampsCollected": 0,
+                        "stampsProgress": 0,
+                        "stt": 0,
+                        "time_estimation": "35-55 mins",
+                        "trts": "1000",
+                        "verticalType": 1,
+                        "verticals": [
+                            1
+                        ]
+                    },
+                    {
+                        "avd": "20-40 mins",
+                        "bid": 665687,
+                        "css": "Grocery, Supermarket",
+                        "cus": [
+                            {
+                                "id": 392,
+                                "na": "Grocery",
+                                "sl": "grocery"
+                            },
+                            {
+                                "id": 947,
+                                "na": "Supermarket",
+                                "sl": "supermarket"
+                            }
+                        ],
+                        "dch": 7.9,
+                        "dtim": 30,
+                        "dtxt": "50% off select items",
+                        "explanation": "legacy-dynamic-ranking",
+                        "ftgs": [],
+                        "gid": 0,
+                        "gtl": "https://images.deliveryhero.io/image/talabat/restaurants/Coverphoto_(2)_(1)_637771503455776028.jpg",
+                        "hsp": false,
+                        "id": 640847,
+                        "ida": true,
+                        "ipa": false,
+                        "isEnrolledInStampCard": false,
+                        "isTalabatPro": true,
+                        "is_tstar": false,
+                        "isds": false,
+                        "isfof": false,
+                        "ismgrtd": true,
+                        "isn": false,
+                        "iss": true,
+                        "itg": true,
+                        "lg": "https://images.deliveryhero.io/image/talabat/restaurants/lifco_image_6380665747345638066574735103384.png",
+                        "mentyp": 1,
+                        "mna": 30,
+                        "mofs": 0,
+                        "na": "Lifco Supermarket",
+                        "otxt": "50% off select items",
+                        "pickupDistance": "100km",
+                        "prtg": 0,
+                        "ptxt": "",
+                        "rat": 4.5,
+                        "reliability": null,
+                        "requiredStamps": 0,
+                        "rgrl": false,
+                        "rtxt": "Very good",
+                        "spd": {
+                            "cat": "organic_placements",
+                            "token": "WL3VyKk3oWAFwHkV/Pa4mEj2Vhjr2cQqmKHDEniiq+OeEaj+OpkdVKolCeOfp5MPf51ZmV2RTJe/GERPSCK6WRNbN2QztPdbmYwmLq3c5Vs/gYvVfC5Tb+eWH+UTHkzs+lib7vDXqO18+zcBtEXnhI8kN7HQCupNNU9vx726b0cVo00dYgnUSR4m2l/S7ML2yziG02Vfdm1rAfzTiEAox40d+Q2DjRCTTJScrQ+5lLn7s5owTCnXlo9ju/zSqZyHifCteADJohPsbbEYkmcv",
+                            "type": "cpc"
+                        },
+                        "st": "0",
+                        "stampVoucherDiscount": 0,
+                        "stampsCollected": 0,
+                        "stampsProgress": 0,
+                        "stt": 0,
+                        "time_estimation": "20-40 mins",
+                        "trts": "1000",
+                        "verticalType": 1,
+                        "verticals": [
+                            1
+                        ]
+                    },
+                    {
+                        "avd": "25-45 mins",
+                        "bid": 641002,
+                        "css": "Grocery, Supermarket",
+                        "cus": [
+                            {
+                                "id": 392,
+                                "na": "Grocery",
+                                "sl": "grocery"
+                            },
+                            {
+                                "id": 947,
+                                "na": "Supermarket",
+                                "sl": "supermarket"
+                            }
+                        ],
+                        "dch": 7.9,
+                        "dtim": 35,
+                        "dtxt": "50% off select items",
+                        "explanation": "legacy-dynamic-ranking",
+                        "ftgs": [],
+                        "gid": 0,
+                        "gtl": "https://images.deliveryhero.io/image/talabat/restaurants/COVER_637551110096662460.jpg",
+                        "hsp": false,
+                        "id": 625588,
+                        "ida": true,
+                        "ipa": false,
+                        "isEnrolledInStampCard": false,
+                        "isTalabatPro": true,
+                        "is_tstar": false,
+                        "isds": false,
+                        "isfof": false,
+                        "ismgrtd": true,
+                        "isn": false,
+                        "iss": true,
+                        "itg": true,
+                        "lg": "https://images.deliveryhero.io/image/talabat/restaurants/Al_Maya_Final_Logo638378738039213150.png",
+                        "mentyp": 1,
+                        "mna": 30,
+                        "mofs": 0,
+                        "na": "Al Maya Supermarket ",
+                        "otxt": "50% off select items",
+                        "pickupDistance": "100km",
+                        "prtg": 0,
+                        "ptxt": "",
+                        "rat": 4.6,
+                        "reliability": null,
+                        "requiredStamps": 0,
+                        "rgrl": false,
+                        "rtxt": "Awesome",
+                        "spd": {
+                            "cat": "organic_placements",
+                            "token": "+5g3h+E5qoq6SPGPogXPznYgpLcUN9S5SWpZFAFZ86e18hue2Iaj02VfmLgaE18qPSmlodvB6idaTva1qZGSH+y1P7SIkQwMIC3gfzuRnyOFNtn/GLHa4fI1Ym5Yf8a7Wi2KmaZj2ZfHHHXuuM5qAMp4+BJmbqMoENoQVU7gBk59cnDZeiDei1oT8xmGgVzOiAwgVSAj2jGZJwQCqTALREWYEpSOUYvwFRFXAvGWGlCbRC9pylNXgzNaJnwP78EA2UMOvB5MA+sdGBX98UA=",
+                            "type": "cpc"
+                        },
+                        "st": "0",
+                        "stampVoucherDiscount": 0,
+                        "stampsCollected": 0,
+                        "stampsProgress": 0,
+                        "stt": 0,
+                        "time_estimation": "25-45 mins",
+                        "trts": "1000",
+                        "verticalType": 1,
+                        "verticals": [
+                            1
+                        ]
+                    },
+                    {
+                        "avd": "15-35 mins",
+                        "bid": 35279,
+                        "css": "Grocery, Convenience Store, Supermarket",
+                        "cus": [
+                            {
+                                "id": 392,
+                                "na": "Grocery",
+                                "sl": "grocery"
+                            },
+                            {
+                                "id": 943,
+                                "na": "Convenience Store",
+                                "sl": "convenience-store"
+                            },
+                            {
+                                "id": 947,
+                                "na": "Supermarket",
+                                "sl": "supermarket"
+                            }
+                        ],
+                        "dch": 5.5,
+                        "dtim": 25,
+                        "dtxt": "",
+                        "explanation": "legacy-dynamic-ranking",
+                        "ftgs": [],
+                        "gid": 0,
+                        "gtl": "https://images.deliveryhero.io/image/talabat/restaurants/resized-image-Promo__637459053561825016.png",
+                        "hsp": false,
+                        "id": 20009,
+                        "ida": false,
+                        "ipa": false,
+                        "isEnrolledInStampCard": false,
+                        "isTalabatPro": true,
+                        "is_fast_delivery": true,
+                        "is_tstar": false,
+                        "isds": false,
+                        "isfof": false,
+                        "ismgrtd": true,
+                        "isn": false,
+                        "iss": false,
+                        "itg": true,
+                        "lg": "https://images.deliveryhero.io/image/talabat/restaurants/logo_637458958434414900.jpg",
+                        "mentyp": 2,
+                        "mna": 30,
+                        "mofs": 0,
+                        "na": "Emarat",
+                        "otxt": "",
+                        "pickupDistance": "100km",
+                        "prtg": 0,
+                        "ptxt": "",
+                        "rat": 4.6,
+                        "reliability": null,
+                        "requiredStamps": 0,
+                        "rgrl": false,
+                        "rtxt": "Awesome",
+                        "spd": {
+                            "cat": "",
+                            "token": "",
+                            "type": ""
+                        },
+                        "st": "0",
+                        "stampVoucherDiscount": 0,
+                        "stampsCollected": 0,
+                        "stampsProgress": 0,
+                        "stt": 0,
+                        "time_estimation": "15-35 mins",
+                        "trts": "500",
+                        "verticalType": 1,
+                        "verticals": [
+                            1
+                        ]
+                    },
+                    {
+                        "avd": "45-65 mins",
+                        "bid": 672626,
+                        "css": "Grocery, Supermarket, Spices, Nuts & Dried Fruit",
+                        "cus": [
+                            {
+                                "id": 392,
+                                "na": "Grocery",
+                                "sl": "grocery"
+                            },
+                            {
+                                "id": 947,
+                                "na": "Supermarket",
+                                "sl": "supermarket"
+                            },
+                            {
+                                "id": 955,
+                                "na": "Spices",
+                                "sl": "spices"
+                            },
+                            {
+                                "id": 1023,
+                                "na": "Nuts & Dried Fruit",
+                                "sl": "nuts-dried-fruit"
+                            }
+                        ],
+                        "dch": 8.9,
+                        "dtim": 55,
+                        "dtxt": "",
+                        "explanation": "legacy-dynamic-ranking",
+                        "ftgs": [],
+                        "gid": 0,
+                        "gtl": "https://images.deliveryhero.io/image/talabat/restaurants/cover637830691895270110.jpg",
+                        "hsp": false,
+                        "id": 644724,
+                        "ida": false,
+                        "ipa": false,
+                        "isEnrolledInStampCard": false,
+                        "isTalabatPro": true,
+                        "is_tstar": false,
+                        "isds": false,
+                        "isfof": false,
+                        "ismgrtd": true,
+                        "isn": false,
+                        "iss": false,
+                        "itg": true,
+                        "lg": "https://images.deliveryhero.io/image/talabat/restaurants/WhatsApp_Image_2022-_637907076408196406.jpeg",
+                        "mentyp": 1,
+                        "mna": 30,
+                        "mofs": 0,
+                        "na": "Istanbul Supermarket",
+                        "otxt": "",
+                        "pickupDistance": "100km",
+                        "prtg": 0,
+                        "ptxt": "",
+                        "rat": 4.6,
+                        "reliability": null,
+                        "requiredStamps": 0,
+                        "rgrl": false,
+                        "rtxt": "Awesome",
+                        "spd": {
+                            "cat": "",
+                            "token": "",
+                            "type": ""
+                        },
+                        "st": "0",
+                        "stampVoucherDiscount": 0,
+                        "stampsCollected": 0,
+                        "stampsProgress": 0,
+                        "stt": 0,
+                        "time_estimation": "45-65 mins",
+                        "trts": "1000",
+                        "verticalType": 1,
+                        "verticals": [
+                            1
+                        ]
+                    },
+                    {
+                        "avd": "35-55 mins",
+                        "bid": 603784,
+                        "css": "Grocery, Supermarket",
+                        "cus": [
+                            {
+                                "id": 392,
+                                "na": "Grocery",
+                                "sl": "grocery"
+                            },
+                            {
+                                "id": 947,
+                                "na": "Supermarket",
+                                "sl": "supermarket"
+                            }
+                        ],
+                        "dch": 7.9,
+                        "dtim": 45,
+                        "dtxt": "50% off select items",
+                        "explanation": "legacy-dynamic-ranking",
+                        "ftgs": [],
+                        "gid": 0,
+                        "gtl": "https://images.deliveryhero.io/image/talabat/restaurants/cover_637317162667553679.jpg",
+                        "hsp": false,
+                        "id": 601645,
+                        "ida": true,
+                        "ipa": false,
+                        "isEnrolledInStampCard": false,
+                        "isTalabatPro": true,
+                        "is_tstar": false,
+                        "isds": false,
+                        "isfof": false,
+                        "ismgrtd": true,
+                        "isn": false,
+                        "iss": false,
+                        "itg": true,
+                        "lg": "https://images.deliveryhero.io/image/talabat/restaurants/EMCOOP_new_logo-02_637317162653974496.jpg",
+                        "mentyp": 1,
+                        "mna": 30,
+                        "mofs": 0,
+                        "na": "Emirates Co-op",
+                        "otxt": "50% off select items",
+                        "pickupDistance": "100km",
+                        "prtg": 0,
+                        "ptxt": "",
+                        "rat": 4.8,
+                        "reliability": null,
+                        "requiredStamps": 0,
+                        "rgrl": false,
+                        "rtxt": "Awesome",
+                        "spd": {
+                            "cat": "",
+                            "token": "",
+                            "type": ""
+                        },
+                        "st": "0",
+                        "stampVoucherDiscount": 0,
+                        "stampsCollected": 0,
+                        "stampsProgress": 0,
+                        "stt": 0,
+                        "time_estimation": "35-55 mins",
+                        "trts": "1000",
+                        "verticalType": 1,
+                        "verticals": [
+                            1
+                        ]
+                    }
+                ]
+            }
+        ],
+        "user_id": "94f8cfb2-0d3b-48de-8aa9-73160744cb31"
+    },
+    "metadata": {
+        "experiment": {
+            "abTest": false,
+            "explanation": {
+                "kind": "DEFAULT_RULE"
+            },
+            "holdoutsEvaluations": null,
+            "relevantContext": "",
+            "trackInfo": {
+                "flagEnabled": true,
+                "flagType": "abntest",
+                "variationName": "Control"
+            },
+            "variation": "Control"
+        },
+        "features": {
+            "highlighted_swimlane_config": "grocery-big-brands",
+            "ranking_weight_set": "Reliability-v2"
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+  "timestamp": "2025-10-21T14:00:00.0000000+00:00",
+  "result": [
+    {
+      "id": 4,
+      "code": "AE",
+      "currency": "AED",
+      "currency_symbol": "AED د.إ درهەم ئیماراتی درهەم ئیماراتی",
+      "is_city_in_address": false,
+      "num_of_decimal_places": 2,
+      "status": 0,
+      "sort_order": 0,
+      "is_deleted": false,
+      "name_en": "UAE",
+      "name_ar": "الإمارات",
+      "currency_symbol_en": "AED",
+      "currency_symbol_ar": "د.إ",
+      "flag": "flag-uae.svg",
+      "adjustment": 1,
+      "is_map_enabled": true,
+      "mobile_country_code": "971",
+      "is_vat_enabled": true
+    },
+    {
+      "id": 2,
+      "code": "SA",
+      "currency": "SAR",
+      "currency_symbol": "SR ر.س ریاڵ سعودی ریاڵ سعودی",
+      "is_city_in_address": false,
+      "num_of_decimal_places": 2,
+      "status": 0,
+      "sort_order": 0,
+      "is_deleted": false,
+      "name_en": "KSA",
+      "name_ar": "السعودية",
+      "currency_symbol_en": "SAR",
+      "currency_symbol_ar": "ر.س",
+      "flag": "flag-ksa.svg",
+      "adjustment": 0,
+      "is_map_enabled": true,
+      "mobile_country_code": "966",
+      "is_vat_enabled": true
+    },
+    {
+      "id": 1,
+      "code": "KW",
+      "currency": "KWD",
+      "currency_symbol": "KD د.ك دینار کوەیتی دینار کوەیتی",
+      "is_city_in_address": false,
+      "num_of_decimal_places": 3,
+      "status": 0,
+      "sort_order": 0,
+      "is_deleted": false,
+      "name_en": "Kuwait",
+      "name_ar": "الكويت",
+      "currency_symbol_en": "KWD",
+      "currency_symbol_ar": "د.ك",
+      "flag": "flag-kwt.svg",
+      "adjustment": 0,
+      "is_map_enabled": true,
+      "mobile_country_code": "965",
+      "is_vat_enabled": false
+    }
+  ],
+  "hasserror": false,
+  "error": {
+    "err_code": "",
+    "title": "",
+    "msg": ""
+  }
+}

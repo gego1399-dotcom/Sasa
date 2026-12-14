@@ -1,0 +1,54 @@
+{
+    "template": [
+        {
+            "schema_version": "v2",
+            "id": "footer-aad-cart",
+            "type": "incentives_footer"
+        }
+    ],
+    "content": [
+        {
+            "template_id": "footer-aad-cart",
+            "properties": {
+                "customTitle": [
+                    {
+                        "elementType": "TEXT",
+                        "elementContent": "25% off up to AED 30.00",
+                        "elementStyle": null,
+                        "elementColor": "colorNeutral100",
+                        "elementHeight": null,
+                        "isHighlighted": false
+                    }
+                ],
+                "textColor": "colorNeutral100",
+                "backgroundColor": "colorTertiary100",
+                "leadingIcon": "dsMinSpendCoinsSpotIcon",
+                "progress": null,
+                "trackingMap": {
+                    "incentiveFooterShown": "aad_percentage_mov_capped_cart_nobooster"
+                },
+                "shouldShowAnimation": false,
+                "chip": null
+            },
+            "metadata": {
+                "tracking": {
+                    "on_load_events": [
+                        {
+                            "name": "incentives_footer_load",
+                            "type": "NR_METRIC",
+                            "table_name": "IncentivesFooter"
+                        },
+                        {
+                            "name": "footer_banner.loaded",
+                            "type": "GA",
+                            "attributes": {
+                                "banner_name": "aad_percentage_mov_capped_cart_nobooster",
+                                "banner_state": "cart"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,216 @@
+{
+  "default": 2000,
+  "groups": {
+    "high_end_device_group": {
+      "devices": [
+        "SM-G985F",
+        "SM-G996N"
+      ],
+      "thresholds": {
+        "TTI_home": 726,
+        "appStartToInteractive": 1191,
+        "TTI_restaurantMenu": 700,
+        "TTI_restaurantList": 158,
+        "TTI_cart": 569,
+        "TTI_checkout": 714,
+        "TTI_shopList": 738,
+        "TTI_shopMenu": 71,
+        "TTI_shopCart": 963,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 732,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "iphone_family": {
+      "devices": [
+        "iPhone10,4",
+        "iPhone14,7"
+      ],
+      "thresholds": {
+        "TTI_home": 1185,
+        "appStartToInteractive": 1308,
+        "TTI_restaurantMenu": 900,
+        "TTI_restaurantList": 1000,
+        "TTI_cart": 1000,
+        "TTI_checkout": 1158,
+        "TTI_shopList": 951,
+        "TTI_shopMenu": 1277,
+        "TTI_shopCart": 550,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 524,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_3": {
+      "devices": [
+        "SM-S921U"
+      ],
+      "thresholds": {
+        "TTI_home": 677,
+        "appStartToInteractive": 1150,
+        "TTI_restaurantList": 1000,
+        "TTI_restaurantMenu": 616,
+        "TTI_cart": 579,
+        "TTI_checkout": 686,
+        "TTI_shopList": 694,
+        "TTI_shopMenu": 946,
+        "TTI_shopCart": 720,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 589,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_4": {
+      "devices": [
+        "iPhone13,3"
+      ],
+      "thresholds": {
+        "TTI_home": 687,
+        "appStartToInteractive": 1541,
+        "TTI_restaurantList": 1580,
+        "TTI_restaurantMenu": 753,
+        "TTI_cart": 857,
+        "TTI_checkout": 816,
+        "TTI_shopList": 788,
+        "TTI_shopMenu": 1252,
+        "TTI_shopCart": 900,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 524,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_5": {
+      "devices": [
+        "SM-F721B"
+      ],
+      "thresholds": {
+        "TTI_home": 677,
+        "appStartToInteractive": 1150,
+        "TTI_restaurantMenu": 662,
+        "TTI_restaurantList": 1000,
+        "TTI_cart": 605,
+        "TTI_checkout": 624,
+        "TTI_shopList": 473,
+        "TTI_shopMenu": 894,
+        "TTI_shopCart": 900,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 711,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_6": {
+      "devices": [
+        "CPH2557"
+      ],
+      "thresholds": {
+        "TTI_home": 1188,
+        "appStartToInteractive": 1550,
+        "TTI_restaurantMenu": 867,
+        "TTI_restaurantList": 2000,
+        "TTI_cart": 760,
+        "TTI_checkout": 803,
+        "TTI_shopList": 2000,
+        "TTI_shopMenu": 2000,
+        "TTI_shopCart": 2000,
+        "TTI_pickupList": 2000,
+        "TTI_dineInCheckout": 2000,
+        "TTI_dineInList": 711
+      }
+    },
+    "group_7": {
+      "devices": [
+        "iPhone12,3"
+      ],
+      "thresholds": {
+        "TTI_home": 1135,
+        "appStartToInteractive": 1255
+      }
+    },
+    "group_8": {
+      "devices": [
+        "iPhone15,2"
+      ],
+      "thresholds": {
+        "TTI_home": 1200,
+        "appStartToInteractive": 1500,
+        "TTI_restaurantMenu": 900,
+        "TTI_restaurantList": 1000,
+        "TTI_cart": 1000,
+        "TTI_checkout": 1158,
+        "TTI_shopList": 951,
+        "TTI_shopMenu": 1277,
+        "TTI_shopCart": 550,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 524,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_9": {
+      "devices": [
+        "Redmi 6A"
+      ],
+      "thresholds": {
+        "TTI_home": 2000,
+        "appStartToInteractive": 2000,
+        "TTI_restaurantMenu": 2000,
+        "TTI_restaurantList": 2000,
+        "TTI_cart": 2000,
+        "TTI_checkout": 2000,
+        "TTI_shopList": 2000,
+        "TTI_shopMenu": 2000,
+        "TTI_shopCart": 2000,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 711,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_10": {
+      "devices": [
+        "iPhone10,1"
+      ],
+      "thresholds": {
+        "TTI_home": 1185,
+        "appStartToInteractive": 1308
+      }
+    },
+    "group_11": {
+      "devices": [
+        "iPhone17,1"
+      ],
+      "thresholds": {
+        "TTI_home": 388,
+        "appStartToInteractive": 592,
+        "TTI_restaurantMenu": 893,
+        "TTI_restaurantList": 2000,
+        "TTI_cart": 813,
+        "TTI_checkout": 826,
+        "TTI_shopList": 951,
+        "TTI_shopMenu": 1141,
+        "TTI_shopCart": 616,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 524,
+        "TTI_dineInCheckout": 695
+      }
+    },
+    "group_12": {
+      "devices": [
+        "SM-S918B",
+        "SM-S918U1"
+      ],
+      "thresholds": {
+        "TTI_home": 436,
+        "appStartToInteractive": 2000,
+        "TTI_restaurantMenu": 801,
+        "TTI_restaurantList": 2000,
+        "TTI_cart": 698,
+        "TTI_checkout": 788,
+        "TTI_shopList": 1075,
+        "TTI_shopMenu": 1162,
+        "TTI_shopCart": 586,
+        "TTI_dineInCheckout": 443,
+        "TTI_dineInList": 618,
+        "TTI_pickupList": 2000
+      }
+    }
+  }
+}

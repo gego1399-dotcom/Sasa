@@ -1,0 +1,3278 @@
+{
+    "headline": "Need anything else?",
+    "description": "Check out these items we think you'll love",
+    "items": [
+        {
+            "id": "4bc97342-bcd3-43b6-890f-4e734f02206e",
+            "name": "Bebelac Nutri 7in1 Infant Milk Formula Stage 3 (1-3 Years), 1200g",
+            "description": "Introducing our exciting new launch - the value pack bag in box of 1200g!\n\nCarefully sealed for maximum freshness, the two 600g bags ensure that our high-quality product maintains optimal condition. The dual-bag packaging offers flexibility, allowing you to use the product as needed without compromising its freshness.\n\nThis value pack is tailored to meet the needs of those seeking a larger quantity of our exceptional product, ensuring that you have an ample supply on hand for your convenience.\n\nBebelac Junior 3 Nutri 7in1 Growing Up Milk with its new innovative palm oil-free formula, contains postbiotics 3GL, a structure identical to one of the oligosaccharides found in human milk oligosaccharides. It also contains high-quality milk fat.\n\nThis recipe features a powerful triple-blend of iron, prebiotics, and vitamin C to enhance iron absorption.\n\nIron plays a vital role contributing to brain development. It helps regulate energy levels and promotes positive social behavior.\n\nJust 2 cups* of Bebelac Junior Nutri 7in1 cover 2/3 of your toddler's daily iron needs.\n\nThis new advanced formula is crafted to nurture your child's potential, offering comprehensive support for cognitive development and healthy growth based on our latest discoveries in breastmilk research.\n\nBebelac Junior Nutri 7in1 - building tomorrow, with today's iron!\n\n*Cup size: 250 ML\n\n*Nutricia, over 120 years of expertise in early life nutrition and has been pioneering research to understand your baby s nutritional needs.\n\nShelf Life: This product has a minimum shelf life of 3 months",
+            "global_catalog_id": "4bc97342-bcd3-43b6-890f-4e734f02206e",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 98.25,
+            "packaging_charge": 0,
+            "price": 86.46,
+            "pricing_details": {
+                "original_price": 98.25,
+                "packaging_charge": 0,
+                "price": 86.46,
+                "highlight_style": "strikethrough"
+            },
+            "sku": "923243",
+            "stock_amount": 4,
+            "discount_percentage": 12,
+            "age_limit": 0,
+            "tags": [
+                "babyweek",
+                "babytrans",
+                "media",
+                "babypt",
+                "campaign-5a793b7c-f817-4300-8213-8eae05bbbcaa",
+                "campaign-offer",
+                "campaign-benefit",
+                "campaign-trigger"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/product-information-management/68f22ea9f16d0f6319b0f8cd.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdba2f754b2cdae91f89d4.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdba31754b2cdae91f8b36.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdba32754b2cdae91f8c07.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdba33754b2cdae91f8d6e.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdba35754b2cdae91f8e7a.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdba36754b2cdae91f8f39.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "540",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Non-Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "net_contents_description",
+                    "name": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "kg",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "1320.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "14.40",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "12.40",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "19.80",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "1.20",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "05900852064227",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "923243",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "65cb9ced8326499ba1f869fc",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "6926247",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "98.250000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "true",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "72.0500",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "kg",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "0c09f818-4f6d-4497-ab16-b46894c28297",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.13551888993493214",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "0c09f818-4f6d-4497-ab16-b46894c28297"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|RvqmyKk+gih1g1YEmJ4ZRI5Jo2HMpYiEwercACF6SSFnS3bg0tdxUZ9vClOsIKst4+hVeMKu6bpxciX/iBimbWJq0+p9BEXe/tB0tpMr27jAJnHJkSuUuOcg+N2nrtOhbVtn1HE3liNNsaL8uS/GjvtjuyDfosVNi9bfLhJPPA+wGPOGA/GShhpKPcmNOdc7SN60TNABJSkTpsHtsE1gLkN+N8tgbyxcDxNCUG1BA4ERxERcmphO0Ti9RRJL",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [
+                {
+                    "type": "campaign",
+                    "text": "Save 12%",
+                    "campaign_id": "5a793b7c-f817-4300-8213-8eae05bbbcaa",
+                    "campaign_type": "Strikethrough",
+                    "style": "default"
+                }
+            ],
+            "offer_text": "Save 12%",
+            "net_contents_description": "1.2 kg",
+            "variants": {
+                "group_id": "670358cffce67841c5bf6c7a",
+                "products": [
+                    {
+                        "country_code": "",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68f22ea9f16d0f6319b0f8cd.jpg"
+                    }
+                ]
+            },
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68f22ea9f16d0f6319b0f8cd.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68f22ea9f16d0f6319b0f8cd.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdba2f754b2cdae91f89d4.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdba31754b2cdae91f8b36.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdba32754b2cdae91f8c07.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdba33754b2cdae91f8d6e.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdba35754b2cdae91f8e7a.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdba36754b2cdae91f8f39.jpg"
+                }
+            ],
+            "category_id": "0c09f818-4f6d-4497-ab16-b46894c28297",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "540",
+                "restricted_substance_warning": "",
+                "legalInfo": "Non-Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "kg",
+                "weightValue": "1320.00",
+                "weightUnit": "g",
+                "lengthInCm": "14.40",
+                "widthInCm": "12.40",
+                "heightInCm": "19.80",
+                "numberOfUnits": "1",
+                "contentsValue": "1.20",
+                "pieceBarcodes": "05900852064227",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "923243",
+                "maximumSalesQuantity": "0",
+                "masterCode": "65cb9ced8326499ba1f869fc",
+                "chainProductId": "6926247",
+                "originalPrice": "98.250000",
+                "available": "true",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "72.0500",
+                "baseUnit": "kg",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 12
+        },
+        {
+            "id": "7e745f5a-af5d-4e22-8ea4-fe5f5df9c2ce",
+            "name": "Aptamil Advance Junior Milk Formula Stage 3 (1-3 Years), 800g",
+            "description": "APTAMIL ADVANCE JUNIOR 3 GROWING UP FORMULA MILK FROM 1-3 YEARS \nDiscover Aptamil Advance Junior 3, a next-generation growing up formula milk, carefully designed to support your toddler’s growth from 1 to 3 years. Featuring a unique blend of Nutri Fibers (GOS/FOS), 3GL, Omega-3 (ALA & DHA), and Omega-6 (ARA), this formula provides essential nutrients for your toddler’s development. Aptamil Advance Junior 3 is palm oil-free, ensuring safe and tailored nutrition.\n\nWith its easy-to-prepare formula and thoughtfully designed pack—complete with a Click-to-Close lid, Scoop Leveler, and Scoop Store—Aptamil Advance Junior 3 offers both convenience and precision. Backed by 50 years of advanced research, Aptamil Advance Junior 3 reflects our commitment to supporting early life nutrition.\n\nPREPARING YOUR TODDLER'S FEED \n1. Wash hands and sterilise all utensils. \n2. Boil freshly-run water. \nLeave to cool in kettle for 30 minutes to approximately 40°C. Measure the required amount of water (refer to feeding guide) into a sterilised bottle. Do not use water boiled more than once. \n3. Always use the scoop provided. \nLevel off the powder with the built-in leveller. Do not press extra powder into the scoop. Add the correct measure of powder to the water. Adding too many or too few scoops can be harmful to your toddler. \n4. Cap the bottle and shake immediately. \nShake vertically and vigorously for 10 seconds to dissolve the powder. Remove the seal and replace with a sterilised teat. \n5. Check the temperature. \nCheck the temperature on your wrist before feeding (37°C).\n\nIMPORTANT FEEDING INSTRUCTIONS AND HOW TO STORE \n- Use made-up feeds within one hour. \n- Always discard unfinished feeds. \n- Do not heat feeds in a microwave, as hot spots may occur and cause scalding. \n- Store powder in a cool, dry place (25°C). \n- Do not refrigerate. \n- Use powder within 4 weeks of opening.\n\nEaZypack Opening Instructions \n- To open: Remove the tamper evidence strip on the rim of the pack. Place your hand on the lid and lift it with your thumb to open. \n- There is a handy leveller built into the pack to ensure accurate dosage every time. \n- Store your scoop in the lid so that it is kept safe and secure. \n- Press the hand icon and click the lid securely shut to keep your product fresh.\n\nBREASTFEEDING IS BEST FOR BABIES \nBreastmilk provides the baby with ultimate protection from illness. It is recommended that Aptamil® Advance Junior 3 should be used only on the advice of a doctor and, when needed, in the appropriate way. Failure to follow preparation instructions carefully can be harmful to toddler’s health. Never leave a toddler alone during feeding. Toddlers need to obtain complementary food from an age appropriate to their growth and development needs, which is recommended by the specialist doctor.\n\n* PATENTED TODDLER FORMULA NUTRITIONALLY TAILORED FOR 1-3 YEARS: Aptamil Advance Junior 3 is a patented next generation toddler formula milk that combines our unique Aptamil milk blend of ingredients with our advanced unique process.\n* UNIQUE BLEND OF ESSENTIAL NUTRIENTS: This Aptamil formula includes Nutri Fibers (GOS/FOS) and 3GL, along with Omega-3 (ALA & DHA) and Omega-6 (ARA). This toddler milk is free from palm oil and contains essential nutrients for healthy growth.\n* EASY TO PREPARE TODDLER FORMULA: Our Advance Junior 3 Aptamil milk is easy to prepare : simply follow the 5-step preparation guide on the pack. Our toddler formula milk dissolves easily in water, making it quick and convenient to prepare.\n* CAREFULLY DESIGNED PACK: Aptamil Advance Junior 3 comes in EaZypack featuring a Click-to-Close lid to avoid spills and a Scoop Leveler for precise dosing. With its Scoop Store and its Easy to Stack design, Aptamil Advance 3 is convenient to store.\n* INSPIRED BY 50 YEARS OF ADVANCED RESEARCH: We are dedicated to researching early life nutrition and the role of immuno-nutrition for toddlers. Aptamil 3 Advance was created based on our expertise to nutritionally support the growth of your toddler.\n\nShelf Life: This product has a minimum shelf life of 3 months",
+            "global_catalog_id": "7e745f5a-af5d-4e22-8ea4-fe5f5df9c2ce",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 92.25,
+            "packaging_charge": 0,
+            "price": 92.25,
+            "pricing_details": {
+                "original_price": 92.25,
+                "packaging_charge": 0,
+                "price": 92.25,
+                "highlight_style": "default"
+            },
+            "sku": "922745",
+            "stock_amount": 4,
+            "discount_percentage": 0,
+            "age_limit": 0,
+            "tags": [
+                "babyweek",
+                "danone",
+                "babytrans",
+                "babypt",
+                "campaign-6219ca32-5b0a-4c94-8929-d8a50c7f557c"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9b9754b2cdae91f546d.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9ba754b2cdae91f54e8.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9bb754b2cdae91f556a.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9bb754b2cdae91f55d6.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9bc754b2cdae91f55fe.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9bd754b2cdae91f5626.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9bd754b2cdae91f5663.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9be754b2cdae91f5668.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9be754b2cdae91f566f.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9bf754b2cdae91f56e9.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9c0754b2cdae91f572f.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/68bdb9c1754b2cdae91f5738.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Non-Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "net_contents_description",
+                    "name": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "880.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "13.20",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "11.80",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "19.60",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "800.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "05391522476226",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "922745",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "KWI5391522476226",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "6777263",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "92.250000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "true",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "115.3125",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "kg",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "0c09f818-4f6d-4497-ab16-b46894c28297",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.19055066603076043",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "0c09f818-4f6d-4497-ab16-b46894c28297"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|241j6RLBXEIpHWyO0iBkT4sAIf/tiDBspXekzb/DDECkyInCykynAZxx7zl8S+/tqaMt53iKhjddiPkzR0U/JzZ3qdVq2sGR/rdPpIk7JmvnrFPdttdVAA5In5h4AK3ZkXWKrTyKeIUhp5BHkw7hC+1TFOHMNCVOS9kcUkTLOXUXroOn2ddu8388xjmgdYvW1K9EAnnFCmX/SJacfHWQv1plKVsXV8rS6cRIa7PQ9F5tSfqcTilALI6Wok8/",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [],
+            "net_contents_description": "800 g",
+            "variants": {
+                "group_id": "66503d0e34be6150ce155d60",
+                "products": [
+                    {
+                        "country_code": "",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9b9754b2cdae91f546d.jpg"
+                    },
+                    {
+                        "country_code": "",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/8133adcc-6ca0-4d2c-8a64-c136b81a2b91.jpg"
+                    }
+                ]
+            },
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9b9754b2cdae91f546d.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9b9754b2cdae91f546d.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9ba754b2cdae91f54e8.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9bb754b2cdae91f556a.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9bb754b2cdae91f55d6.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9bc754b2cdae91f55fe.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9bd754b2cdae91f5626.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9bd754b2cdae91f5663.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9be754b2cdae91f5668.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9be754b2cdae91f566f.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9bf754b2cdae91f56e9.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9c0754b2cdae91f572f.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/68bdb9c1754b2cdae91f5738.jpg"
+                }
+            ],
+            "category_id": "0c09f818-4f6d-4497-ab16-b46894c28297",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "0",
+                "restricted_substance_warning": "",
+                "legalInfo": "Non-Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "g",
+                "weightValue": "880.00",
+                "weightUnit": "g",
+                "lengthInCm": "13.20",
+                "widthInCm": "11.80",
+                "heightInCm": "19.60",
+                "numberOfUnits": "1",
+                "contentsValue": "800.00",
+                "pieceBarcodes": "05391522476226",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "922745",
+                "maximumSalesQuantity": "0",
+                "masterCode": "KWI5391522476226",
+                "chainProductId": "6777263",
+                "originalPrice": "92.250000",
+                "available": "true",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "115.3125",
+                "baseUnit": "kg",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 0
+        },
+        {
+            "id": "b2a590bd-71e7-4c65-9824-7f7322480b04",
+            "name": "Americana Kitkat\u00A0Bar, 35 g x 3",
+            "description": "Americana Kitkat\u00A0Bar, 35 g x 3",
+            "global_catalog_id": "b2a590bd-71e7-4c65-9824-7f7322480b04",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 11.85,
+            "packaging_charge": 0,
+            "price": 8.88,
+            "pricing_details": {
+                "original_price": 11.85,
+                "packaging_charge": 0,
+                "price": 8.88,
+                "highlight_style": "strikethrough"
+            },
+            "sku": "3CHJDU",
+            "stock_amount": 5,
+            "discount_percentage": 25,
+            "age_limit": 0,
+            "tags": [
+                "campaign-offer",
+                "campaign-benefit",
+                "campaign-d915547c-2479-4d42-b58f-06474eb6d6c8",
+                "campaign-trigger"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/3b344d11-17e5-4ca6-9af0-b3f4449dbb27.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "3CHJDU",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "aeBXR8KJ",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "13100295",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "11.850000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "b36f9017-95a2-4e6f-8977-5b33de5a353a",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "eb9c5fdd-c6ee-44e9-aa69-77337ceedc73",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "1.8363467654465242e-05",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "b36f9017-95a2-4e6f-8977-5b33de5a353a",
+                "eb9c5fdd-c6ee-44e9-aa69-77337ceedc73"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|FjfxUCQjeShT641xtkcu63rHX+IifxPHWC9q8ADNZ2klZEjpCGfgUrRE5mzGiTrGRGvhG+hmLx+nK2t2yM8vPoISjh/ecX55MBRd7BTqKwniLfVN0ToiexsPD64YnMuY728zDh+6h0lV+IKQDC+rrN9TwBaZxIsVVSSTxMyT+t9qPFsFSTOobeGAV+6tSnS5zlcRSUFCMOC28rFfvGdgCA78qT+TtiW1sqPDU0X3qOqBteHql7qQ+mJzBaaS",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [
+                {
+                    "type": "campaign",
+                    "text": "Save 25%",
+                    "campaign_id": "d915547c-2479-4d42-b58f-06474eb6d6c8",
+                    "campaign_type": "Strikethrough",
+                    "style": "default"
+                }
+            ],
+            "offer_text": "Save 25%",
+            "image_url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/3b344d11-17e5-4ca6-9af0-b3f4449dbb27.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/3b344d11-17e5-4ca6-9af0-b3f4449dbb27.jpg"
+                }
+            ],
+            "category_id": "b36f9017-95a2-4e6f-8977-5b33de5a353a",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "dosage_information_health_warning": "",
+                "pieceBarcodes": "",
+                "sold_by_weight": "false",
+                "ageLimit": "0",
+                "freshnessGuaranteeInDays": "0",
+                "numberOfUnits": "1",
+                "weightUnit": "",
+                "heightInCm": "0.00",
+                "lengthInCm": "0.00",
+                "widthInCm": "0.00",
+                "weightValue": "0.00",
+                "contentsUnit": "",
+                "contentsValue": "0.00",
+                "shelfLifeInDays": "0",
+                "restricted_substance_warning": "",
+                "sku": "3CHJDU",
+                "maximumSalesQuantity": "0",
+                "masterCode": "aeBXR8KJ",
+                "chainProductId": "13100295",
+                "originalPrice": "11.850000",
+                "available": "false",
+                "salesBuffer": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 25
+        },
+        {
+            "id": "f7f05dec-6a4d-4356-90e3-1c3f75f5a7d7",
+            "name": "Tesla Batteries Extra Energy AAA Black + Alkaline, 2 Pieces",
+            "description": "TESLA BLACK+ Alkaline batteries are the ideal solution for powering your everyday devices like keyboards and mice, combining strong performance and long-lasting life.",
+            "global_catalog_id": "f7f05dec-6a4d-4356-90e3-1c3f75f5a7d7",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 15.5,
+            "packaging_charge": 0,
+            "price": 10.85,
+            "pricing_details": {
+                "original_price": 15.5,
+                "packaging_charge": 0,
+                "price": 10.85,
+                "highlight_style": "strikethrough"
+            },
+            "sku": "926141",
+            "stock_amount": 15,
+            "discount_percentage": 30,
+            "age_limit": 0,
+            "tags": [
+                "tesla",
+                "ikeaz",
+                "midsalesampul",
+                "elevensale",
+                "midsampul",
+                "sadran",
+                "tenten",
+                "campaign-dab23a20-06de-4e92-867a-e54ac4a3f21f",
+                "campaign-offer",
+                "campaign-benefit",
+                "campaign-trigger"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/product-information-management/66ced9f2b179d053d8e83362.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/66ced9f2b179d053d8e83363.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/66ced9f3b179d053d8e83364.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/66ced9f4b179d053d8e83365.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "3650",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "pieces",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "40.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "8.20",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "11.50",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "1.50",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "2.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "08594183396668",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "926141",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "6602e58911984e9c72fccd1e",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "7854956",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "15.500000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "true",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "5.4250",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "piece",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "2073b902-b542-4431-a23d-b44b0ab00bbe",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.16161590506855494",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "2073b902-b542-4431-a23d-b44b0ab00bbe"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|t5/XAPPAeMoGqpcYuziwtf3sHaUJ1pXvSyju0z7Bn1sYWa+ObL0BgOb7E8CC8OG+SkKm5hmdMSUHEtgx7+ljuhs/U4GUpNG32fLfhYKmp76LT9vRtxcoSVDhdbhgkKC0nM1woOoZ2XjBYfFc7UQrmCwvBWZIdy/vxSXpQQSEfgYcLTQQeLGE8A/nPRWducC9/tPMlXTTBPtLV0DeFIboeGY/Ey0YaXR2RIg1F+qn8bhf/PR5HH0lTvXSH0ar",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [
+                {
+                    "type": "campaign",
+                    "text": "Save 30%",
+                    "campaign_id": "dab23a20-06de-4e92-867a-e54ac4a3f21f",
+                    "campaign_type": "Strikethrough",
+                    "style": "default"
+                }
+            ],
+            "offer_text": "Save 30%",
+            "net_contents_description": "2 Pieces",
+            "variants": {
+                "group_id": "683695346dc1d4218ff7e9bf",
+                "products": [
+                    {
+                        "country_code": "",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/66ced9f2b179d053d8e83362.jpg"
+                    },
+                    {
+                        "country_code": "",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/67c550b7e7105ea06f794b4d.jpg"
+                    }
+                ]
+            },
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/66ced9f2b179d053d8e83362.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/66ced9f2b179d053d8e83362.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/66ced9f2b179d053d8e83363.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/66ced9f3b179d053d8e83364.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/66ced9f4b179d053d8e83365.jpg"
+                }
+            ],
+            "category_id": "2073b902-b542-4431-a23d-b44b0ab00bbe",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "3650",
+                "restricted_substance_warning": "",
+                "legalInfo": "Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "pieces",
+                "weightValue": "40.00",
+                "weightUnit": "g",
+                "lengthInCm": "8.20",
+                "widthInCm": "11.50",
+                "heightInCm": "1.50",
+                "numberOfUnits": "1",
+                "contentsValue": "2.00",
+                "pieceBarcodes": "08594183396668",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "926141",
+                "maximumSalesQuantity": "0",
+                "masterCode": "6602e58911984e9c72fccd1e",
+                "chainProductId": "7854956",
+                "originalPrice": "15.500000",
+                "available": "true",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "5.4250",
+                "baseUnit": "piece",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 30
+        },
+        {
+            "id": "a896dd1e-c91d-46b6-804d-f6ea919e76f1",
+            "name": "Smiths Qrakers Cheese Curly Potato Snacks, 65g",
+            "description": "Product Description:\nExperience a twist on your classic snack item with Smiths Qrakers Cheese Curly Potato Snacks, 65g. These hearty, curly potato snacks are infused with the delightful taste of genuine cheese, promising a robust flavor that calls for a delightful snacking experience. Their unique shape adds a playful element to their consumption, while their exacting 65g package ensures a satisfying snack that's perfect for on-the-go munching. With Smiths Qrakers, you're not just enjoying a snack - you're savoring a gourmet delight made from the finest ingredients and crafted to perfection.",
+            "global_catalog_id": "a896dd1e-c91d-46b6-804d-f6ea919e76f1",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 8.95,
+            "packaging_charge": 0,
+            "price": 8.95,
+            "pricing_details": {
+                "original_price": 8.95,
+                "packaging_charge": 0,
+                "price": 8.95,
+                "highlight_style": "default"
+            },
+            "sku": "925817",
+            "stock_amount": 10,
+            "discount_percentage": 0,
+            "age_limit": 0,
+            "tags": [],
+            "urls": [
+                "https://talabat.dhmedia.io/image/talabat-nv/SSC_PIM_1/606076652046.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "net_contents_description",
+                    "name": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "88.06",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "13.24",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "13.24",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "13.24",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "65.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "00606076652046",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "925817",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "64940ef86f7c90839e6fa17e",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "7850816",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "8.950000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "true",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "137.6923",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "kg",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "8e85e0c3-834b-45eb-8042-d557582b2ece",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.2111294599297051",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "8e85e0c3-834b-45eb-8042-d557582b2ece"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|Ff78DZswo/OUcZbntEgw/H/xAp9KUxzid4A4cRgi8JyvrrrmbbkQzZlPrkPp/ZMBMH/XHgxqyNNKKaAEHCkzWz9Sy56k9KqnPq7vGHd2VGafHM4U7gK5lphRg57SOu4WhEfwI03Kqa3cJ+df53kAgT/GTYYVYNPgfmKTpbfO3xsBc4iDm06MMqtwYd9HPRbMe8wHyYDUt1oAHWpPHWs9mGwA96zSJh+u9SI+NH1sXabn84/C517UnhoSKa9t",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [],
+            "net_contents_description": "65 g",
+            "image_url": "https://talabat.dhmedia.io/image/talabat-nv/SSC_PIM_1/606076652046.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/talabat-nv/SSC_PIM_1/606076652046.jpg"
+                }
+            ],
+            "category_id": "8e85e0c3-834b-45eb-8042-d557582b2ece",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "0",
+                "restricted_substance_warning": "",
+                "legalInfo": "Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "g",
+                "weightValue": "88.06",
+                "weightUnit": "g",
+                "lengthInCm": "13.24",
+                "widthInCm": "13.24",
+                "heightInCm": "13.24",
+                "numberOfUnits": "1",
+                "contentsValue": "65.00",
+                "pieceBarcodes": "00606076652046",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "925817",
+                "maximumSalesQuantity": "0",
+                "masterCode": "64940ef86f7c90839e6fa17e",
+                "chainProductId": "7850816",
+                "originalPrice": "8.950000",
+                "available": "true",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "137.6923",
+                "baseUnit": "kg",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 0
+        },
+        {
+            "id": "1cda5f37-9b38-4be4-aadf-4f14081dfd52",
+            "name": "Duracell Type AA Alkaline Batteries, 12 Pieces",
+            "description": "Duracell offers a wide range of batteries to be used in electronics that require reliable power. Duracell Ultra AA batteries are alkaline batteries ideal for powering all your devices with extra performance for high drain devices. Duracell Ultra AA alkaline batteries last up to 100% longer (Longevity performance compared to the Minimum Average Duration of the 2015 IEC AA Digital Camera test. Results may vary by device or usage pattern.) and are available in sizes AA, AAA, C, D and 9V. These batteries are best Duracell's alkaline proposition for high drain devices, such as digital cameras, photoflash, high powered toys or boomboxes, and of course are great fit for the regularly used devices as motorized toys, flashlights, portable game controllers, shavers, CD players, toothbrushes and any other.",
+            "global_catalog_id": "1cda5f37-9b38-4be4-aadf-4f14081dfd52",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 58.55,
+            "packaging_charge": 0,
+            "price": 58.55,
+            "pricing_details": {
+                "original_price": 58.55,
+                "packaging_charge": 0,
+                "price": 58.55,
+                "highlight_style": "default"
+            },
+            "sku": "922641",
+            "stock_amount": 4,
+            "discount_percentage": 0,
+            "age_limit": 0,
+            "tags": [
+                "duracell"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_6291109983903.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Non-Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "pieces",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "601.43",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "9.54",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "9.54",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "9.54",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "12.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "06291109983897",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "922641",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "64b835ed6b0811e3a4b22f59",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "6749916",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "58.550000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "true",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "4.8792",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "piece",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ee218146-b6ff-48fc-ac63-a9fc769110fd",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "2073b902-b542-4431-a23d-b44b0ab00bbe",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "bd6fd1d7-50ac-4534-8223-7ee20c689251",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.16822173716605487",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "ee218146-b6ff-48fc-ac63-a9fc769110fd",
+                "2073b902-b542-4431-a23d-b44b0ab00bbe",
+                "bd6fd1d7-50ac-4534-8223-7ee20c689251"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|gU6EP12G1CiQYfNddTfkNgjRGUYOOhAU9tfBwXMu90ZMiS1S30lnyb6lywNNlOI79UlztWfd+xDiOPT/dUnJC0Qk+RZJD6keAkMpz1ofA8DBITJe9UFu3XvKhTxxRXaSMXA+JVPHziutb5aJ43l5l7L6KvvPdfXk2vqcQ0XCTePluUZYORVQCVd0dk+bBdivgYxb/3X1NArbZS7peblHZraAqMhsKTTw88Yrg+7SL1aqjVNDt/hJ5oYioeyx",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [],
+            "net_contents_description": "12 Pieces",
+            "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_6291109983903.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_6291109983903.jpg"
+                }
+            ],
+            "category_id": "ee218146-b6ff-48fc-ac63-a9fc769110fd",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "0",
+                "restricted_substance_warning": "",
+                "legalInfo": "Non-Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "pieces",
+                "weightValue": "601.43",
+                "weightUnit": "g",
+                "lengthInCm": "9.54",
+                "widthInCm": "9.54",
+                "heightInCm": "9.54",
+                "numberOfUnits": "1",
+                "contentsValue": "12.00",
+                "pieceBarcodes": "06291109983897",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "922641",
+                "maximumSalesQuantity": "0",
+                "masterCode": "64b835ed6b0811e3a4b22f59",
+                "chainProductId": "6749916",
+                "originalPrice": "58.550000",
+                "available": "true",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "4.8792",
+                "baseUnit": "piece",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 0
+        },
+        {
+            "id": "82da2106-468d-4125-bda6-acd668866ec7",
+            "name": "Befit Banana Soft Baked Cereal Bar, 35g",
+            "description": "",
+            "global_catalog_id": "82da2106-468d-4125-bda6-acd668866ec7",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 4.5,
+            "packaging_charge": 0,
+            "price": 4.5,
+            "pricing_details": {
+                "original_price": 4.5,
+                "packaging_charge": 0,
+                "price": 4.5,
+                "highlight_style": "default"
+            },
+            "sku": "930965",
+            "stock_amount": 8,
+            "discount_percentage": 0,
+            "age_limit": 0,
+            "tags": [
+                "oct25tpro"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/product-information-management/682ed2705900a9272a6a5160.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "365",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "net_contents_description",
+                    "name": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "35.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "15.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "6.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "1.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "35.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "06291100609697",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "930965",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "682ed275c97ba48390d672c1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "10642242",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "4.500000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "128.5714",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "kg",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "2c609744-8337-40cd-9ffb-39e262067285",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "0c90a9c5-353d-4e74-91ad-3bf8813ee029",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "eb9c5fdd-c6ee-44e9-aa69-77337ceedc73",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.17526941946690236",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "2c609744-8337-40cd-9ffb-39e262067285",
+                "0c90a9c5-353d-4e74-91ad-3bf8813ee029",
+                "eb9c5fdd-c6ee-44e9-aa69-77337ceedc73"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|23GyZ/E/tZrwADoxglW+7CbhnQkVYjb8Ft+FwrMwhCaGbW30g/c7t6NtNvYsvfj+JWPqCDwbv56FyuvWknsYXSivIpbEWNGpmnUk0vM2mPIiDUzPIfQURKoP1ZBLFQnKCEZRhjfw4dL4JHz0bpRm/W7vF3ZwbItWA3c6dFPJc2YbG8lMfrrWHjAfsxQgu7gF/Hy7oZw8Hce8RJqhdRVjvOV7GmrzjcAF89AUjOjQ78VzjylKWzAu8gi3N8D5",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [],
+            "net_contents_description": "35 g",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/682ed2705900a9272a6a5160.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/682ed2705900a9272a6a5160.jpg"
+                }
+            ],
+            "category_id": "2c609744-8337-40cd-9ffb-39e262067285",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "365",
+                "restricted_substance_warning": "",
+                "legalInfo": "Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "g",
+                "weightValue": "35.00",
+                "weightUnit": "g",
+                "lengthInCm": "15.00",
+                "widthInCm": "6.00",
+                "heightInCm": "1.00",
+                "numberOfUnits": "1",
+                "contentsValue": "35.00",
+                "pieceBarcodes": "06291100609697",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "930965",
+                "maximumSalesQuantity": "0",
+                "masterCode": "682ed275c97ba48390d672c1",
+                "chainProductId": "10642242",
+                "originalPrice": "4.500000",
+                "available": "false",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "128.5714",
+                "baseUnit": "kg",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 0
+        },
+        {
+            "id": "7866d480-272d-4ddf-ae24-869c0e685a07",
+            "name": "Lipton Zero Mango Tango Ice Tea, 6x320ml",
+            "description": "",
+            "global_catalog_id": "7866d480-272d-4ddf-ae24-869c0e685a07",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 20.5,
+            "packaging_charge": 0,
+            "price": 20.5,
+            "pricing_details": {
+                "original_price": 20.5,
+                "packaging_charge": 0,
+                "price": 20.5,
+                "highlight_style": "default"
+            },
+            "sku": "932459",
+            "stock_amount": 8,
+            "discount_percentage": 0,
+            "age_limit": 0,
+            "tags": [
+                "liptea",
+                "purplefriday",
+                "midsalesampul",
+                "elevensale",
+                "midsampul"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/product-information-management/691e23a1618b1881145b99d4.png"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "270",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Non-Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "net_contents_description",
+                    "name": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "ml",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "1980.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "19.80",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "13.20",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "11.60",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "6",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "320.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "00098000010709",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "932459",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "6880ba3a47aa13df991f8e09",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "11798147",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "20.500000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "10.6771",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "l",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "037e3557-eb26-48bc-b03f-b07f9cdc71d5",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.1919459511499991",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "037e3557-eb26-48bc-b03f-b07f9cdc71d5"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|5FVEMMWmCIF2eRyyadba3Ng1RBrUcEhrbXgBBeqMLfBPtiIW5vUctHexJGE9n4w9KYkm+8mWEpKsoTpGIjYZHnL9OF8uyU+6fIHMfP3uJBhb3FopzHc6HSLzLdXNMtEInpg/ZY/O8jAG87k16sqaaJovjYIRgdeIS9QC6I38m6f1dRh4X33u0AXGZ6QOGAXhhPjziSlAFrT6xur7Yv9TEK7xFOZso3ikVP1jH+RxFoZLbUK+YN361xjjJew7",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [],
+            "net_contents_description": "320 ml x 6",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/691e23a1618b1881145b99d4.png",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/691e23a1618b1881145b99d4.png"
+                }
+            ],
+            "category_id": "037e3557-eb26-48bc-b03f-b07f9cdc71d5",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "270",
+                "restricted_substance_warning": "",
+                "legalInfo": "Non-Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "ml",
+                "weightValue": "1980.00",
+                "weightUnit": "g",
+                "lengthInCm": "19.80",
+                "widthInCm": "13.20",
+                "heightInCm": "11.60",
+                "numberOfUnits": "6",
+                "contentsValue": "320.00",
+                "pieceBarcodes": "00098000010709",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "932459",
+                "maximumSalesQuantity": "0",
+                "masterCode": "6880ba3a47aa13df991f8e09",
+                "chainProductId": "11798147",
+                "originalPrice": "20.500000",
+                "available": "false",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "10.6771",
+                "baseUnit": "l",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 0
+        },
+        {
+            "id": "2c202d23-de6e-4a41-bad6-35e94a3eb1b4",
+            "name": "Snack Studio\u00A0Green Olive, Herbs & Sea Salt Cracker 48g + Snack Studio\u00A0Fresh Zaatar, Sesame & Oregano Cracker 48g",
+            "description": "Snack Studio\u00A0Green Olive, Herbs & Sea Salt Cracker 48g + Snack Studio\u00A0Fresh Zaatar, Sesame & Oregano Cracker 48g\n",
+            "global_catalog_id": "2c202d23-de6e-4a41-bad6-35e94a3eb1b4",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 17.9,
+            "packaging_charge": 0,
+            "price": 17.9,
+            "pricing_details": {
+                "original_price": 17.9,
+                "packaging_charge": 0,
+                "price": 17.9,
+                "highlight_style": "default"
+            },
+            "sku": "6I3SGH",
+            "stock_amount": 12,
+            "discount_percentage": 0,
+            "age_limit": 0,
+            "tags": [],
+            "urls": [
+                "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/b13fece2-b351-4923-bb7a-4070eca11290.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "6I3SGH",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "aeRFCSKH",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "11808193",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "17.900000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "422dc682-7945-4f69-9dac-11d246987d71",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "91e0ba81-0f69-419e-a0e5-26cbbeaa2191",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "fbc51f77-f519-43a2-8d5b-e4cf7e5e3d35",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "1.8363467654465242e-05",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "422dc682-7945-4f69-9dac-11d246987d71",
+                "91e0ba81-0f69-419e-a0e5-26cbbeaa2191",
+                "fbc51f77-f519-43a2-8d5b-e4cf7e5e3d35"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|JGPyfYc5MicjjTExzjQZwEnsKdgqGCGSMZBsKfRb+Z+q37JwYKEiMSdTvSX4SEdPMEMaG3IpOo8/hSsCYQ8guDpYIgiPaaAX8ZP/D3DBXDR4ZrpruK++SvSF46JvGVvNimIV0tu1k7HqN90fh09/jaWchE9Lm0eoC0rFyJ7qq01o5JdQ7Gt1bsEdbRa/kHwUyvPLuFfMB00Ky84eQA36q6iGWBKtO05/vsKfaZF4x7j2YCem7zHJuZWlytzz",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [],
+            "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/b13fece2-b351-4923-bb7a-4070eca11290.jpg",
+            "image_urls": [
+                {
+                    "url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/b13fece2-b351-4923-bb7a-4070eca11290.jpg"
+                }
+            ],
+            "category_id": "422dc682-7945-4f69-9dac-11d246987d71",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "dosage_information_health_warning": "",
+                "pieceBarcodes": "",
+                "sold_by_weight": "false",
+                "ageLimit": "0",
+                "freshnessGuaranteeInDays": "0",
+                "numberOfUnits": "1",
+                "weightUnit": "",
+                "heightInCm": "0.00",
+                "lengthInCm": "0.00",
+                "widthInCm": "0.00",
+                "weightValue": "0.00",
+                "contentsUnit": "",
+                "contentsValue": "0.00",
+                "shelfLifeInDays": "0",
+                "restricted_substance_warning": "",
+                "sku": "6I3SGH",
+                "maximumSalesQuantity": "0",
+                "masterCode": "aeRFCSKH",
+                "chainProductId": "11808193",
+                "originalPrice": "17.900000",
+                "available": "false",
+                "salesBuffer": "0",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 0
+        },
+        {
+            "id": "ecb399d5-31c0-423f-ab70-c152cd7625ad",
+            "name": "Befit Sugar-Free Marble Cakes, 46g",
+            "description": "",
+            "global_catalog_id": "ecb399d5-31c0-423f-ab70-c152cd7625ad",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 3.5,
+            "packaging_charge": 0,
+            "price": 3.5,
+            "pricing_details": {
+                "original_price": 3.5,
+                "packaging_charge": 0,
+                "price": 3.5,
+                "highlight_style": "default"
+            },
+            "sku": "930961",
+            "stock_amount": 24,
+            "discount_percentage": 0,
+            "age_limit": 0,
+            "tags": [
+                "oct25tpro"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/product-information-management/682ed2705900a9272a6a515d.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "365",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "net_contents_description",
+                    "name": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "46.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "13.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "10.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "1.60",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "46.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "06291100601394",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "930961",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "682ed275c97ba48390d672bd",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "10642238",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "3.500000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "76.0870",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "kg",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "8aff8871-51d0-41d1-86e7-8ba6a3a9853f",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "0c90a9c5-353d-4e74-91ad-3bf8813ee029",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "eb9c5fdd-c6ee-44e9-aa69-77337ceedc73",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.19270068348198774",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "8aff8871-51d0-41d1-86e7-8ba6a3a9853f",
+                "0c90a9c5-353d-4e74-91ad-3bf8813ee029",
+                "eb9c5fdd-c6ee-44e9-aa69-77337ceedc73"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|Cb2n51MuaUEAg6naQWlWSzebrZeyd/0Z89DievDTuMePbh7CFudEe7LXM/wp/NBhNfE+keXv/FZnhMLyAULCTO5jGBEoIhWCrxeM5nMxHLYm2oeyKIBglnMpWmbu37iTqCDRpOaaBBkxy+ebc3JsyV8WvPlGq/IhPGwPpSFhjz+DnDYmpBokk9EGd75mTgvRLXj1qe2qrBDlXXDTNPmrdSKFLDbRiHDPdXcnL/gQ9E27jVhrshlhnoXi62E1",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [],
+            "net_contents_description": "46 g",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/682ed2705900a9272a6a515d.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/682ed2705900a9272a6a515d.jpg"
+                }
+            ],
+            "category_id": "8aff8871-51d0-41d1-86e7-8ba6a3a9853f",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "365",
+                "restricted_substance_warning": "",
+                "legalInfo": "Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "g",
+                "weightValue": "46.00",
+                "weightUnit": "g",
+                "lengthInCm": "13.00",
+                "widthInCm": "10.00",
+                "heightInCm": "1.60",
+                "numberOfUnits": "1",
+                "contentsValue": "46.00",
+                "pieceBarcodes": "06291100601394",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "930961",
+                "maximumSalesQuantity": "0",
+                "masterCode": "682ed275c97ba48390d672bd",
+                "chainProductId": "10642238",
+                "originalPrice": "3.500000",
+                "available": "false",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "76.0870",
+                "baseUnit": "kg",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 0
+        },
+        {
+            "id": "cb19a027-dd84-4d00-9c32-f27a495eb5ae",
+            "name": "Snack Studio Zaatar Time Zaatar, Sesame & Oregano Cracker Squares, 30g x 2",
+            "description": "Snack Studio Zaatar Time Zaatar, Sesame & Oregano Cracker Squares, 30g x 2\n",
+            "global_catalog_id": "cb19a027-dd84-4d00-9c32-f27a495eb5ae",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 17.9,
+            "packaging_charge": 0,
+            "price": 12.53,
+            "pricing_details": {
+                "original_price": 17.9,
+                "packaging_charge": 0,
+                "price": 12.53,
+                "highlight_style": "strikethrough"
+            },
+            "sku": "YPHC0T",
+            "stock_amount": 6,
+            "discount_percentage": 30,
+            "age_limit": 0,
+            "tags": [
+                "tryagain",
+                "ikeaz",
+                "think",
+                "jaras",
+                "campaign-54e6f927-275b-4d4f-95a2-cf9a7b48759d",
+                "campaign-offer",
+                "campaign-benefit",
+                "campaign-trigger"
+            ],
+            "urls": [
+                "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/8f4f6598-064b-426f-98a5-c22a282c62fe.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "0.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "YPHC0T",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "ae2N1RF8",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "10385453",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "17.900000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "600480ea-83b2-4487-a10b-f9ce7ec5fd96",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "91e0ba81-0f69-419e-a0e5-26cbbeaa2191",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "b36f9017-95a2-4e6f-8977-5b33de5a353a",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "1.8363467654465242e-05",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "600480ea-83b2-4487-a10b-f9ce7ec5fd96",
+                "91e0ba81-0f69-419e-a0e5-26cbbeaa2191",
+                "b36f9017-95a2-4e6f-8977-5b33de5a353a"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|/IrHFVUV0IoSPLUjSFviHMhmIQg9DV8SIs9LLFrbpLyUjA5LF+asMaDJnWlD8mOv+jpMLivWgxvlO3Q+XYzFYTMFT4Eota1ntLzU4DFfQftvh2/J3b4wALku20dtHjBUpZw80dNqFzgnvstQBCyKXQyScY8s6+DHnW3jeZWNlfOPJhLY56lVrT+VjOCMb9tMSrOemi+I5OKVbg5b8PA5MJuaByGL9uqXkXJOohxixRYimTWyd7gkVSB5DlWV",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [
+                {
+                    "type": "campaign",
+                    "text": "Save 30%",
+                    "campaign_id": "54e6f927-275b-4d4f-95a2-cf9a7b48759d",
+                    "campaign_type": "Strikethrough",
+                    "style": "default"
+                }
+            ],
+            "offer_text": "Save 30%",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/8f4f6598-064b-426f-98a5-c22a282c62fe.jpg",
+            "image_urls": [
+                {
+                    "url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/8f4f6598-064b-426f-98a5-c22a282c62fe.jpg"
+                }
+            ],
+            "category_id": "600480ea-83b2-4487-a10b-f9ce7ec5fd96",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "dosage_information_health_warning": "",
+                "pieceBarcodes": "",
+                "sold_by_weight": "false",
+                "ageLimit": "0",
+                "freshnessGuaranteeInDays": "0",
+                "numberOfUnits": "1",
+                "weightUnit": "",
+                "heightInCm": "0.00",
+                "lengthInCm": "0.00",
+                "widthInCm": "0.00",
+                "weightValue": "0.00",
+                "contentsUnit": "",
+                "contentsValue": "0.00",
+                "shelfLifeInDays": "0",
+                "restricted_substance_warning": "",
+                "sku": "YPHC0T",
+                "maximumSalesQuantity": "0",
+                "masterCode": "ae2N1RF8",
+                "chainProductId": "10385453",
+                "originalPrice": "17.900000",
+                "available": "false",
+                "salesBuffer": "0",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 30
+        },
+        {
+            "id": "b035e190-5197-4c77-87b7-f626b2575500",
+            "name": "Vita Coco Extra Coconut Water, 1L",
+            "description": "Vita Coco Pressed Coconut Water is a delicious and refreshing way to stay hydrated. This 1L bottle of coconut water is made from 100% pure coconut water, with no added sugar or preservatives. It's a great source of electrolytes, including potassium, magnesium, and sodium, and is naturally low in calories and fat. The coconut water is cold-pressed to preserve its natural flavor and nutrients, and is a great way to get your daily dose of hydration. Enjoy the light, refreshing taste of Vita Coco Pressed Coconut Water and stay hydrated throughout the day.",
+            "global_catalog_id": "b035e190-5197-4c77-87b7-f626b2575500",
+            "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+            "is_available": true,
+            "original_price": 27.5,
+            "packaging_charge": 0,
+            "price": 23.37,
+            "pricing_details": {
+                "original_price": 27.5,
+                "packaging_charge": 0,
+                "price": 23.37,
+                "highlight_style": "strikethrough"
+            },
+            "sku": "910378",
+            "stock_amount": 10,
+            "discount_percentage": 15,
+            "age_limit": 0,
+            "tags": [
+                "deepgro",
+                "oct25tpro",
+                "jaras",
+                "campaign-trigger",
+                "campaign-1a1a4d23-6bec-44a0-aa5d-c194254b042a",
+                "campaign-6a6d98c0-2a91-4cf9-b55b-36c7bd91b110",
+                "campaign-offer",
+                "campaign-benefit"
+            ],
+            "urls": [
+                "https://talabat.dhmedia.io/image/product-information-management/6915bc0174973e6729450cfa.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/6915bc1574973e6729450cfb.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/6915bc2fca37a69dc95d8311.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/6915bc6dca37a69dc95d8314.jpg",
+                "https://talabat.dhmedia.io/image/product-information-management/6915bc57ca37a69dc95d8312.jpg"
+            ],
+            "attributes": [
+                {
+                    "id": "isPackagedFood",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vatRate",
+                    "name": "5.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "shelfLifeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "restricted_substance_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "legalInfo",
+                    "name": "Returnable",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pharmacyPrescription",
+                    "name": "NONE",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "manufacturer_safety_information",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "ageLimit",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "net_contents_description",
+                    "name": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dosage_information_health_warning",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsUnit",
+                    "name": "l",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightValue",
+                    "name": "958.50",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "weightUnit",
+                    "name": "g",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "lengthInCm",
+                    "name": "7.20",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "widthInCm",
+                    "name": "7.80",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "heightInCm",
+                    "name": "22.60",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "numberOfUnits",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "contentsValue",
+                    "name": "1.00",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pieceBarcodes",
+                    "name": "05060232813064,02200014485581",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sold_by_weight",
+                    "name": "false",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "freshnessGuaranteeInDays",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "sku",
+                    "name": "910378",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "maximumSalesQuantity",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "masterCode",
+                    "name": "618cde1799a5ed5439c2a59a",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "chainProductId",
+                    "name": "1130665",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "originalPrice",
+                    "name": "27.500000",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "available",
+                    "name": "true",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "salesBuffer",
+                    "name": "0",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "pricePerBaseUnit",
+                    "name": "23.3700",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseUnit",
+                    "name": "l",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "baseContentValue",
+                    "name": "1",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "dd841228-c3d1-468d-a245-916e9923155f",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "5ea7c733-2a53-446d-b346-976b4892ec55",
+                    "name": "Category",
+                    "type": "category"
+                },
+                {
+                    "id": "productAPIPopularityRankingScore",
+                    "name": "0.15372115591495492",
+                    "type": "custom"
+                },
+                {
+                    "id": "brand",
+                    "name": "",
+                    "type": "characteristic"
+                },
+                {
+                    "id": "vendor_pos_integrated",
+                    "name": "false",
+                    "type": "characteristic"
+                }
+            ],
+            "category_ids": [
+                "dd841228-c3d1-468d-a245-916e9923155f",
+                "5ea7c733-2a53-446d-b346-976b4892ec55"
+            ],
+            "tracking": {
+                "nmr_ad_id": "qc-adtech-v1|Vq/BuczT7gGv2Q7l9TZz6ZJm9EsTfkIDyqDAvHcM+b/9AtT5zkcVf1vgCrEZR9zMs59fJsR0sHpiZp3DXdIM8oqyd3TaXJk3hx6fj1AMpGYG75DMlISd8QEOtZyYcgLebj4Zbho6wbTi8y9DHtuf1GEd9sn+YSVvsBp0D0iAu/ac7v+bO8M66E9CwRH4/wfreqtY2H/UPm9xE0lot7hr3AFC7N6zxLUTF9Og5YqLwR50MUjqrQinMwtg4y/y",
+                "query_id": ""
+            },
+            "is_sponsored": false,
+            "display_tags": [
+                {
+                    "type": "campaign",
+                    "text": "Save 15%",
+                    "campaign_id": "6a6d98c0-2a91-4cf9-b55b-36c7bd91b110",
+                    "campaign_type": "Strikethrough",
+                    "style": "default"
+                }
+            ],
+            "offer_text": "Save 15%",
+            "net_contents_description": "1 L",
+            "variants": {
+                "group_id": "663cb8f3490791f22a5f7f1d",
+                "products": [
+                    {
+                        "country_code": "",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6915bc0174973e6729450cfa.jpg"
+                    },
+                    {
+                        "country_code": "",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/837e831e-517d-4e6a-a44a-8494f3e052e5.png"
+                    }
+                ]
+            },
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/6915bc0174973e6729450cfa.jpg",
+            "image_urls": [
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/6915bc0174973e6729450cfa.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/6915bc1574973e6729450cfb.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/6915bc2fca37a69dc95d8311.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/6915bc6dca37a69dc95d8314.jpg"
+                },
+                {
+                    "url": "https://talabat.dhmedia.io/image/product-information-management/6915bc57ca37a69dc95d8312.jpg"
+                }
+            ],
+            "category_id": "dd841228-c3d1-468d-a245-916e9923155f",
+            "characteristics": {
+                "isPackagedFood": "false",
+                "vatRate": "5.00",
+                "shelfLifeInDays": "0",
+                "restricted_substance_warning": "",
+                "legalInfo": "Returnable",
+                "pharmacyPrescription": "NONE",
+                "manufacturer_safety_information": "",
+                "ageLimit": "0",
+                "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                "dosage_information_health_warning": "",
+                "contentsUnit": "l",
+                "weightValue": "958.50",
+                "weightUnit": "g",
+                "lengthInCm": "7.20",
+                "widthInCm": "7.80",
+                "heightInCm": "22.60",
+                "numberOfUnits": "1",
+                "contentsValue": "1.00",
+                "pieceBarcodes": "05060232813064,02200014485581",
+                "sold_by_weight": "false",
+                "freshnessGuaranteeInDays": "0",
+                "sku": "910378",
+                "maximumSalesQuantity": "0",
+                "masterCode": "618cde1799a5ed5439c2a59a",
+                "chainProductId": "1130665",
+                "originalPrice": "27.500000",
+                "available": "true",
+                "salesBuffer": "0",
+                "pricePerBaseUnit": "23.3700",
+                "baseUnit": "l",
+                "baseContentValue": "1",
+                "brand": "",
+                "vendor_pos_integrated": "false"
+            },
+            "discount": 15
+        }
+    ]
+}

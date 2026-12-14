@@ -1,0 +1,1447 @@
+{
+    "base_image_url": "https://images.deliveryhero.io/image/talabat/",
+    "filters": {
+        "area": [],
+        "collections": [],
+        "cuisine_category": [],
+        "discoverability": [],
+        "location_hubs": [],
+        "sort_by": null
+    },
+    "header_configuration": null,
+    "media": [
+        {
+            "apply_overlay": true,
+            "category": "Background",
+            "path": "https://prod-mobile-cdn.talabat.com/videos/dineout/home/home_screen_v3.mp4",
+            "type": "VIDEO"
+        },
+        {
+            "apply_overlay": true,
+            "category": "Background",
+            "path": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/flash_sale_december/december_flash_sale.gif",
+            "type": "IMAGE"
+        }
+    ],
+    "sort_by": null,
+    "total_items": 100,
+    "total_pages": 5,
+    "vendors": [
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "description": "Al Wasl",
+            "distance_text": "117 m away",
+            "google_place_id": "ChIJjRnSJZVDXz4RkE7T9T2AKA8",
+            "id": 733448,
+            "is_sponsored": false,
+            "lat": 25.208200551589954,
+            "logo": "logo_637658221571030030.jpg",
+            "lon": 55.26176547301637,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%201.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%203.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%202.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/10%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/11%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/6%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/4%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/8%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/7%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/9%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/5%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo-CW-07.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 10:00am-12:00am ",
+            "phone": "04 553 4580",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                }
+            ],
+            "rating": {
+                "rating_count": 241,
+                "source": "Google Maps",
+                "value": 4.5
+            },
+            "subtitle": "Asian, Biryani, Kebab, Indian, Grills",
+            "title": "Gazebo, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "Hero_637542541357885167.jpg",
+            "description": "Al Karama",
+            "distance_text": "6.05 km away",
+            "google_place_id": "ChIJ39GfOiZDXz4Rqr3YaFvWoBQ",
+            "id": 19619,
+            "is_sponsored": true,
+            "lat": 25.248580402958993,
+            "logo": "Brown_Logo638608672839133179.jpg",
+            "lon": 55.30238342929303,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Yalla%20Momos/Karama/1%20-%20Karama%20-%20Yalla%20Momos.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Yalla%20Momos/Karama/4%20-%20Karama%20-%20Yalla%20Momos.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Yalla%20Momos/Karama/3%20-%20Karama%20-%20Yalla%20Momos.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Yalla%20Momos/Karama/2%20-%20Karama%20-%20Yalla%20Momos.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Yalla%20Momos/Food/4%20-%20Yalla%20Momos.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Yalla%20Momos/Food/6%20-%20Yalla%20Momos.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Yalla%20Momos/Food/7%20-%20Yalla%20Momos.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Yalla%20Momos/Food/5%20-%20Yalla%20Momos.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 12:00pm-11:45pm",
+            "phone": "0556627177",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                }
+            ],
+            "rating": {
+                "rating_count": 1742,
+                "source": "Google Maps",
+                "value": 4.2
+            },
+            "subtitle": "Asian, Indian, Dim sum, Dumplings, Nepalese, Indo chinese",
+            "title": "Yalla Momos, Al Karama"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "Generic_Chinese_Swee_636717401430511459.jpg",
+            "description": "Dubai Motor City",
+            "distance_text": "18.09 km away",
+            "google_place_id": "ChIJY1pwU2puXz4R-0TUtlYiOIg",
+            "id": 6009,
+            "is_sponsored": false,
+            "lat": 25.047219,
+            "logo": "Heng-Chen_635822412970296106.jpg",
+            "lon": 55.245335,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Flash%20Sale%20November%202025/Hengchen%20-%20Motor%20city.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/Motor%20City/2-motor%20city-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/Motor%20City/3-motor%20city-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/4-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/5-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/6-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/7-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/Motor%20City/1-motor%20city-Hengchen.jpg"
+                }
+            ],
+            "opening_hours": "Mon-Thu: 11:30am-11:00pm Fri-Sun: 11:30am-12:00am",
+            "phone": "0502171272",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "40% off",
+                    "type": "PERCENTAGE",
+                    "value": 50.00
+                }
+            ],
+            "rating": {
+                "rating_count": 575,
+                "source": "Google Maps",
+                "value": 4.3
+            },
+            "subtitle": "Noodles, Asian, Chinese",
+            "title": "HengChen, Dubai Motor City"
+        },
+        {
+            "average_bill": "Avg. for two AED 300",
+            "cover": "Sizzling_Wok_Cover_Photo638881732573739074.JPG",
+            "description": "Business Bay",
+            "distance_text": "3.69 km away",
+            "google_place_id": "ChIJdRBDRX5pXz4ROZc5zUeGbYs",
+            "id": 638081,
+            "is_sponsored": false,
+            "lat": 25.1794375,
+            "logo": "SW_LOGO_PNG638422968916065736.png",
+            "lon": 55.2774375,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Flash%20Sale%20November%202025/Sizzling%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/Sizzling%20Wok%20-%20Resized%20-02.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/Sizzling%20Wok%20-%20Resized%20-06.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/04-QC-sizzlingwok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/05-QC-sizzlingwok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/06-QC-sizzlingwok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/Sizzling%20Wok%20-%20Resized%20-04.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/Sizzling%20Wok%20-%20Resized%20-05.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/Sizzling%20Wok%20-%20Resized%20-03.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Sizzling%20Wok/Sizzling%20Wok%20-%20Resized%20-01.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 12:00pm-3:00pm \u0026 7:00pm-12:00am",
+            "phone": "056 316 1826",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "25% off",
+                    "type": "PERCENTAGE",
+                    "value": 25.00
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "25% off",
+                    "type": "PERCENTAGE",
+                    "value": 50.00
+                }
+            ],
+            "rating": {
+                "rating_count": 246,
+                "source": "Google Maps",
+                "value": 4.2
+            },
+            "subtitle": "Dim sum, Soup, Indo chinese, Curry, Asian, Noodles, Chinese, Thai",
+            "title": "Sizzling Wok"
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "description": "DIFC",
+            "distance_text": "2.05 km away",
+            "google_place_id": "ChIJRxlKpI1CXz4RdUh4OIDp95g",
+            "id": 37540,
+            "is_sponsored": false,
+            "lat": 25.21513012156875,
+            "logo": "logo_637658221571030030.jpg",
+            "lon": 55.28031139938831,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%202025/DIFC/1-%20DIFC%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%202025/DIFC/2-%20DIFC%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%202025/DIFC/7-%20DIFC%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/11%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/10%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/5%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/4%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/6%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/8%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/9%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%202025/DIFC/3-%20DIFC%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%202025/DIFC/8-%20DIFC%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%202025/DIFC/9-%20DIFC%20-%20Gazebo.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 10:00am-10:00pm",
+            "phone": "04 358 5550",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                }
+            ],
+            "rating": {
+                "rating_count": 853,
+                "source": "Google Maps",
+                "value": 4.3
+            },
+            "subtitle": "Asian, Biryani, Grills, Indian, Kebab",
+            "title": "Gazebo, DIFC"
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "CoverChi_636900112546675502.jpg",
+            "description": "Business Bay",
+            "distance_text": "2.89 km away",
+            "google_place_id": "ChIJyWyM4Y1pXz4RwhzvHP8wGCM",
+            "id": 695577,
+            "is_sponsored": true,
+            "lat": 25.186948649999998,
+            "logo": "Logo_Chi_636900112527455214.jpg",
+            "lon": 55.27604289999999,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Flash%20Sale%20November%202025/China%20Bistro%20-%20BB.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/Business%20Bay/ChinaBistroBB-3.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/Business%20Bay/ChinaBistroBB-2.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/Sizzler/1-Sizzler-China%20Bistro.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/Sizzler/2-Sizzler-China%20Bistro.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/Sizzler/3-Sizzler-China%20Bistro.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/Sizzler/4-Sizzler-China%20Bistro.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/Sizzler/5-Sizzler-China%20Bistro.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/China%20Bistro_01.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/China%20Bistro_03.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/China%20Bistro_02.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/China%20Bistro%20/Business%20Bay/ChinaBistroBB-1.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 11:00am-11:00pm",
+            "phone": "054 995 1532",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "15% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.00
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "35% off",
+                    "type": "PERCENTAGE",
+                    "value": 50.00
+                }
+            ],
+            "rating": {
+                "rating_count": 1284,
+                "source": "Google Maps",
+                "value": 4.8
+            },
+            "subtitle": "Thai, Indo chinese, Asian, Dumplings, Noodles, Chinese",
+            "title": "China Bistro, Business Bay"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "Generic_Chinese_Swee_636717401430511459.jpg",
+            "description": "Dubai Silicon Oasis",
+            "distance_text": "16.13 km away",
+            "google_place_id": "ChIJW2MZrXllXz4R6oGUR2glU-I",
+            "id": 713737,
+            "is_sponsored": false,
+            "lat": 25.108635397454723,
+            "logo": "Heng-Chen_635822412970296106.jpg",
+            "lon": 55.37649371361406,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Flash%20Sale%20November%202025/Hengchen%20-%20DSO.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/DSO/2-DSO-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/DSO/3-DSO-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/4-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/5-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/6-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/7-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/DSO/1-DSO-Hengchen.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 8:30am-1:30am",
+            "phone": "0555776613",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "40% off",
+                    "type": "PERCENTAGE",
+                    "value": 50.00
+                }
+            ],
+            "rating": {
+                "rating_count": 437,
+                "source": "Google Maps",
+                "value": 4.9
+            },
+            "subtitle": "Noodles, Asian, Chinese",
+            "title": "HengChen, Dubai Silicon Oasis"
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "description": "Dubai Motor City",
+            "distance_text": "18.39 km away",
+            "google_place_id": "ChIJc4mGUjNvXz4REYiYPynIzyw",
+            "id": 703022,
+            "is_sponsored": false,
+            "lat": 25.0458086,
+            "logo": "logo_637658221571030030.jpg",
+            "lon": 55.23331,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Motor%20City/RED02470.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Motor%20City/RED02457.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Motor%20City/RED02483.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/11%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/10%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/5%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/4%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/6%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/8%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/9%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/7%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Motor%20City/RED02484.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Motor%20City/RED02459.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 12:00pm-12:00am ",
+            "phone": "04 835 7107",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                }
+            ],
+            "rating": {
+                "rating_count": 232,
+                "source": "Google Maps",
+                "value": 4.3
+            },
+            "subtitle": "Asian, Grills, Indian, Kebab, Biryani",
+            "title": "Gazebo, Dubai Motor City"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "Generic_Chinese_Swee_636717401430511459.jpg",
+            "description": "Dubai Investments Park 1",
+            "distance_text": "24.76 km away",
+            "google_place_id": "ChIJQQ9HfGFtXz4RvI7WWcE1gY0",
+            "id": 6011,
+            "is_sponsored": false,
+            "lat": 25.00455761044956,
+            "logo": "Heng-Chen_635822412970296106.jpg",
+            "lon": 55.164519164348626,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Flash%20Sale%20November%202025/Hengchen%20-%20DIP.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/DIP/2-DIP-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/DIP/3-DIP-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/4-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/5-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/6-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/7-food-Hengchen.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Hengchen/DIP/1-DIP-Hengchen.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 10:30am-10:30pm",
+            "phone": "048859955",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "40% off",
+                    "type": "PERCENTAGE",
+                    "value": 50.00
+                }
+            ],
+            "rating": {
+                "rating_count": 522,
+                "source": "Google Maps",
+                "value": 4.6
+            },
+            "subtitle": "Chinese, Noodles, Asian",
+            "title": "HengChen, Dubai Investment Park"
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "description": "Al Barsha 1",
+            "distance_text": "11.81 km away",
+            "google_place_id": "ChIJGcVm9WdrXz4RYSF3A37XH94",
+            "id": 43894,
+            "is_sponsored": false,
+            "lat": 25.118955927692845,
+            "logo": "logo_637658221571030030.jpg",
+            "lon": 55.19926135351182,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Mall%20of%20Emirates/MOE-3.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Mall%20of%20Emirates/MOE-2.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Mall%20of%20Emirates/MOE-7.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/8%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/4%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/11%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/9%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/5%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/7%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/10%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/6%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Mall%20of%20Emirates/MOE-1.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Mall%20of%20Emirates/MOE-4.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 10:00am-12:00am   ",
+            "phone": "042200294",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                }
+            ],
+            "rating": {
+                "rating_count": 912,
+                "source": "Google Maps",
+                "value": 4.2
+            },
+            "subtitle": "Asian, Grills, Biryani, Kebab, Indian",
+            "title": "Gazebo, Al Barsha 1 (Mall of the Emirates)"
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "description": "Jumeirah Lakes Towers - JLT",
+            "distance_text": "19.02 km away",
+            "google_place_id": "ChIJPfLr9oJtXz4RRkCH-1U5jik",
+            "id": 25855,
+            "is_sponsored": false,
+            "lat": 25.07388100604399,
+            "logo": "logo_637658221571030030.jpg",
+            "lon": 55.1455797632293,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20JLT/JLT-6.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20JLT/JLT-5.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20JLT/JLT-1.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/11%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/10%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/5%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/4%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/6%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/8%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/9%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/7%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20JLT/JLT-3.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20JLT/JLT-2.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 11:00am-1:00am ",
+            "phone": "04 580 8411",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                }
+            ],
+            "rating": {
+                "rating_count": 2423,
+                "source": "Google Maps",
+                "value": 4.4
+            },
+            "subtitle": "Asian, Indian, Kebab, Grills, Biryani",
+            "title": "Gazebo, Jumeirah Lakes Towers, JLT"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "cover638640704988629242.jpg",
+            "description": "Dubai Motor City",
+            "distance_text": "18.24 km away",
+            "google_place_id": "ChIJz9HrwrVvXz4RBJV6QZ-Ntuk",
+            "id": 742717,
+            "is_sponsored": false,
+            "lat": 25.046005395108374,
+            "logo": "logo638640704814831543.jpg",
+            "lon": 55.24354372453691,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/1-Oodles%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/2-Oodles%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/4-Oodles%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/4-Food-Oodles%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/5-Food-Oodles%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/6-Food-Oodles%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/7-Oodles%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/5-Oodles%20wok.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Oodles%20wok/3-Oodles%20wok.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 11:30am-12:00am",
+            "phone": "0564090183",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 20.00
+                }
+            ],
+            "rating": {
+                "rating_count": 510,
+                "source": "Google Maps",
+                "value": 4.8
+            },
+            "subtitle": "Indo chinese, Fast Food, Indian, Chinese, Noodles",
+            "title": "Oodles Wok, Dubai Motor City"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "Genuine_Asian_Chowki_636714953193157013.jpg",
+            "description": "Ibn Batutta Mall",
+            "distance_text": "23.44 km away",
+            "google_place_id": "ChIJ8eQE47ITXz4RKa9Iqrego0g",
+            "id": 722154,
+            "is_sponsored": false,
+            "lat": 25.04257587372084,
+            "logo": "logo_(12)_637580613520044250.jpg",
+            "lon": 55.11866886441574,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Chowking/01-QC-IBN-Chowking.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Chowking/02-QC-IBN-Chowking.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Chowking/03-QC-IBN-Charleys.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chowking%20-%20Generic/Food/1I8A3881.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chowking%20-%20Generic/Food/CK%20-%20Halohalo%20stop%20motion.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chowking%20-%20Generic/Food/1I8A3837.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chowking%20-%20Generic/Food/IMG_6712-2.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chowking%20-%20Generic/Food/1I8A3901.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 8:00am-10:30pm",
+            "phone": "600 560031",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.00
+                }
+            ],
+            "rating": {
+                "rating_count": 687,
+                "source": "Google Maps",
+                "value": 4.6
+            },
+            "subtitle": "Fast Food, Asian, Chinese, Noodles, Malaysian",
+            "title": "Chowking, Ibn Batutta,Ibn Batutta Mall"
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "description": "Al Twar 1",
+            "distance_text": "13.06 km away",
+            "google_place_id": "ChIJqb5mNk5cXz4R-Ju1VJv82mI",
+            "id": 32312,
+            "is_sponsored": false,
+            "lat": 25.270509,
+            "logo": "logo_637658221571030030.jpg",
+            "lon": 55.371564,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Al%20Tawar/4E4A9346.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Al%20Tawar/4E4A9370.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20Al%20Tawar/4E4A9338.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/11%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/10%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/5%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/4%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/6%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/8%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/9%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/7%20-%20Food%20-%20Gazebo.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 11:30am-11:00pm",
+            "phone": "04 263 9400",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                }
+            ],
+            "rating": {
+                "rating_count": 850,
+                "source": "Google Maps",
+                "value": 4.2
+            },
+            "subtitle": "Asian, Indian, Biryani, Grills, Kebab",
+            "title": "Gazebo, Al Twar 1"
+        },
+        {
+            "average_bill": "Avg. for two AED 200",
+            "cover": "GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "description": "The Palm Jumeirah",
+            "distance_text": "16.12 km away",
+            "google_place_id": "ChIJCTyjzXFrXz4R6yl2nERa-8M",
+            "id": 768412,
+            "is_sponsored": false,
+            "lat": 25.106663279566536,
+            "logo": "logo_637658221571030030.jpg",
+            "lon": 55.147893186211036,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20The%20Palm%20Jumeirah/New/1%20-%20Palm%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20The%20Palm%20Jumeirah/New/2%20-%20Palm%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20The%20Palm%20Jumeirah/New/3%20-%20Palm%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/5%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/4%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/6%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/11%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20NewFood/9%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20The%20Palm%20Jumeirah/New/9%20-%20Palm%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20The%20Palm%20Jumeirah/New/10%20-%20Palm%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20The%20Palm%20Jumeirah/New/6%20-%20Palm%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20The%20Palm%20Jumeirah/New/7%20-%20Palm%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Gazebo%20-%20The%20Palm%20Jumeirah/New/8%20-%20Palm%20-%20Gazebo.jpg"
+                }
+            ],
+            "opening_hours": "Sun-Thu: 10:00am-10:00pm Fri-Sat: 10:00am-10:30pm",
+            "phone": "045525119",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                }
+            ],
+            "rating": {
+                "rating_count": 35,
+                "source": "Google Maps",
+                "value": 4.5
+            },
+            "subtitle": "Kebab, Indian, Asian, Grills, Biryani",
+            "title": "Gazebo, The Palm Jumeirah"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "Generic_Lebanese_Lam_636726918542928454.jpg",
+            "description": "Business Bay",
+            "distance_text": "3.09 km away",
+            "google_place_id": "ChIJI5j2Rs5pXz4RY3K_UFi29Cs",
+            "id": 20613,
+            "is_sponsored": false,
+            "lat": 25.18132397991368,
+            "logo": "images_637592685830569956.jpg",
+            "lon": 55.26310231167418,
+            "media": [
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20DIFC/Chicken%20Tikka%20Inn%20DIFC-1.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20DIFC/Chicken%20Tikka%20Inn%20DIFC-4.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20DIFC/Chicken%20Tikka%20Inn%20DIFC-5.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20Food/CTI%20Food%20-%202.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20Food/CTI%20Food%20-%203.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20Food/CTI%20Food%20-%206.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20Food/CTI%20Food%20-%205.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20Food/CTI%20Food%20-%201.jpg"
+                },
+                {
+                    "category": "Main",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Chicken%20Tikka%20Inn%20-%20Food/CTI%20Food%20-%204.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 12:00pm-12:00am",
+            "phone": "04 432 8709",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.00
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 20.00
+                }
+            ],
+            "rating": {
+                "rating_count": 308,
+                "source": "Google Maps",
+                "value": 3.8
+            },
+            "subtitle": "Indian, Chicken, Curry, Indo chinese",
+            "title": "Chicken Tikka Inn, Business Bay"
+        }
+    ]
+}

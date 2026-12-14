@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/shake_sdk_video_attachment_root"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/shake_sdk_attachment_item_height"
+    android:layout_marginEnd="@dimen/shake_sdk_attachment_item_margin"
+    app:cardBackgroundColor="@color/shake_sdk_transparent"
+    app:cardCornerRadius="11dp"
+    app:cardElevation="0dp">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent">
+        <com.shakebugs.shake.internal.view.ScalingVideoView
+            android:id="@+id/shake_sdk_video_preview"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <include layout="@layout/shake_sdk_attachment_remove_button"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

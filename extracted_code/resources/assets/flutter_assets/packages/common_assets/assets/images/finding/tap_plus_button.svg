@@ -1,0 +1,24 @@
+<svg width="124" height="124" viewBox="0 0 124 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_9696_4552)">
+<g clip-path="url(#clip1_9696_4552)">
+<path d="M0 22.0204C0 9.85885 9.85885 0 22.0204 0H180.98C193.141 0 203 9.85885 203 22.0204V232H0V22.0204Z" fill="#E5E5E5"/>
+<rect x="11.0101" y="12.3555" width="38.5356" height="19.0702" rx="9.53512" fill="#F55905"/>
+<path d="M31.0415 28.174H28.9771V23.0543H24.1327V21.1H28.9771V15.9803H31.0415V21.1H35.886V23.0543H31.0415V28.174Z" fill="white"/>
+<rect x="73.239" y="12.4543" width="57.2107" height="19.0702" rx="9.53512" fill="#BFBFBF"/>
+<rect x="11.0103" y="48.1387" width="38.5356" height="36.9563" rx="8.52838" fill="#F5F5F5"/>
+<rect x="58.7209" y="48.1387" width="38.5356" height="36.9563" rx="8.52838" fill="#F5F5F5"/>
+<rect x="106.432" y="48.1387" width="38.5356" height="36.9563" rx="8.52838" fill="#F5F5F5"/>
+<rect x="11.0101" y="93.6233" width="38.5356" height="36.9563" rx="8.52838" fill="#F5F5F5"/>
+<rect x="58.7207" y="93.6233" width="38.5356" height="36.9563" rx="8.52838" fill="#F5F5F5"/>
+<rect x="106.432" y="93.6233" width="38.5356" height="36.9563" rx="8.52838" fill="#F5F5F5"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_9696_4552">
+<rect width="124" height="124" fill="white"/>
+</clipPath>
+<clipPath id="clip1_9696_4552">
+<path d="M0 22.0204C0 9.85885 9.85885 0 22.0204 0H180.98C193.141 0 203 9.85885 203 22.0204V232H0V22.0204Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

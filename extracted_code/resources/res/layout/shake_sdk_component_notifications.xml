@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/shake_sdk_transparent"
+    android:paddingTop="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <com.shakebugs.shake.internal.ui.base.view.ShakeIconView
+            android:id="@+id/shake_sdk_notifications_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/shake_sdk_ic_notification_icon"
+            android:layout_marginEnd="15dp"/>
+        <com.shakebugs.shake.internal.ui.base.view.ShakePrimaryTextView
+            android:textAppearance="@style/shake_sdk_Body1"
+            android:ellipsize="end"
+            android:id="@+id/shake_sdk_notification_content"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:layout_marginEnd="15dp"/>
+    </LinearLayout>
+    <com.shakebugs.shake.internal.ui.base.view.ShakeSeparatorView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="15dp"/>
+</LinearLayout>

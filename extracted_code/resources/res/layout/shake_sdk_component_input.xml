@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/shake_sdk_input_root"
+    android:paddingTop="10dp"
+    android:paddingBottom="13.5dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="13.5dp"
+    android:paddingEnd="13.5dp">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <com.shakebugs.shake.internal.ui.base.view.ShakeSecondaryTextView
+            android:id="@+id/shake_sdk_input_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/shake_sdk_EditTextHint"/>
+        <com.shakebugs.shake.internal.ui.base.view.ShakeEditView
+            android:theme="@style/shake_sdk_EditTextHandle"
+            android:gravity="top"
+            android:id="@+id/shake_sdk_input_edit_text"
+            android:background="@android:color/transparent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3.5dp"
+            style="@style/shake_sdk_EditTextInput"/>
+    </LinearLayout>
+    <ImageView
+        android:id="@+id/shake_sdk_input_required_dot"
+        android:visibility="gone"
+        android:layout_width="7dp"
+        android:layout_height="7dp"
+        android:layout_marginTop="5.5dp"
+        android:layout_marginStart="2dp"
+        app:srcCompat="@drawable/shake_sdk_unread_message_indicator"/>
+</LinearLayout>

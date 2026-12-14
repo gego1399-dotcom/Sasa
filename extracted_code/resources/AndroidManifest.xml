@@ -1,0 +1,1193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="2382"
+    android:versionName="14.15.0"
+    android:compileSdkVersion="36"
+    android:compileSdkVersionCodename="16"
+    android:requiredSplitTypes="base__abi,base__density"
+    android:splitTypes=""
+    package="com.talabat"
+    platformBuildVersionCode="36"
+    platformBuildVersionName="16">
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="36"/>
+    <supports-screens
+        android:anyDensity="true"
+        android:smallScreens="true"
+        android:normalScreens="true"
+        android:largeScreens="true"
+        android:resizeable="true"
+        android:xlargeScreens="true"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission
+        android:name="android.permission.CHANGE_WIFI_STATE"
+        android:maxSdkVersion="28"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="com.appboy.AppboyGcmReceiver"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30"/>
+    <uses-feature
+        android:name="android.hardware.sensor.accelerometer"
+        android:required="true"/>
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false"/>
+    <queries>
+        <package android:name="kw.gov.paci.PACIMobileID"/>
+        <package android:name="com.google.android.apps.maps"/>
+        <package android:name="com.google.android.apps.mapslite"/>
+        <package android:name="com.autonavi.minimap"/>
+        <package android:name="com.baidu.BaiduMap"/>
+        <package android:name="com.waze"/>
+        <package android:name="ru.yandex.yandexnavi"/>
+        <package android:name="ru.yandex.yandexmaps"/>
+        <package android:name="com.citymapper.app.release"/>
+        <package android:name="net.osmand"/>
+        <package android:name="net.osmand.plus"/>
+        <package android:name="ru.dublgis.dgismobile"/>
+        <package android:name="com.tencent.map"/>
+        <package android:name="com.here.app.maps"/>
+        <package android:name="com.huawei.maps.app"/>
+        <package android:name="com.alk.copilot.mapviewer"/>
+        <package android:name="com.tomtom.gplay.navapp"/>
+        <package android:name="com.tomtom.gplay.navapp.gofleet"/>
+        <package android:name="com.sygic.truck"/>
+        <package android:name="nl.flitsmeister"/>
+        <package android:name="nl.flitsmeister.flux"/>
+        <package android:name="com.nhn.android.nmap"/>
+        <package android:name="net.daum.android.map"/>
+        <package android:name="com.skt.tmap.ku"/>
+        <package android:name="cz.seznam.mapy"/>
+        <package android:name="com.mmi.maps"/>
+        <package android:name="com.tranzmate"/>
+        <package android:name="org.rajman.neshan.traffic.tehran.navigator"/>
+        <package android:name="com.xample.airnavigation"/>
+        <package android:name="mobi.foo.zaincash"/>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.samsung.android.spay"/>
+        <package android:name="com.samsung.android.samsungpay.gear"/>
+        <package android:name="catch_.me_.if_.you_.can_"/>
+        <package android:name="cc.madkite.freedom"/>
+        <package android:name="com.allinone.free"/>
+        <package android:name="com.alephzain.framaroot"/>
+        <package android:name="com.amphoras.hidemyroot"/>
+        <package android:name="com.amphoras.hidemyrootadfree"/>
+        <package android:name="com.formyhm.hiderootPremium"/>
+        <package android:name="com.formyhm.hideroot"/>
+        <package android:name="com.android.vending.billing.InAppBillingService.COIN"/>
+        <package android:name="com.android.vending.billing.InAppBillingService.LUCK"/>
+        <package android:name="com.androVM.vmconfig"/>
+        <package android:name="com.anydesk.anydeskandroid"/>
+        <package android:name="com.applisto.appcloner"/>
+        <package android:name="com.baseappfull.fwd"/>
+        <package android:name="com.bignox.app"/>
+        <package android:name="com.bluestacks"/>
+        <package android:name="com.bluestacks.accelerometerui"/>
+        <package android:name="com.bluestacks.appfinder"/>
+        <package android:name="com.bluestacks.appmart"/>
+        <package android:name="com.bluestacks.home"/>
+        <package android:name="com.charles.lpoqasert"/>
+        <package android:name="com.chelpus.lackypatch"/>
+        <package android:name="com.chelpus.luckypatcher"/>
+        <package android:name="com.cih.game_cih"/>
+        <package android:name="com.devadvance.rootcloak"/>
+        <package android:name="com.devadvance.rootcloak2"/>
+        <package android:name="com.devadvance.rootcloakplus"/>
+        <package android:name="com.dimonvideo.luckypatcher"/>
+        <package android:name="com.ddmnq.dundidevhelper"/>
+        <package android:name="com.dv.marketmod.installer"/>
+        <package android:name="com.google.android.launcher.layouts.genymotion"/>
+        <package android:name="com.kingo.root"/>
+        <package android:name="com.kingroot.kinguser"/>
+        <package android:name="com.koushikdutta.rommanager"/>
+        <package android:name="com.koushikdutta.rommanager.license"/>
+        <package android:name="com.koushikdutta.superuser"/>
+        <package android:name="com.microvirt.download"/>
+        <package android:name="com.microvirt.market"/>
+        <package android:name="com.microvirt.tools"/>
+        <package android:name="com.migu.agent"/>
+        <package android:name="com.migu.controller"/>
+        <package android:name="com.mumu.launcher"/>
+        <package android:name="com.mumu.store"/>
+        <package android:name="com.noshufou.android.su"/>
+        <package android:name="com.noshufou.android.su.elite"/>
+        <package android:name="com.ramdroid.appquarantine"/>
+        <package android:name="com.ramdroid.appquarantinepro"/>
+        <package android:name="com.redfinger.filemanager"/>
+        <package android:name="com.redfinger.monitor"/>
+        <package android:name="com.saurik.substrate"/>
+        <package android:name="com.smedialink.oneclickroot"/>
+        <package android:name="com.solohsu.android.edxp.manager"/>
+        <package android:name="com.teamviewer.host.market"/>
+        <package android:name="com.teamviewer.quicksupport.market"/>
+        <package android:name="com.thirdparty.superuser"/>
+        <package android:name="com.topjohnwu.magisk"/>
+        <package android:name="com.vphone.launcher"/>
+        <package android:name="com.xmodgame"/>
+        <package android:name="com.yellowes.su"/>
+        <package android:name="com.zachspong.temprootremovejb"/>
+        <package android:name="com.zhiqupk.root.global"/>
+        <package android:name="de.robv.android.xposed.installer"/>
+        <package android:name="eu.chainfire.adbd"/>
+        <package android:name="eu.chainfire.flash"/>
+        <package android:name="eu.chainfire.liveboot"/>
+        <package android:name="eu.chainfire.mobileodin.pro"/>
+        <package android:name="eu.chainfire.pryfi"/>
+        <package android:name="eu.chainfire.recently"/>
+        <package android:name="eu.chainfire.stickmount"/>
+        <package android:name="eu.chainfire.stickmount.pro"/>
+        <package android:name="eu.chainfire.supersu"/>
+        <package android:name="eu.chainfire.triangleaway"/>
+        <package android:name="me.weishu.kernelsu"/>
+        <package android:name="me.yourbay.airfrozen"/>
+        <package android:name="org.appspot.apprtc"/>
+        <package android:name="org.meowcat.edxposed.manager"/>
+        <package android:name="me.bmax.apatch"/>
+        <package android:name="com.sand.airdroid"/>
+        <package android:name="com.splashtop.sos"/>
+        <package android:name="com.splashtop.remote.business"/>
+        <package android:name="com.splashtop.remote.pad.v2"/>
+        <package android:name="com.zoho.assist"/>
+        <package android:name="com.koushikdutta.vysor"/>
+        <package android:name="com.sand.airdroidbiz"/>
+        <package android:name="com.splashtop.streamer.csrs"/>
+        <package android:name="com.zoho.remoteplugin.universal"/>
+        <package android:name="com.zoho.vault"/>
+        <package android:name="com.zoho.remoteplugin.unattended"/>
+        <package android:name="com.teamviewer.quicksupport.addon.universal"/>
+        <package android:name="com.anydesk.adcontrol.ad1"/>
+        <package android:name="com.sand.airdroidkids"/>
+        <package android:name="com.rifsxd.ksunext"/>
+        <package android:name="io.github.huskydg.magisk"/>
+        <package android:name="io.github.vvb2060.magisk"/>
+        <package android:name="me.garfieldhan.apatch.next"/>
+        <package android:name="com.cloud.rtcgesture"/>
+        <package android:name="com.android.appstores"/>
+        <package android:name="com.android.expansiontools"/>
+        <package android:name="com.zixun.cmp"/>
+        <package android:name="com.sukisu.ultra"/>
+        <intent>
+            <action android:name="android.nfc.action.TECH_DISCOVERED"/>
+        </intent>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.facebook.lite"/>
+        <package android:name="mobi.foo.benefitpay.pay"/>
+        <package android:name="mobi.foo.benefit"/>
+        <package android:name="mobi.foo.benefittest"/>
+        <package android:name="mobi.foo.benefitdev"/>
+        <intent>
+            <action android:name="com.huawei.hms.core.aidlservice"/>
+        </intent>
+        <intent>
+            <action android:name="com.huawei.hms.core"/>
+        </intent>
+        <package android:name="com.huawei.hff"/>
+        <package android:name="com.huawei.hms"/>
+        <package android:name="com.huawei.hwid"/>
+        <package android:name="com.huawei.hwid.tv"/>
+        <package android:name="com.huawei.works"/>
+    </queries>
+    <uses-permission android:name="com.amazon.privacypass.ATTEST"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-feature
+        android:glEsVersion="0x20000"
+        android:required="true"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <permission
+        android:name="com.talabat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.talabat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <permission
+        android:name="com.talabat.permission.PROCESS_PUSH_MSG"
+        android:protectionLevel="signature"/>
+    <permission
+        android:name="com.talabat.permission.PUSH_PROVIDER"
+        android:protectionLevel="signature"/>
+    <permission
+        android:name="com.talabat.permission.PUSH_WRITE_PROVIDER"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.talabat.permission.PROCESS_PUSH_MSG"/>
+    <uses-permission android:name="com.talabat.permission.PUSH_PROVIDER"/>
+    <application
+        android:label="@string/talabat_app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:name="com.pairip.application.Application"
+        android:noHistory="true"
+        android:allowBackup="false"
+        android:largeHeap="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:requestLegacyExternalStorage="false">
+        <activity
+            android:theme="@style/FlutterSplashTheme"
+            android:name="com.talabat.FlutterLandingScreen"
+            android:exported="true"
+            android:taskAffinity=""
+            android:launchMode="singleTop"
+            android:configChanges="fontScale|layoutDirection|density|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard|locale"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="true">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/FlutterNormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="talabat"
+                    android:host="*"/>
+                <data
+                    android:scheme="talabatweb"
+                    android:host="*"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/kuwait"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/bahrain"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ksa"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/oman"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/uae"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/qatar"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/egypt"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/jordan"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/iraq"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ar/kuwait"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ar/bahrain"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ar/ksa"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ar/oman"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ar/qatar"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ar/uae"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ar/egypt"/>
+                <data
+                    android:scheme="https"
+                    android:host="www.talabat.com"
+                    android:pathPrefix="/ar/jordan"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="talabat.go.link"/>
+            </intent-filter>
+            <meta-data
+                android:name="flutter_deeplinking_enabled"
+                android:value="false"/>
+        </activity>
+        <activity-alias
+            android:theme="@style/FlutterSplashTheme"
+            android:label="@string/talabat_app_name"
+            android:icon="@mipmap/ic_launcher_kuwait"
+            android:name="com.talabat.MainActivityKuwait"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:roundIcon="@mipmap/ic_launcher_kuwait_round">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/FlutterNormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:theme="@style/FlutterSplashTheme"
+            android:label="@string/talabat_app_name"
+            android:icon="@mipmap/ic_launcher_uae"
+            android:name="com.talabat.MainActivityUae"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:roundIcon="@mipmap/ic_launcher_uae_round">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/FlutterNormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:theme="@style/FlutterSplashTheme"
+            android:label="@string/talabat_app_name"
+            android:icon="@mipmap/ic_launcher_bahrain"
+            android:name="com.talabat.MainActivityBahrain"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:roundIcon="@mipmap/ic_launcher_bahrain_round">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/FlutterNormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:theme="@style/FlutterSplashTheme"
+            android:label="@string/talabat_app_name"
+            android:icon="@mipmap/ic_launcher_qatar"
+            android:name="com.talabat.MainActivityQatar"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:roundIcon="@mipmap/ic_launcher_qatar_round">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/FlutterNormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:theme="@style/FlutterSplashTheme"
+            android:label="@string/talabat_app_name"
+            android:icon="@mipmap/ic_launcher_ramadan"
+            android:name="com.talabat.MainActivityRamadan"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:roundIcon="@mipmap/ic_launcher_ramadan_round">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/FlutterNormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:theme="@style/FlutterSplashTheme"
+            android:label="@string/talabat_app_name"
+            android:icon="@mipmap/ic_launcher"
+            android:name="com.talabat.MainActivityDefault"
+            android:enabled="true"
+            android:exported="true"
+            android:targetActivity="com.talabat.FlutterLandingScreen">
+            <meta-data
+                android:name="io.flutter.embedding.android.NormalTheme"
+                android:resource="@style/FlutterNormalTheme"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <meta-data
+            android:name="com.google.android.backup.api_key"
+            android:value="unused"/>
+        <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="fb219995491457376"/>
+        <meta-data
+            android:name="com.facebook.sdk.ClientToken"
+            android:value="f75f36fa8833387b7ac19faa0361cc7f"/>
+        <meta-data
+            android:name="asset_statements"
+            android:resource="@string/asset_statements"/>
+        <meta-data
+            android:name="search-engine"
+            android:resource="@xml/noindex"/>
+        <meta-data
+            android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+            android:value="true"/>
+        <receiver
+            android:name="com.adjust.sdk.AdjustReferrerReceiver"
+            android:permission="android.permission.INSTALL_PACKAGES"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.talabat.TalabatFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDwdKIfeK13ObOs1UIHfrH4_bnR-NgnGyI"/>
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version"/>
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@mipmap/ic_launcher"/>
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/ds_primary_100"/>
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2"/>
+        <meta-data
+            android:name="com.google.android.gms.wallet.api.enabled"
+            android:value="true"/>
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2"/>
+        <meta-data
+            android:name="io.flutter.embedding.android.EnablePlatformIsolates"
+            android:value="false"/>
+        <meta-data
+            android:name="io.flutter.embedding.android.EnableImpeller"
+            android:value="false"/>
+        <provider
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.InAppWebViewFileProvider"
+            android:exported="false"
+            android:authorities="com.talabat.flutter_inappwebview_android.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths"/>
+        </provider>
+        <activity
+            android:name="com.braze.ui.BrazeWebViewActivity"
+            android:exported="false"/>
+        <activity
+            android:name="com.braze.ui.activities.ContentCardsActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Braze.PushTrampoline.Transparent"
+            android:name="com.braze.push.NotificationTrampolineActivity"
+            android:exported="false"
+            android:taskAffinity=".NotificationTrampolineActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:autoRemoveFromRecents="true"/>
+        <receiver
+            android:name="com.braze.push.BrazePushReceiver"
+            android:exported="false"/>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.talabat.androidx-startup">
+            <meta-data
+                android:name="com.deliveryhero.adtechsdk.video.VideoModuleInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.talabat.performance.kit.appstartup.AppStartupInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.google.maps.android.utils.attribution.AttributionIdInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.work.WorkManagerInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <uses-library
+            android:name="com.amazon.privacypass"
+            android:required="false"/>
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:io.flutter.plugins.firebase.analytics.FlutterFirebaseAppRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:io.flutter.plugins.firebase.database.FlutterFirebaseAppRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:io.flutter.plugins.firebase.crashlytics.FlutterFirebaseAppRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false"/>
+        <provider
+            android:name="io.flutter.plugins.imagepicker.ImagePickerFileProvider"
+            android:exported="false"
+            android:authorities="com.talabat.flutter.image_provider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/flutter_image_picker_file_paths"/>
+        </provider>
+        <service
+            android:name="com.google.android.gms.metadata.ModuleDependencies"
+            android:enabled="false"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES"/>
+            </intent-filter>
+            <meta-data
+                android:name="photopicker_activity:0:required"
+                android:value=""/>
+        </service>
+        <service
+            android:name="com.talabat.live_activity_plugin.LiveNotificationService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Order tracking notification with animated progress bar that must continue displaying and updating while the user&apos;s food delivery is in progress, even when the app is not in the foreground."/>
+        </service>
+        <activity
+            android:theme="@style/Base.Theme"
+            android:name="com.talabat.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:launchMode="singleTop"/>
+        <provider
+            android:name="dev.fluttercommunity.plus.share.ShareFileProvider"
+            android:exported="false"
+            android:authorities="com.talabat.flutter.share_provider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/flutter_share_file_paths"/>
+        </provider>
+        <receiver
+            android:name="dev.fluttercommunity.plus.share.SharePlusPendingIntent"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="EXTRA_CHOSEN_COMPONENT"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+            android:exported="false"/>
+        <receiver
+            android:name="com.braze.BrazeFlushPushDeliveryReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.braze.FLUSH_EVENTS"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.baseflow.geolocator.GeolocatorLocationService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="location"/>
+        <receiver
+            android:name="flutter.plugins.country_geofence_notifications.CountryGeofenceBroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/AppTheme"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.in_app_browser.InAppBrowserActivity"
+            android:exported="false"
+            android:configChanges="fontScale|layoutDirection|density|screenSize|screenLayout|orientation|keyboardHidden|keyboard|locale"/>
+        <activity
+            android:theme="@style/ThemeTransparent"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/ThemeTransparent"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/ThemeTransparent"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivitySingleInstance"
+            android:exported="false"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:theme="@style/ThemeTransparent"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivitySingleInstance"
+            android:exported="false"
+            android:launchMode="singleInstance"/>
+        <receiver
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ActionBroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <meta-data
+            android:name="io.flutter.embedded_views_preview"
+            android:value="true"/>
+        <activity
+            android:theme="@style/com_facebook_activity_theme"
+            android:name="com.facebook.FacebookActivity"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <activity
+            android:name="com.facebook.CustomTabActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="fbconnect"
+                    android:host="cct.com.talabat"/>
+            </intent-filter>
+        </activity>
+        <service
+            android:name="com.google.android.gms.tagmanager.TagManagerService"
+            android:enabled="true"
+            android:exported="false"/>
+        <activity
+            android:name="com.google.android.gms.tagmanager.TagManagerPreviewActivity"
+            android:exported="true"
+            android:noHistory="true">
+            <intent-filter>
+                <data android:scheme="tagmanager.c.com.talabat"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.Checkout.Light"
+            android:name="com.oppwa.mobile.connect.checkout.dialog.CheckoutActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data
+                    android:scheme="@string/oppwa_scheme"
+                    android:host="com.talabat.result"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.AppCompat"
+            android:name="com.oppwa.mobile.connect.provider.AsyncPaymentActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Oppwa.Theme.Nfc"
+            android:name="com.oppwa.mobile.connect.core.nfc.ui.NfcCardReaderActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/OppwaTheme.AppCompat.Translucent"
+            android:name="com.oppwa.mobile.connect.payment.processor.cashapppay.CashAppPayProcessorActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <data
+                    android:scheme="@string/oppwa_scheme"
+                    android:host="com.talabat.cashapppay.result"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/OppwaTheme.AppCompat.Translucent"
+            android:name="com.oppwa.mobile.connect.payment.processor.affirm.AffirmProcessorActivity"
+            android:exported="false"
+            android:launchMode="singleTask"/>
+        <provider
+            android:name="com.oppwa.mobile.connect.provider.OppwaInitProvider"
+            android:exported="false"
+            android:authorities="com.talabat.oppwa.init.provider"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <service
+            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+            android:exported="true"
+            android:visibleToInstantApps="true"/>
+        <receiver
+            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+            android:permission="com.google.android.c2dm.permission.SEND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                android:value="true"/>
+        </receiver>
+        <service
+            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:exported="false"
+            android:directBootAware="true">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="true"
+            android:exported="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.checkout.components.redirecthandler.customtab.RedirectActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="cko-redirect"
+                    android:host="redirect-callback"
+                    android:pathPrefix="/com.talabat"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.checkout.components.redirecthandler.customtab.RedirectAuthTabActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+        <activity
+            android:theme="@style/shake_sdk_AppTheme"
+            android:name="com.shakebugs.shake.ui.ShakeActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/shake_sdk_Translucent"
+            android:name="com.shakebugs.shake.ui.permissions.RequestPermissionActivity"
+            android:launchMode="singleTop"/>
+        <activity
+            android:theme="@style/shake_sdk_Translucent"
+            android:name="com.shakebugs.shake.ui.ChatLauncherActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:noHistory="true"/>
+        <service
+            android:name="com.shakebugs.shake.internal.shake.recording.ScreenRecordingService"
+            android:stopWithTask="true"
+            android:foregroundServiceType="mediaProjection"/>
+        <provider
+            android:name="com.shakebugs.shake.internal.utils.FileProvider"
+            android:exported="false"
+            android:authorities="com.talabat.com.shakebugs.shake"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/shake_sdk_file_paths"/>
+        </provider>
+        <receiver android:name="com.shakebugs.shake.internal.NotificationReceiver"/>
+        <activity
+            android:theme="@style/Theme.Address"
+            android:label="AddressEditActivity"
+            android:name="com.checkout.address.ui.edit.AddressEditActivity"
+            android:exported="false"/>
+        <service
+            android:name="com.google.firebase.sessions.SessionLifecycleService"
+            android:enabled="false"
+            android:exported="false"/>
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:exported="false"
+            android:authorities="com.talabat.firebaseinitprovider"
+            android:initOrder="100"
+            android:directBootAware="true"/>
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="@bool/enable_system_job_service_default"
+            android:exported="true"
+            android:directBootAware="false"/>
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:enabled="@bool/enable_system_foreground_service_default"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true"/>
+        <provider
+            android:name="org.jetbrains.compose.resources.AndroidContextProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.talabat.resources.AndroidContextProvider"/>
+        <provider
+            android:name="com.facebook.internal.FacebookInitProvider"
+            android:exported="false"
+            android:authorities="com.talabat.FacebookInitProvider"/>
+        <receiver
+            android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="io.sentry.android.core.SentryPerformanceProvider"
+            android:exported="false"
+            android:authorities="com.talabat.SentryPerformanceProvider"
+            android:initOrder="200"/>
+        <activity
+            android:name="androidx.compose.ui.tooling.PreviewActivity"
+            android:exported="true"/>
+        <uses-library
+            android:name="android.ext.adservices"
+            android:required="false"/>
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct"/>
+        </service>
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false"/>
+        <receiver
+            android:name="com.huawei.hms.support.api.push.PushMsgReceiver"
+            android:permission="com.talabat.permission.PROCESS_PUSH_MSG"
+            android:exported="true"
+            android:directBootAware="true">
+            <intent-filter>
+                <action android:name="com.huawei.intent.action.PUSH_DELAY_NOTIFY"/>
+                <action android:name="com.huawei.intent.action.PUSH"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.huawei.hms.support.api.push.PushReceiver"
+            android:permission="com.talabat.permission.PROCESS_PUSH_MSG"
+            android:exported="true"
+            android:directBootAware="true">
+            <intent-filter>
+                <action android:name="com.huawei.android.push.intent.REGISTRATION"/>
+                <action android:name="com.huawei.android.push.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.huawei.hms.support.api.push.service.HmsMsgService"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":pushservice"
+            android:directBootAware="true">
+            <intent-filter>
+                <action android:name="com.huawei.push.msg.NOTIFY_MSG"/>
+                <action android:name="com.huawei.push.msg.PASSBY_MSG"/>
+            </intent-filter>
+        </service>
+        <provider
+            android:name="com.huawei.hms.support.api.push.PushProvider"
+            android:readPermission="com.talabat.permission.PUSH_PROVIDER"
+            android:writePermission="com.talabat.permission.PUSH_WRITE_PROVIDER"
+            android:exported="true"
+            android:authorities="com.talabat.huawei.push.provider"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:push"
+            android:value="push:6.7.0.300"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:push:push"
+            android:value="1"/>
+        <activity
+            android:name="com.huawei.hms.support.api.push.TransActivity"
+            android:exported="false"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:ads-identifier"
+            android:value="ads-identifier:3.4.62.300"/>
+        <provider
+            android:name="com.huawei.hms.aaid.InitProvider"
+            android:exported="false"
+            android:authorities="com.talabat.aaidinitprovider"
+            android:initOrder="500"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:opendevice"
+            android:value="opendevice:6.7.0.300"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:opendevice:push"
+            android:value="1"/>
+        <provider
+            android:name="com.adjust.sdk.SystemLifecycleContentProvider"
+            android:exported="false"
+            android:authorities="com.talabat.adjust-lifecycle-provider"/>
+        <activity
+            android:name="mobi.foo.benefitinapp.activity.TransactionStatusActivity"
+            android:screenOrientation="portrait"/>
+        <meta-data
+            android:name="com.huawei.hms.map.version"
+            android:value="6.2.0.300"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:maps"
+            android:value="maps:6.11.2.301"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:maps:huawei_module_huaweimaps"
+            android:value="24"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:base"
+            android:value="base:6.11.0.302"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:base:hmscore"
+            android:value="1"/>
+        <meta-data
+            android:name="availableLoaded"
+            android:value="yes"/>
+        <meta-data
+            android:name="com.huawei.hms.client.service.name:dynamic-api"
+            android:value="dynamic-api:1.0.25.300"/>
+        <meta-data
+            android:name="com.huawei.hms.min_api_level:dynamic-api:huawei_module_dynamicloader"
+            android:value="11"/>
+        <activity
+            android:theme="@style/Theme.PlayCore.Transparent"
+            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+            android:exported="false"
+            android:stateNotNeeded="true"/>
+        <activity
+            android:theme="@style/Base_Translucent"
+            android:name="com.huawei.hms.activity.BridgeActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:screenOrientation="behind"
+            android:configChanges="fontScale|layoutDirection|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|locale"
+            android:hardwareAccelerated="true">
+            <meta-data
+                android:name="hwc-theme"
+                android:value="androidhwext:style/Theme.Emui.Translucent"/>
+        </activity>
+        <activity
+            android:name="com.huawei.hms.activity.EnableServiceActivity"
+            android:exported="false"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden"/>
+        <provider
+            android:name="com.huawei.agconnect.core.provider.AGConnectInitializeProvider"
+            android:exported="false"
+            android:authorities="com.talabat.AGCInitializeProvider"/>
+        <service
+            android:name="com.huawei.agconnect.core.ServiceDiscovery"
+            android:exported="false"/>
+        <provider
+            android:name="io.sentry.ndk.SentryNdkPreloadProvider"
+            android:exported="false"
+            android:authorities="com.talabat.SentryNdkPreloadProvider"
+            android:initOrder="2000000000"/>
+        <activity
+            android:name="com.pairip.licensecheck.LicenseActivity"
+            android:exported="false"/>
+        <meta-data
+            android:name="com.android.vending.splits.required"
+            android:value="true"/>
+        <meta-data
+            android:name="com.android.stamp.source"
+            android:value="https://play.google.com/store"/>
+        <meta-data
+            android:name="com.android.stamp.type"
+            android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data
+            android:name="com.android.vending.splits"
+            android:resource="@xml/splits0"/>
+        <meta-data
+            android:name="com.android.vending.derived.apk.id"
+            android:value="3"/>
+    </application>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+</manifest>

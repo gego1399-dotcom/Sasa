@@ -1,0 +1,1049 @@
+{
+  "type": "OrderTrackingScreen",
+  "composition": {
+    "body": {
+      "extend_behind_app_bar": true,
+      "background_color": "neutralWhite",
+      "app_bar_background_color": "transparent",
+      "show_rounded_background": true,
+      "close_button": null,
+      "min_height_bottom_sheet": 0.38,
+      "trailing_action": null,
+      "status_bar_brightness": "light",
+      "close_button_icon_color": "neutral100",
+      "layout": "body"
+    },
+    "bottom_sheet": null,
+    "floating_action_button": null
+  },
+  "common_tracking_event_attributes": {
+    "shop_name": "McDonald's",
+    "order_id": "1737038813",
+    "order_pickup": false,
+    "delivery_status": "order_delivering",
+    "screen_type": "order_confirmation",
+    "cn_type": "overallorderlate",
+    "eta_lower": "09/05/2024 08:05:00",
+    "eta_median": "09/05/2024 08:09:10",
+    "eta_upper": "09/05/2024 08:10:00",
+    "time_change_label_displayed": true
+  },
+  "meta": {
+    "polling_interval_milliseconds": 20000
+  },
+  "widgets": {
+    "stack_widget": {
+      "type": "Stack",
+      "data": {
+        "children": [
+          {
+            "type": "ImageBanner",
+            "data": {
+              "background": {
+                "url": "https://picsum.photos/seed/picsum/2000/2000",
+                "style": {
+                  "background_color": "primary100",
+                  "fill_width": true,
+                  "fill_height": true,
+                  "image_height": 350.0,
+                  "overlay_color": "overlay45"
+                }
+              }
+            }
+          },
+          {
+            "type": "FluidComponent",
+            "data": {
+              "component": {
+                "id": "active-order",
+                "template_id": "otp-active-order-container",
+                "template_hash": "otp-active-order-hash",
+                "metadata": {
+                  "tracking": {}
+                },
+                "properties": {
+                  "order_container": {
+                    "id": "active-order",
+                    "template_id": "active-order-container",
+                    "template_hash": "active-order-container-hash",
+                    "metadata": {
+                      "tracking": {}
+                    },
+                    "properties": {
+                      "title_highlighted": "Sit tight, ",
+                      "title_highlighted_style": "@heading1",
+                      "title_highlighted_color": "@neutralWhite",
+                      "title_body": "we're on it",
+                      "title_body_color": "@neutralWhite",
+                      "title_body_style": "@heading1",
+                      "cells": [
+                        {
+                          "properties": {
+                            "background_color": "@tertiary100",
+                            "deeplink": "",
+                            "description": "Five Guys",
+                            "leading_icon": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_MASTER_LOGO_300x300638575041674202485.jpg",
+                            "sub_title": "Estimated arrival",
+                            "title": "11:45am-11:55am",
+                            "animation": "https://images.dhmedia.io/image/talabat/poh/order-status/order_placed_v2.json",
+                            "animation_repeat_count": "infinite",
+                            "height": "1",
+                            "width": "300",
+                            "tag_text": "Order placed",
+                            "trailing_icon": "",
+                            "title_body_color": "@neutral100",
+                            "tracking_key": "1744444188",
+                            "sub_title_color": "@neutral70",
+                            "shadow": null
+                          },
+                          "id": "active-order-item-1",
+                          "template_id": "active-order-item",
+                          "template_hash": "active-order-item-hash",
+                          "metadata": {
+                            "tracking": {
+                              "on_click_events": [
+                                {
+                                  "name": "order_tracking_widget.clicked",
+                                  "type": "GA",
+                                  "action": "talabat://?s=/order-tracking&orderId=1744444188",
+                                  "attributes": {
+                                    "screenType": "home",
+                                    "screenName": "Home Screen",
+                                    "eventOrigin": "order_lifecycle_widget",
+                                    "deliveryStatus": "order_confirming",
+                                    "transactionId": "1744451546",
+                                    "orderId": "1744444188",
+                                    "shopId": "726694",
+                                    "shopType": "Food"
+                                  }
+                                }
+                              ],
+                              "on_shown_events": [
+                                {
+                                  "name": "order_tracking_widget.shown",
+                                  "type": "GA",
+                                  "attributes": {
+                                    "screenType": "home",
+                                    "screenName": "Home Screen",
+                                    "eventOrigin": "order_lifecycle_widget",
+                                    "deliveryStatus": "order_confirming",
+                                    "transactionId": "1744451546",
+                                    "orderId": "1744444188",
+                                    "shopId": "726694",
+                                    "shopType": "Food"
+                                  },
+                                  "cache_key": "1744444188_Confirming",
+                                  "cache_reset_when": [
+                                    "refresh"
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "templates": [
+                {
+                  "schema_version": "v2",
+                  "id": "otp-active-order-container",
+                  "hash": "otp-active-order-hash",
+                  "type": "positioned",
+                  "bottom": "@s",
+                  "left": "0",
+                  "right": "0",
+                  "child": "$order_container"
+                },
+                {
+                  "schema_version": "v2",
+                  "id": "active-order-container",
+                  "hash": "active-order-container-hash",
+                  "type": "container",
+                  "child": {
+                    "type": "column",
+                    "cross_axis_alignment": "start",
+                    "children": [
+                      {
+                        "type": "padding",
+                        "padding": {
+                          "type": "edge_insets@symmetric",
+                          "horizontal": "@s"
+                        },
+                        "child": {
+                          "type": "rich_text",
+                          "max_lines": 2,
+                          "text": {
+                            "type": "text_span",
+                            "text": "$title_highlighted",
+                            "style": "$title_highlighted_style",
+                            "style_overrides": {
+                              "color": "$title_highlighted_color"
+                            },
+                            "children": [
+                              {
+                                "type": "text_span",
+                                "text": "$title_body",
+                                "style": "$title_body_style",
+                                "style_overrides": {
+                                  "color": "$title_body_color"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "type": "sized_box",
+                        "height": "@xs"
+                      },
+                      {
+                        "type": "container",
+                        "height": "128",
+                        "child": {
+                          "type": "list_view@separated",
+                          "padding": {
+                            "type": "edge_insets@symmetric",
+                            "horizontal": "@s"
+                          },
+                          "scroll_direction": "horizontal",
+                          "separators": [
+                            {
+                              "type": "sized_box",
+                              "width": "@xxs"
+                            }
+                          ],
+                          "children": "$cells"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "schema_version": "v2",
+                  "id": "active-order-item",
+                  "hash": "active-order-item-hash",
+                  "type": "impression_detector",
+                  "tracking_key": "$tracking_key",
+                  "child": {
+                    "type": "gesture_detector",
+                    "on_tap": "$deeplink",
+                    "child": {
+                      "type": "container",
+                      "width": "$width",
+                      "padding": {
+                        "type": "edge_insets@all",
+                        "value": "@s"
+                      },
+                      "decoration": {
+                        "color": "$background_color",
+                        "border_radius": {
+                          "type": "border_radius@all",
+                          "radius": {
+                            "type": "radius@circular",
+                            "value": "@s"
+                          }
+                        },
+                        "box_shadow": "$shadow"
+                      },
+                      "child": {
+                        "type": "column",
+                        "cross_axis_alignment": "start",
+                        "children": [
+                          {
+                            "type": "row",
+                            "vertical_alignment": "center",
+                            "children": [
+                              {
+                                "type": "container",
+                                "alignment": "center",
+                                "width": "32",
+                                "height": "32",
+                                "clip_behavior": "hard_edge",
+                                "decoration": {
+                                  "type": "shape_decoration",
+                                  "shape": {
+                                    "type": "rounded_rectangle_border",
+                                    "border_radius": {
+                                      "type": "border_radius@all",
+                                      "radius": {
+                                        "type": "radius@circular",
+                                        "value": 16
+                                      }
+                                    }
+                                  },
+                                  "color": "@neutralWhite"
+                                },
+                                "foreground_decoration": {
+                                  "type": "box_decoration",
+                                  "shape": "circle",
+                                  "border": {
+                                    "type": "border@all",
+                                    "color": "@neutral04",
+                                    "width": 1
+                                  }
+                                },
+                                "child": {
+                                  "type": "image",
+                                  "image": "$leading_icon",
+                                  "fit": "cover"
+                                }
+                              },
+                              {
+                                "width": "12",
+                                "type": "sized_box"
+                              },
+                              {
+                                "type": "expanded",
+                                "child": {
+                                  "type": "text",
+                                  "text": "$description",
+                                  "style": "@subheading2",
+                                  "style_overrides": {
+                                    "color": "@neutral100"
+                                  },
+                                  "max_lines": "1",
+                                  "overflow": "ellipsis"
+                                }
+                              },
+                              {
+                                "width": "16",
+                                "type": "sized_box"
+                              },
+                              {
+                                "type": "ds_tag",
+                                "design_type": "bold",
+                                "tag_color": "black",
+                                "text": "$tag_text",
+                                "horizontal_alignment": "trailing"
+                              }
+                            ]
+                          },
+                          {
+                            "height": "8",
+                            "type": "sized_box"
+                          },
+                          {
+                            "type": "row",
+                            "cross_axis_alignment": "center",
+                            "children": [
+                              {
+                                "type": "expanded",
+                                "child": {
+                                  "type": "column",
+                                  "cross_axis_alignment": "start",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "accessibility_label": "$sub_title",
+                                      "text": "$sub_title",
+                                      "style": "@body1",
+                                      "style_overrides": {
+                                        "color": "$sub_title_color"
+                                      },
+                                      "max_lines": "1",
+                                      "overflow": "ellipsis"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "accessibility_label": "$title",
+                                      "text": "$title",
+                                      "style": "@heading0",
+                                      "style_overrides": {
+                                        "color": "$title_body_color"
+                                      },
+                                      "max_lines": "1",
+                                      "overflow": "ellipsis"
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "width": "12",
+                                "type": "sized_box"
+                              },
+                              {
+                                "type": "container",
+                                "height": 56,
+                                "width": 56,
+                                "alignment": "centerRight",
+                                "child": {
+                                  "type": "lottie_animation",
+                                  "animation": "$animation",
+                                  "animation_repeat_count": "$animation_repeat_count"
+                                }
+                              },
+                              {
+                                "type": "container",
+                                "alignment": "centerRight",
+                                "child": {
+                                  "type": "image",
+                                  "image": "$trailing_icon",
+                                  "height": 24,
+                                  "width": 24,
+                                  "match_text_direction": true
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "style": {
+        "has_imperfect_line": true,
+        "device_height_percentage": 40,
+        "background_color": "neutralWhite"
+      }
+    },
+    "order_progress_update": {
+      "type": "OrderProgress",
+      "data": {
+        "header": "Estimated arrival",
+        "title": "5 minutes",
+        "subtitle": "Your order is delayed, but it's on the way and will be with you at 12:10pm. We're sorry to keep you waiting 🧡",
+        "footer": null,
+        "badge": {
+          "data": {
+            "text": "On the way"
+          },
+          "style": {
+            "text_color": "neutralWhite",
+            "background_color": "neutral100"
+          }
+        },
+        "progress_bars": [
+          {
+            "width": 1,
+            "fill": 1.0
+          },
+          {
+            "width": 2,
+            "fill": 1.0
+          },
+          {
+            "width": 1,
+            "fill": 0.89
+          }
+        ],
+        "style": {
+          "background_color": "tertiary100"
+        }
+      }
+    },
+    "large_vertical_spacing": {
+      "style": {
+        "height": 24.0
+      },
+      "type": "Spacing"
+    },
+    "rider_info": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Mughees",
+        "subtitle": null,
+        "text": "is your delivery hero for today",
+        "image_url": null,
+        "leading_image": "https://images.deliveryhero.io/image/talabat/poh/remix/fast-delivery-spot-icon-ltr.png",
+        "trailing_widget": {
+          "type": "RatioImage",
+          "data": {
+            "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png",
+            "image_ratio": "oneToOne",
+            "placeholder_image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png"
+          },
+          "style": {
+            "height": 36.0,
+            "width": 81.0
+          }
+        },
+        "on_tap": {
+          "type": "ShowBottomSheet",
+          "text": "Contact",
+          "tag": null,
+          "args": {
+            "widgets": {
+              "rider_contact": {
+                "type": "BasicBottomSheet",
+                "data": {
+                  "title": "How would you like to get in touch?",
+                  "text": "Mughees currently on the road. To prioritize their safety, hold off on calling them just now.",
+                  "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/delivery-bike-talabat-orange.png",
+                  "alignment": "center",
+                  "buttons": [
+                    {
+                      "type": "Secondary",
+                      "text": "Chat",
+                      "icon": "dsMessage",
+                      "on_click": {
+                        "type": "DeepLink",
+                        "text": "Chat",
+                        "args": {
+                          "link": "talabat://?s=rc&orderId=1737038813",
+                          "tracking_event_name": "contact_option_clicked",
+                          "feature_name": null,
+                          "tracking_event_attributes": {
+                            "contactOption": "message_rider"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "Primary",
+                      "text": "Call",
+                      "icon": "dsPhoneFilled",
+                      "on_click": {
+                        "type": "Dialer",
+                        "text": "Call",
+                        "args": {
+                          "phone_number": "+971525294395",
+                          "tracking_event_name": "contact_option_clicked",
+                          "feature_name": null,
+                          "tracking_event_attributes": {
+                            "contactOption": "call_rider"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "layouts": [
+              {
+                "name": "rider_contact_layout",
+                "column": [
+                  "rider_contact"
+                ],
+                "header": null
+              }
+            ]
+          }
+        },
+        "actions": [],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "rider_tip": {
+      "type": "RiderTip",
+      "style": null,
+      "data": {
+        "title": "Thank him with a tip",
+        "on_info_click": {
+          "type": "DeepLink",
+          "args": {
+            "link": "talabat://?s=rti&order_id=1737038813"
+          },
+          "tracking": {
+            "uri": "tracking:order_tracking.rider_tip_on_info_click",
+            "attributes": null
+          }
+        },
+        "chips": [
+          {
+            "text": "AED 4 🍦",
+            "on_click": {
+              "type": "DeepLink",
+              "args": {
+                "link": "talabat://?s=rt&order_id=1737038813&tip_value=4.00"
+              },
+              "tracking": {
+                "uri": "tracking:order_tracking.tip_rider_clicked",
+                "attributes": null
+              }
+            }
+          },
+          {
+            "text": "AED 8 🌯",
+            "on_click": {
+              "type": "DeepLink",
+              "args": {
+                "link": "talabat://?s=rt&order_id=1737038813&tip_value=8.00"
+              },
+              "tracking": {
+                "uri": "tracking:order_tracking.tip_rider_clicked",
+                "attributes": null
+              }
+            }
+          },
+          {
+            "text": "AED 10 🍔",
+            "on_click": {
+              "type": "DeepLink",
+              "args": {
+                "link": "talabat://?s=rt&order_id=1737038813&tip_value=10.00"
+              },
+              "tracking": {
+                "uri": "tracking:order_tracking.tip_rider_clicked",
+                "attributes": null
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ipm_banner": {
+      "type": "BasicBanner",
+      "data": {
+        "title": "Last month, AED 124 could've been yours",
+        "text": "Don't miss out next time",
+        "link_text": "Apply now",
+        "background_color": "primary10",
+        "image_url": "https://images.deliveryhero.io/image/talabat/home/order-tracking-banners/ar/adcb-projected-otp-saving-v1.png",
+        "on_click": {
+          "type": "DeepLink",
+          "text": null,
+          "args": {
+            "link": "talabat://?s=/cobranded-credit-card&source=order_tracking_banner",
+            "tracking_event_name": "banner_clicked",
+            "feature_name": null,
+            "tracking_event_attributes": {
+              "screenName": "Order Confirmation Screen",
+              "screenType": "order_confirmation",
+              "bannerName": "co-branded_credit_card_benefits_page",
+              "bannerId": "UAE_ADCB-DynamicSavings_AUG"
+            }
+          }
+        },
+        "on_load": null,
+        "on_visible": {
+          "type": "None",
+          "tracking": {
+            "tracking_event_name": "banner_shown",
+            "feature_name": null,
+            "tracking_event_attributes": {
+              "screenName": "Order Confirmation Screen",
+              "screenType": "order_confirmation",
+              "bannerName": "co-branded_credit_card_benefits_page",
+              "bannerId": "UAE_ADCB-DynamicSavings_AUG"
+            }
+          }
+        }
+      },
+      "style": {
+        "text_color": null,
+        "background_color": "primary10",
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": 0.0,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "delivery_address": {
+      "type": "BasicInfo",
+      "data": {
+        "header": "Delivering to",
+        "title": "🏠 Apartment",
+        "subtitle": null,
+        "text": "139,  1,  7, Al Azhar Street, Bedda Bn Ammar",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null,
+        "actions": [],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "grocery_looking_glass": {
+      "type": "LookingGlassV2",
+      "style": {
+        "text_color": null,
+        "background_color": "tertiary100",
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      },
+      "data": {
+        "title": "Shop while you wait",
+        "title_style": null,
+        "title_segments": null,
+        "text": "Check out these best sellers",
+        "sub_title_style": null,
+        "text_segments": null,
+        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Lulu_logo638422839483275000.png",
+        "on_click": {
+          "type": "DeepLink",
+          "text": "",
+          "args": {
+            "link": "talabat://?c=ae&s=mv&bid=701089",
+            "tracking_event_name": "shop_clicked",
+            "feature_name": null,
+            "tracking_event_attributes": {
+              "screenName": "looking_glass",
+              "screenType": "order_tracking",
+              "shopId": 701089,
+              "listingPageType": "darkstore",
+              "widgetType": "looking_glass",
+              "widgetName": "item_carousel",
+              "itemsNumber": 7,
+              "configId": "833e4a58-0f16-4311-ad34-524a705303c2",
+              "eventOrigin": "looking_glass",
+              "shopClickOrigin": "looking_glass"
+            }
+          }
+        },
+        "on_load": {
+          "type": "None",
+          "tracking": {
+            "uri": "tracking:<order_tracking>.<looking_glass_on_load>",
+            "attributes": {
+              "tracking_attributes": {
+                "screenName": "looking_glass",
+                "shopId": 701089,
+                "listingPageType": "darkstore",
+                "itemsNumber": 7,
+                "screenType": "order_confirmation",
+                "widgetType": "looking_glass",
+                "widgetName": "grocery_looking_glass",
+                "configId": "833e4a58-0f16-4311-ad34-524a705303c2"
+              },
+              "tracking_event_name": "widget_shown",
+              "feature_name": "looking_glass"
+            }
+          }
+        },
+        "items": [
+          {
+            "title": "L'usine Sliced White Bread, 600g",
+            "highlighted_text": "AED 4.6",
+            "strikethrough_text": null,
+            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/CPG/Almarai/6281007044417.png",
+            "on_click": {
+              "type": "DeepLink",
+              "text": "",
+              "args": {
+                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=1265044_EA",
+                "tracking_event_name": "shop_clicked",
+                "feature_name": null,
+                "tracking_event_attributes": {
+                  "screenName": "looking_glass",
+                  "screenType": "order_tracking",
+                  "shopId": 701089,
+                  "listingPageType": "darkstore",
+                  "widgetType": "looking_glass",
+                  "widgetName": "item_carousel",
+                  "itemsNumber": 7,
+                  "configId": "833e4a58-0f16-4311-ad34-524a705303c2",
+                  "eventOrigin": "looking_glass",
+                  "shopClickOrigin": "looking_glass"
+                }
+              }
+            },
+            "style": {
+              "highlighted_text_color": "neutral100",
+              "strike_through_text_color": "neutral55",
+              "background_color": "neutralWhite"
+            }
+          },
+          {
+            "title": "Al Ain Bottled Drinking Water, 6x1.5L",
+            "highlighted_text": "AED 5.95",
+            "strikethrough_text": null,
+            "image_url": "https://images.deliveryhero.io/image/product-information-management/66cdca813d2b0eefb6f194f2.jpg",
+            "on_click": {
+              "type": "DeepLink",
+              "text": "",
+              "args": {
+                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=453496_EA",
+                "tracking_event_name": "shop_clicked",
+                "feature_name": null,
+                "tracking_event_attributes": {
+                  "screenName": "looking_glass",
+                  "screenType": "order_tracking",
+                  "shopId": 701089,
+                  "listingPageType": "darkstore",
+                  "widgetType": "looking_glass",
+                  "widgetName": "item_carousel",
+                  "itemsNumber": 7,
+                  "configId": "833e4a58-0f16-4311-ad34-524a705303c2",
+                  "eventOrigin": "looking_glass",
+                  "shopClickOrigin": "looking_glass"
+                }
+              }
+            },
+            "style": {
+              "highlighted_text_color": "neutral100",
+              "strike_through_text_color": "neutral55",
+              "background_color": "neutralWhite"
+            }
+          },
+          {
+            "title": "Mini All Butter Croissant 12pcs",
+            "highlighted_text": "AED 14.4",
+            "strikethrough_text": null,
+            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Kuwait/2200003436372.jpg",
+            "on_click": {
+              "type": "DeepLink",
+              "text": "",
+              "args": {
+                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=975511_CH1",
+                "tracking_event_name": "shop_clicked",
+                "feature_name": null,
+                "tracking_event_attributes": {
+                  "screenName": "looking_glass",
+                  "screenType": "order_tracking",
+                  "shopId": 701089,
+                  "listingPageType": "darkstore",
+                  "widgetType": "looking_glass",
+                  "widgetName": "item_carousel",
+                  "itemsNumber": 7,
+                  "configId": "833e4a58-0f16-4311-ad34-524a705303c2",
+                  "eventOrigin": "looking_glass",
+                  "shopClickOrigin": "looking_glass"
+                }
+              }
+            },
+            "style": {
+              "highlighted_text_color": "neutral100",
+              "strike_through_text_color": "neutral55",
+              "background_color": "neutralWhite"
+            }
+          },
+          {
+            "title": "Mint Leaves 1 Bunch",
+            "highlighted_text": "AED 0.95",
+            "strikethrough_text": null,
+            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Egypt/952860-1.jpg",
+            "on_click": {
+              "type": "DeepLink",
+              "text": "",
+              "args": {
+                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=952860_EA",
+                "tracking_event_name": "shop_clicked",
+                "feature_name": null,
+                "tracking_event_attributes": {
+                  "screenName": "looking_glass",
+                  "screenType": "order_tracking",
+                  "shopId": 701089,
+                  "listingPageType": "darkstore",
+                  "widgetType": "looking_glass",
+                  "widgetName": "item_carousel",
+                  "itemsNumber": 7,
+                  "configId": "833e4a58-0f16-4311-ad34-524a705303c2",
+                  "eventOrigin": "looking_glass",
+                  "shopClickOrigin": "looking_glass"
+                }
+              }
+            },
+            "style": {
+              "highlighted_text_color": "neutral100",
+              "strike_through_text_color": "neutral55",
+              "background_color": "neutralWhite"
+            }
+          },
+          {
+            "title": "Onion Bag, 2kg",
+            "highlighted_text": "AED 10.95",
+            "strikethrough_text": null,
+            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Lulu_Fresh/797576-01.jpg",
+            "on_click": {
+              "type": "DeepLink",
+              "text": "",
+              "args": {
+                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=797576_EA",
+                "tracking_event_name": "shop_clicked",
+                "feature_name": null,
+                "tracking_event_attributes": {
+                  "screenName": "looking_glass",
+                  "screenType": "order_tracking",
+                  "shopId": 701089,
+                  "listingPageType": "darkstore",
+                  "widgetType": "looking_glass",
+                  "widgetName": "item_carousel",
+                  "itemsNumber": 7,
+                  "configId": "833e4a58-0f16-4311-ad34-524a705303c2",
+                  "eventOrigin": "looking_glass",
+                  "shopClickOrigin": "looking_glass"
+                }
+              }
+            },
+            "style": {
+              "highlighted_text_color": "neutral100",
+              "strike_through_text_color": "neutral55",
+              "background_color": "neutralWhite"
+            }
+          },
+          {
+            "title": "Almarai Full Fat Fresh Milk, 2L",
+            "highlighted_text": "AED 12.1",
+            "strikethrough_text": null,
+            "image_url": "https://images.deliveryhero.io/image/product-information-management/65a135f622c717544bfb3db9.png",
+            "on_click": {
+              "type": "DeepLink",
+              "text": "",
+              "args": {
+                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=7548_EA",
+                "tracking_event_name": "shop_clicked",
+                "feature_name": null,
+                "tracking_event_attributes": {
+                  "screenName": "looking_glass",
+                  "screenType": "order_tracking",
+                  "shopId": 701089,
+                  "listingPageType": "darkstore",
+                  "widgetType": "looking_glass",
+                  "widgetName": "item_carousel",
+                  "itemsNumber": 7,
+                  "configId": "833e4a58-0f16-4311-ad34-524a705303c2",
+                  "eventOrigin": "looking_glass",
+                  "shopClickOrigin": "looking_glass"
+                }
+              }
+            },
+            "style": {
+              "highlighted_text_color": "neutral100",
+              "strike_through_text_color": "neutral55",
+              "background_color": "neutralWhite"
+            }
+          },
+          {
+            "title": "Coriander Leaves 1 Bunch",
+            "highlighted_text": "AED 0.95",
+            "strikethrough_text": null,
+            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Egypt/952803-1.jpg",
+            "on_click": {
+              "type": "DeepLink",
+              "text": "",
+              "args": {
+                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=952803_EA",
+                "tracking_event_name": "shop_clicked",
+                "feature_name": null,
+                "tracking_event_attributes": {
+                  "screenName": "looking_glass",
+                  "screenType": "order_tracking",
+                  "shopId": 701089,
+                  "listingPageType": "darkstore",
+                  "widgetType": "looking_glass",
+                  "widgetName": "item_carousel",
+                  "itemsNumber": 7,
+                  "configId": "833e4a58-0f16-4311-ad34-524a705303c2",
+                  "eventOrigin": "looking_glass",
+                  "shopClickOrigin": "looking_glass"
+                }
+              }
+            },
+            "style": {
+              "highlighted_text_color": "neutral100",
+              "strike_through_text_color": "neutral55",
+              "background_color": "neutralWhite"
+            }
+          }
+        ]
+      }
+    },
+    "order_details": {
+      "type": "OrderDetails",
+      "data": {
+        "header": "Your order from",
+        "title": "McDonald's",
+        "subtitle": "Al Muwaiji",
+        "text": null,
+        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/McD_TheToken_1235_RGB_3638150984784989016.jpg",
+        "items": [
+          {
+            "text": "Happy Meal Chickenburger with Fries",
+            "quantity": 1,
+            "subtext": "Orange Juice Small, English Book, Extra Mayonnaise"
+          },
+          {
+            "text": "Iced Spanish Latte",
+            "quantity": 1,
+            "subtext": "No Add On"
+          }
+        ],
+        "actions": [],
+        "actions_messages": []
+      }
+    },
+    "support": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Support",
+        "subtitle": null,
+        "text": "Order #1737038813",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null,
+        "actions": [
+          {
+            "type": "DeepLink",
+            "text": "Help Center",
+            "args": {
+              "link": "talabat://?s=ghc&i=1737038813",
+              "tracking_event_name": "helpcentre_link_clicked",
+              "feature_name": null,
+              "tracking_event_attributes": {}
+            }
+          }
+        ],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    }
+  },
+  "layouts": [
+    {
+      "name": "body",
+      "column": [
+        "stack_widget",
+        "large_vertical_spacing",
+        "rider_info",
+        "large_vertical_spacing",
+        "rider_tip",
+        "large_vertical_spacing",
+        "ipm_banner",
+        "large_vertical_spacing",
+        "delivery_address",
+        "large_vertical_spacing",
+        "grocery_looking_glass",
+        "order_details",
+        "support"
+      ],
+      "header": null
+    }
+  ]
+}

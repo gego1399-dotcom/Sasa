@@ -1,0 +1,369 @@
+{
+  "default": 2000,
+  "groups": {
+    "high_end_device_group": {
+      "devices": [
+        "SM-G985F",
+        "SM-G996N"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 874,
+        "TTI_restaurantMenu": 700,
+        "TTI_restaurantList": 200,
+        "TTI_cart": 569,
+        "TTI_checkout": 671,
+        "TTI_shopList": 738,
+        "TTI_shopMenu": 150,
+        "TTI_shopCart": 963,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 118,
+        "TTI_dineInCheckout": 182
+      }
+    },
+    "iphone_family": {
+      "devices": [
+        "iPhone10,1",
+        "iPhone10,4"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 1308,
+        "TTI_restaurantMenu": 200,
+        "TTI_restaurantList": 120,
+        "TTI_cart": 400,
+        "TTI_checkout": 1786,
+        "TTI_shopList": 100,
+        "TTI_shopMenu": 1890,
+        "TTI_shopCart": 1502,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 1105,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_3": {
+      "devices": [
+        "SM-S921U"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 1150,
+        "TTI_restaurantList": 1000,
+        "TTI_restaurantMenu": 616,
+        "TTI_cart": 579,
+        "TTI_checkout": 686,
+        "TTI_shopList": 694,
+        "TTI_shopMenu": 946,
+        "TTI_shopCart": 720,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 589,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_4": {
+      "devices": [
+        "iPhone13,3"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 1541,
+        "TTI_restaurantList": 1580,
+        "TTI_restaurantMenu": 753,
+        "TTI_cart": 857,
+        "TTI_checkout": 816,
+        "TTI_shopList": 788,
+        "TTI_shopMenu": 1252,
+        "TTI_shopCart": 900,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 524,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_5": {
+      "devices": [
+        "SM-F721B"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 1150,
+        "TTI_restaurantMenu": 662,
+        "TTI_restaurantList": 1000,
+        "TTI_cart": 605,
+        "TTI_checkout": 624,
+        "TTI_shopList": 473,
+        "TTI_shopMenu": 894,
+        "TTI_shopCart": 900,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 711,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_6": {
+      "devices": [
+        "CPH2557"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 1550,
+        "TTI_restaurantMenu": 867,
+        "TTI_restaurantList": 2000,
+        "TTI_cart": 760,
+        "TTI_checkout": 803,
+        "TTI_shopList": 2000,
+        "TTI_shopMenu": 2000,
+        "TTI_shopCart": 2000,
+        "TTI_pickupList": 2000,
+        "TTI_dineInCheckout": 2000,
+        "TTI_dineInList": 711
+      }
+    },
+    "group_7": {
+      "devices": [
+        "iPhone12,3"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 500,
+        "TTI_restaurantMenu": 500,
+        "TTI_restaurantList": 500,
+        "TTI_cart": 500,
+        "TTI_checkout": 500,
+        "TTI_shopList": 500,
+        "TTI_shopMenu": 500,
+        "TTI_shopCart": 500,
+        "TTI_pickupList": 500,
+        "TTI_dineInList": 500,
+        "TTI_dineInCheckout": 500
+      }
+    },
+    "group_8": {
+      "devices": [
+        "iPhone15,2"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 1200,
+        "TTI_restaurantMenu": 200,
+        "TTI_restaurantList": 120,
+        "TTI_cart": 400,
+        "TTI_checkout": 1786,
+        "TTI_shopList": 100,
+        "TTI_shopMenu": 1890,
+        "TTI_shopCart": 1502,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 1105,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_9": {
+      "devices": [
+        "Redmi 6A"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 2000,
+        "TTI_restaurantMenu": 2000,
+        "TTI_restaurantList": 2000,
+        "TTI_cart": 2000,
+        "TTI_checkout": 2000,
+        "TTI_shopList": 2000,
+        "TTI_shopMenu": 2000,
+        "TTI_shopCart": 2000,
+        "TTI_pickupList": 2000,
+        "TTI_dineInList": 711,
+        "TTI_dineInCheckout": 2000
+      }
+    },
+    "group_11": {
+      "devices": [
+        "iPhone17,1"
+      ],
+      "thresholds": {
+        "TTI_home": 229,
+        "appStartToInteractive": 479,
+        "TTI_restaurantMenu": 153,
+        "TTI_restaurantList": 166,
+        "TTI_cart": 131,
+        "TTI_checkout": 160,
+        "TTI_shopList": 139,
+        "TTI_shopMenu": 140,
+        "TTI_shopCart": 137,
+        "TTI_pickupList": 271,
+        "TTI_dineInList": 138,
+        "TTI_dineInCheckout": 127
+      }
+    },
+    "group_12": {
+      "devices": [
+        "SM-S918B",
+        "SM-S918U1"
+      ],
+      "thresholds": {
+        "TTI_home": 480,
+        "appStartToInteractive": 1909,
+        "TTI_restaurantMenu": 366,
+        "TTI_restaurantList": 424,
+        "TTI_cart": 247,
+        "TTI_checkout": 307,
+        "TTI_shopList": 245,
+        "TTI_shopMenu": 215,
+        "TTI_shopCart": 186,
+        "TTI_dineInCheckout": 165,
+        "TTI_dineInList": 182,
+        "TTI_pickupList": 674
+      }
+    },
+    "hydralab_android_stk_l22": {
+      "devices": [
+        "STK-L22"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 500,
+        "TTI_restaurantMenu": 500,
+        "TTI_restaurantList": 500,
+        "TTI_cart": 500,
+        "TTI_checkout": 500,
+        "TTI_shopList": 500,
+        "TTI_shopMenu": 500,
+        "TTI_shopCart": 500,
+        "TTI_pickupList": 500,
+        "TTI_dineInList": 500,
+        "TTI_dineInCheckout": 500
+      }
+    },
+    "hydralab_android_infinix_x6525d": {
+      "devices": [
+        "Infinix X6525D"
+      ],
+      "thresholds": {
+        "TTI_home": 1400,
+        "appStartToInteractive": 1600,
+        "TTI_restaurantMenu": 600,
+        "TTI_restaurantList": 800,
+        "TTI_cart": 500,
+        "TTI_checkout": 300,
+        "TTI_shopList": 500,
+        "TTI_shopMenu": 200,
+        "TTI_shopCart": 100,
+        "TTI_pickupList": 600,
+        "TTI_dineInList": 1000,
+        "TTI_dineInCheckout": 1100
+      }
+    },
+    "hydralab_android_cph2273": {
+      "devices": [
+        "CPH2273"
+      ],
+      "thresholds": {
+        "TTI_home": 1800,
+        "appStartToInteractive": 2000,
+        "TTI_restaurantMenu": 500,
+        "TTI_restaurantList": 900,
+        "TTI_cart": 400,
+        "TTI_checkout": 300,
+        "TTI_shopList": 200,
+        "TTI_shopMenu": 700,
+        "TTI_shopCart": 300,
+        "TTI_pickupList": 1400,
+        "TTI_dineInList": 300,
+        "TTI_dineInCheckout": 800
+      }
+    },
+    "hydralab_android_tecno_kl4": {
+      "devices": [
+        "TECNO KL4"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 500,
+        "TTI_restaurantMenu": 500,
+        "TTI_restaurantList": 500,
+        "TTI_cart": 500,
+        "TTI_checkout": 500,
+        "TTI_shopList": 500,
+        "TTI_shopMenu": 500,
+        "TTI_shopCart": 500,
+        "TTI_pickupList": 500,
+        "TTI_dineInList": 500,
+        "TTI_dineInCheckout": 500
+      }
+    },
+    "hydralab_android_rmx3834": {
+      "devices": [
+        "RMX3834"
+      ],
+      "thresholds": {
+        "TTI_home": 1428,
+        "appStartToInteractive": 5401,
+        "TTI_restaurantMenu": 950,
+        "TTI_restaurantList": 1587,
+        "TTI_cart": 447,
+        "TTI_checkout": 534,
+        "TTI_shopList": 831,
+        "TTI_shopMenu": 342,
+        "TTI_shopCart": 399,
+        "TTI_pickupList": 2874,
+        "TTI_dineInList": 200,
+        "TTI_dineInCheckout": 300
+      }
+    },
+    "hydralab_ios_iphone_xs_max": {
+      "devices": [
+        "iPhone11,6"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 500,
+        "TTI_restaurantMenu": 500,
+        "TTI_restaurantList": 500,
+        "TTI_cart": 500,
+        "TTI_checkout": 500,
+        "TTI_shopList": 500,
+        "TTI_shopMenu": 500,
+        "TTI_shopCart": 500,
+        "TTI_pickupList": 500,
+        "TTI_dineInList": 500,
+        "TTI_dineInCheckout": 500
+      }
+    },
+    "hydralab_android_sm_f966b": {
+      "devices": [
+        "SM-F966B"
+      ],
+      "thresholds": {
+        "TTI_home": 200,
+        "appStartToInteractive": 400,
+        "TTI_restaurantMenu": 100,
+        "TTI_restaurantList": 300,
+        "TTI_cart": 100,
+        "TTI_checkout": 100,
+        "TTI_shopList": 100,
+        "TTI_shopMenu": 100,
+        "TTI_shopCart": 100,
+        "TTI_pickupList": 400,
+        "TTI_dineInList": 100,
+        "TTI_dineInCheckout": 200
+      }
+    },
+    "hydralab_android_pixel_9_pro_fold": {
+      "devices": [
+        "Pixel 9 Pro Fold"
+      ],
+      "thresholds": {
+        "TTI_home": 500,
+        "appStartToInteractive": 500,
+        "TTI_restaurantMenu": 500,
+        "TTI_restaurantList": 500,
+        "TTI_cart": 500,
+        "TTI_checkout": 500,
+        "TTI_shopList": 500,
+        "TTI_shopMenu": 500,
+        "TTI_shopCart": 500,
+        "TTI_pickupList": 500,
+        "TTI_dineInList": 500,
+        "TTI_dineInCheckout": 500
+      }
+    }
+  }
+}

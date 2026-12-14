@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/shake_sdk_button_attachment_root"
+    android:layout_width="@dimen/shake_sdk_attachment_item_width"
+    android:layout_height="@dimen/shake_sdk_attachment_item_height">
+    <FrameLayout
+        android:layout_gravity="center"
+        android:id="@+id/shake_sdk_button_add_file"
+        android:layout_width="36dp"
+        android:layout_height="36dp">
+        <com.shakebugs.shake.internal.ui.base.view.ShakeSecondaryIconView
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="0x7f080228"/>
+    </FrameLayout>
+</FrameLayout>

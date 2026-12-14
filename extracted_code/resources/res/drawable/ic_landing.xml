@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/ds_primary_100"/>
+    <item
+        android:gravity="center"
+        android:height="150dp"
+        android:width="150dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/ds_primary_100"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:height="65dp"
+        android:width="65dp"
+        android:drawable="@drawable/ic_launch_icon"/>
+</layer-list>

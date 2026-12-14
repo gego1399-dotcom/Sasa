@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/_oppwa_nfc_enable_button_background__0_res_0x7f080028">
+    <target
+        android:name="button"
+        android:animation="@drawable/_oppwa_nfc_enable_button_background__1_res_0x7f080029"/>
+</animated-vector>

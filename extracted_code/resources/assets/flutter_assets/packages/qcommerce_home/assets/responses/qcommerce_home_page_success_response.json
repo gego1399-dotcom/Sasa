@@ -1,0 +1,323 @@
+{
+  "components": [
+    {
+      "type": "shop_types",
+      "items": [
+        {
+          "id": "1",
+          "title": "Groceries",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Store%20type%20filters/Grocery%20stores.png"
+        },
+        {
+          "id": "2",
+          "title": "Fresh Produce UAE",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Store%20type%20filters/Fresh.png"
+        },
+        {
+          "id": "3",
+          "title": "World Foods",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Store%20type%20filters/World%20foods.png"
+        },
+        {
+          "id": "4",
+          "title": "Roasteries",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Store%20type%20filters/Roasteries.png"
+        },
+        {
+          "id": "5",
+          "title": "Pets",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Store%20type%20filters/Pets.png"
+        },
+        {
+          "id": "6",
+          "title": "Tech",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Store%20type%20filters/Tech.png"
+        },
+        {
+          "id": "7",
+          "title": "Home",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Store%20type%20filters/Home.png"
+        }
+      ]
+    },
+    {
+      "type": "display_banner_ads",
+      "auto_scroll_delay_milliseconds": 2100,
+      "auto_scroll_enabled": true,
+      "background_color": "0xFFFFFFFF",
+      "indicator_active_color": "0xFFF55905",
+      "indicator_inactive_color": "0xFFE5E5E5",
+      "indicator_pager_spacing": 12.0,
+      "indicator_size": 8.0,
+      "indicator_spacing": 8.0,
+      "indicator_type": "none",
+      "item_spacing": 4.0,
+      "border_radius": 16.0,
+      "viewport_fraction": 0.95,
+      "aspect_ratio": 0.5,
+      "ads_count": 6
+    },
+    {
+      "type": "fluid",
+      "templates": [
+        {
+          "id": "banner",
+          "type": "container",
+          "width": "infinity",
+          "child": {
+            "type": "image",
+            "height": 100,
+            "image": "$image"
+          }
+        }
+      ],
+      "components": [
+        {
+          "template_id": "banner",
+          "properties": {
+            "image": "https://i.ibb.co/VtkVpNc/image.png"
+          }
+        }
+      ],
+      "background_color": "#F9F6F0"
+    },
+    {
+      "type": "vendor_collection_with_banner",
+      "banner_image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Frame%2026081091.png",
+      "background_color": "#F9F6F0",
+      "tag": {
+        "title": "So so Fresh",
+        "style_type": "promo"
+      },
+      "layout_type": "staggered_grid",
+      "items": [
+        {
+          "hero_image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Frame%2026081087.png",
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/talabat_mart_logo638422835039114476.png",
+          "branch_id": 600398,
+          "is_migrated": false,
+          "is_darkstore": true,
+          "delivery_time": "20 mins",
+          "name": "Layer 1",
+          "is_tpro": true,
+          "tags": [
+            {
+              "title": "Fresh",
+              "style_type": "promo"
+            }
+          ],
+          "shop_sponsoring": {
+            "placement": "shop_list:list"
+          },
+          "vendor_status": 2
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/talabat_mart_logo638422835039114476.png",
+          "branch_id": 600398,
+          "is_migrated": false,
+          "is_darkstore": true,
+          "delivery_time": "20 mins",
+          "name": "Layer 1",
+          "is_tpro": true,
+          "tags": [
+            {
+              "title": "Fresh",
+              "style_type": "promo"
+            }
+          ],
+          "shop_sponsoring": {
+            "category": "groceries",
+            "type": "shop",
+            "token": "token",
+            "placement": "shop_list:list"
+          },
+          "vendor_status": 1
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/talabat_mart_logo638422835039114476.png",
+          "branch_id": 600398,
+          "is_migrated": false,
+          "is_darkstore": true,
+          "delivery_time": "20 mins",
+          "name": "Layer 1",
+          "is_tpro": true,
+          "tags": [
+            {
+              "title": "Fresh",
+              "style_type": "promo"
+            }
+          ],
+          "vendor_status": 1
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/lolo_logo638150069040898863.png",
+          "branch_id": 701716,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "89 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Viva_logo638422842474358539.png",
+          "branch_id": 656896,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "48 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Al_Maya_Final_Logo638378738039213150.png",
+          "branch_id": 641002,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "55 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        }
+      ]
+    },
+    {
+      "type": "vendor_collection",
+      "title": "Delivery under 30 mins",
+      "tag": {
+        "title": "Fresh",
+        "style_type": "promo"
+      },
+      "layout_type": "horizontal",
+      "items": [
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/talabat_mart_logo638422835039114476.png",
+          "branch_id": 600398,
+          "is_migrated": false,
+          "is_darkstore": true,
+          "delivery_time": "20 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/lolo_logo638150069040898863.png",
+          "branch_id": 701716,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "89 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Viva_logo638422842474358539.png",
+          "branch_id": 656896,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "48 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Al_Maya_Final_Logo638378738039213150.png",
+          "branch_id": 641002,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "55 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/NWM_LOGO_2638170679346432001.jpg",
+          "branch_id": 704665,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "56 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Safestway_signage_2__637496363354035662.jpg",
+          "branch_id": 632165,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "62 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/MS_Logo638181824777499437.PNG",
+          "branch_id": 702983,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "54 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Adnoc_Oasis_Logo_OAS_637241860257542014.jpg",
+          "branch_id": 636031,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "32 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/lifco_image_6380665747345638066574735103384.png",
+          "branch_id": 665687,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "54 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Allday_Market_200x180600x638217157352694596.jpg",
+          "branch_id": 674291,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "46 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Layer_1_637028136056583309.jpg",
+          "branch_id": 38692,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "54 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        },
+        {
+          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/logo_637458958434414900.jpg",
+          "branch_id": 35279,
+          "is_migrated": true,
+          "is_darkstore": false,
+          "delivery_time": "39 mins",
+          "name": "Layer 1",
+          "is_tpro": true
+        }
+      ]
+    },
+    {
+      "type": "organic_list_filters",
+      "title": "Browse stores",
+      "items": [
+        {
+          "id": "offers",
+          "title": "Offers"
+        },
+        {
+          "id": "free_delivery",
+          "title": "Free delivery"
+        },
+        {
+          "id": "under_30_mins",
+          "title": "Under 30 mins"
+        },
+        {
+          "id": "tpro",
+          "title": "TPro"
+        }
+      ]
+    }
+  ]
+}

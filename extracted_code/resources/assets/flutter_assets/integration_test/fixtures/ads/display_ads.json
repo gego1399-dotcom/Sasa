@@ -1,0 +1,128 @@
+{
+  "templates": [
+    {
+      "loading_indicator": {
+        "base_color": "@skeletonLoader",
+        "child": {
+          "children": [
+            {
+              "height": "@l",
+              "type": "sized_box"
+            },
+            {
+              "child": {
+                "decoration": {
+                  "border_radius": {
+                    "radius": "@xxs",
+                    "type": "border_radius@circular"
+                  },
+                  "color": "@neutralWhite",
+                  "type": "box_decoration"
+                },
+                "height": "28",
+                "type": "container"
+              },
+              "padding": {
+                "horizontal": "@s",
+                "type": "edge_insets@symmetric"
+              },
+              "type": "padding"
+            },
+            {
+              "height": "@xs",
+              "type": "sized_box"
+            },
+            {
+              "type": "ignore_pointer",
+              "child": {
+                "children": [
+                  {
+                    "type": "pager",
+                    "auto_scroll_enabled": "false",
+                    "item_spacing": "@xxxs",
+                    "viewport_fraction": "0.941",
+                    "aspect_ratio": "0.5",
+                    "children": [
+                      {
+                        "decoration": {
+                          "border_radius": {
+                            "radius": "@radiusL",
+                            "type": "border_radius@circular"
+                          },
+                          "color": "@neutralWhite",
+                          "type": "box_decoration"
+                        },
+                        "type": "container"
+                      },
+                      {
+                        "decoration": {
+                          "border_radius": {
+                            "radius": "@radiusL",
+                            "type": "border_radius@circular"
+                          },
+                          "color": "@neutralWhite",
+                          "type": "box_decoration"
+                        },
+                        "type": "container"
+                      },
+                      {
+                        "decoration": {
+                          "border_radius": {
+                            "radius": "@radiusL",
+                            "type": "border_radius@circular"
+                          },
+                          "color": "@neutralWhite",
+                          "type": "box_decoration"
+                        },
+                        "type": "container"
+                      }
+                    ]
+                  }
+                ],
+                "type": "column"
+              }
+            }
+          ],
+          "type": "column"
+        },
+        "direction": "$shimmer_direction",
+        "highlight_color": "@neutralWhite",
+        "type": "shimmer"
+      },
+      "type": "display_ads",
+      "hash": "display_ads_hash",
+      "id": "display_ads",
+      "schema_version": "v2"
+    }
+  ],
+  "component": {
+    "id": "display_ads",
+    "template_id": "display_ads",
+    "template_hash": "display_ads_hash",
+    "properties": {
+      "hide_favourite": false,
+      "is_selected": false,
+      "shimmer_direction": "ltr",
+      "hide_pro_tag": false
+    },
+    "metadata": {
+      "tracking": {
+        "on_load_events": null,
+        "on_shown_events": null,
+        "on_swipe_events": null,
+        "on_click_events": null
+      },
+      "id": null,
+      "component_id": "food_pre_search_screen_image",
+      "cache_key": "food_pre_search_screen_image_0",
+      "ads_count": 10,
+      "ad_types": [
+        "tb_partner_banner_app"
+      ],
+      "ext": {
+        "screen": "presearch",
+        "vertical": "restaurants"
+      }
+    }
+  }
+}

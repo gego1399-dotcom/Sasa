@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingLeft="20dp"
+    android:paddingTop="36dp"
+    android:paddingRight="20dp"
+    android:paddingBottom="36dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.shakebugs.shake.internal.ui.base.view.ShakeHeadingView
+        android:textAppearance="@style/shake_sdk_Headline2"
+        android:gravity="center"
+        android:id="@+id/shake_sdk_dialog_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/shake_sdk_dialog_items"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="27dp"/>
+</LinearLayout>

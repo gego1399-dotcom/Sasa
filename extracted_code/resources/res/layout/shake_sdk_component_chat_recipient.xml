@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="3.5dp"
+    app:layout_constrainedWidth="true"
+    app:layout_constraintWidth_percent="0.8">
+    <com.shakebugs.shake.internal.ui.base.view.ShakeSecondaryCardView
+        android:id="@+id/shake_sdk_chat_bubble_recipient_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/shake_sdk_secondary_color"
+        app:cardCornerRadius="22dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/shake_sdk_chat_bubble_recipient_time"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <com.shakebugs.shake.internal.ui.base.view.ShakePrimaryTextView
+                android:theme="@style/shake_sdk_EditTextHandle"
+                android:textAppearance="@style/shake_sdk_ChatBubbleRecipientText"
+                android:autoLink="web"
+                android:id="@+id/shake_sdk_chat_bubble_recipient_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="9dp"
+                android:layout_marginBottom="11.5dp"
+                android:maxWidth="214dp"
+                android:textIsSelectable="true"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"/>
+        </LinearLayout>
+    </com.shakebugs.shake.internal.ui.base.view.ShakeSecondaryCardView>
+    <com.shakebugs.shake.internal.ui.base.view.ShakeSecondaryTextView
+        android:textAppearance="@style/shake_sdk_ChatBubbleTimeText"
+        android:gravity="start"
+        android:id="@+id/shake_sdk_chat_bubble_recipient_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3.5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/shake_sdk_chat_bubble_recipient_bg"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

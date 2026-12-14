@@ -1,0 +1,214 @@
+{
+  "timestamp": "2025-11-05T07:57:52.6880297+00:00",
+  "hasserror": false,
+  "error": null,
+  "base_url": "https://images.deliveryhero.io/image/talabat/",
+  "result": {
+    "delivery_mode": null,
+    "vendors": [
+      {
+        "vendor_image": "sbk-_Logo_UAE_Resize_637841335921870270.jpg",
+        "cuisines": [
+          {
+            "id": 1116,
+            "na": "Coffee",
+            "sl": "coffee"
+          },
+          {
+            "id": 91,
+            "na": "Breakfast",
+            "sl": "breakfast"
+          },
+          {
+            "id": 954,
+            "na": "Bakery",
+            "sl": "bakery"
+          }
+        ],
+        "discount_txt": "",
+        "gem_discount_txt": "",
+        "promotion_txt": "",
+        "exact_match": true,
+        "total_ratings": "1000",
+        "is_tstar": false,
+        "tstar_desc": null,
+        "delivery_icon_type": "GREEN",
+        "delivery_text": null,
+        "delay_text": null,
+        "is_new_restaurant": false,
+        "pickup_time": "10 min",
+        "pickup_distance": "100km",
+        "is_favorite": false,
+        "tags": null,
+        "offerCampaignId": "",
+        "offerCampaignControlId": "",
+        "products": [],
+        "chain_id": 645356,
+        "branch_name": "Starbucks, Al Wasl Drive Thru",
+        "vertical_type": 0,
+        "is_grl_enabled": false,
+        "is_dark_store": false,
+        "is_tgo": true,
+        "is_talabat_pro": false,
+        "is_migrated": false,
+        "menu_type": 1,
+        "vendor_id": 673268,
+        "vendor_name": "Starbucks, Al Wasl Drive Thru",
+        "vendor_status": 0,
+        "rating": 4.7,
+        "rating_txt": "Awesome",
+        "price_tag": 0,
+        "delivery_time": 27,
+        "time_estimation": "20 - 35 mins",
+        "delivery_charges": 9,
+        "delivery_charges_type": 0,
+        "is_sponsored": true,
+        "sponsored": {
+          "cat": "kword_search",
+          "type": "cpc",
+          "token": "b9eFqNa4wSA0GLQrjZu/F30K4AMHqdLeTl69ogMtdldRcxvq5KNgxqZTg+68jwW2r84oy5lyuCJWtRjqfeL6Zl6/GnjVb80w8K8YbFgW896OloNcBz38FiI82/3bXZjMdTdhD5bkKlbv8tfLKq5Mg+/nJXO3MQCKkmVjWP6FjOOpmy6iq5zr3MgMrLBHosYGVzJwWPxH/BSo7Qf1qlWXDGiGX1Bk27EaAkFkkFlVD4e74aBYztkr2G8efwY0uXh1vX5Pno2hq0RVQ1NNUPYfylc=",
+          "can_show_sponsored_tag": true
+        }
+      }
+    ],
+    "swimlanes": [],
+    "filters": [
+      {
+        "id": "SORTING",
+        "title": "Sort by",
+        "icon_name": "dsSort",
+        "selection_type": "SINGLE",
+        "component_type": "CHIP",
+        "options": [
+          {
+            "id": "RELEVANCE",
+            "title": "Recommended",
+            "slug": "recommended",
+            "is_selected": true,
+            "is_default": true
+          },
+          {
+            "id": "DELIVERY_TIME",
+            "title": "Fastest delivery",
+            "slug": "fastest-delivery",
+            "is_selected": false,
+            "is_default": false
+          },
+          {
+            "id": "RATING",
+            "title": "Ratings",
+            "slug": "ratings",
+            "is_selected": false,
+            "is_default": false
+          }
+        ]
+      },
+      {
+        "id": "DELIVERY_FEE_CENTS",
+        "title": "Free delivery",
+        "icon_name": "",
+        "selection_type": "SINGLE",
+        "component_type": "CHIP",
+        "options": [
+          {
+            "id": ":0",
+            "title": ":0",
+            "slug": ":0",
+            "is_selected": false,
+            "is_default": false
+          }
+        ]
+      },
+      {
+        "id": "PICKUP",
+        "title": "Pickup",
+        "icon_name": "dsWalkingFilled",
+        "selection_type": "SINGLE",
+        "component_type": "CHIP",
+        "options": [
+          {
+            "id": "Pickup",
+            "title": "Pickup",
+            "slug": "pickup",
+            "is_selected": false,
+            "is_default": false
+          }
+        ]
+      },
+      {
+        "id": "RATING",
+        "title": "Top rated",
+        "icon_name": "",
+        "selection_type": "SINGLE",
+        "component_type": "CHIP",
+        "options": [
+          {
+            "id": "4.0",
+            "title": "4.0",
+            "slug": "4.0",
+            "is_selected": false,
+            "is_default": false
+          }
+        ]
+      },
+      {
+        "id": "DELIVERY_TIME_MINUTES",
+        "title": "Fast delivery",
+        "icon_name": "",
+        "selection_type": "SINGLE",
+        "component_type": "CHIP",
+        "options": [
+          {
+            "id": "0:30",
+            "title": "0:30",
+            "slug": "0:30",
+            "is_selected": false,
+            "is_default": false
+          }
+        ]
+      },
+      {
+        "id": "CUISINE",
+        "title": "Cuisine",
+        "icon_name": "dsFoodBowl",
+        "selection_type": "MULTIPLE",
+        "component_type": "CHIP",
+        "options": [
+          {
+            "id": "Coffee",
+            "title": "Coffee",
+            "slug": "Coffee",
+            "is_selected": false,
+            "is_default": false
+          },
+          {
+            "id": "Breakfast",
+            "title": "Breakfast",
+            "slug": "Breakfast",
+            "is_selected": false,
+            "is_default": false
+          },
+          {
+            "id": "Bakery",
+            "title": "Bakery",
+            "slug": "Bakery",
+            "is_selected": false,
+            "is_default": false
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "counts": {
+        "returned": 50,
+        "total": 434
+      },
+      "pagination": {
+        "current_page": 0,
+        "has_more_pages": true
+      }
+    },
+    "components": null,
+    "dynamic_swimlanes": []
+  }
+}

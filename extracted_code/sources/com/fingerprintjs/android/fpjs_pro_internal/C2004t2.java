@@ -1,0 +1,23 @@
+package com.fingerprintjs.android.fpjs_pro_internal;
+
+import com.fingerprintjs.android.fpjs_pro_internal.P28427;
+import java.util.List;
+import kotlin.collections.CollectionsKt;
+
+/* renamed from: com.fingerprintjs.android.fpjs_pro_internal.t2, reason: case insensitive filesystem */
+/* loaded from: classes3.dex */
+public final class C2004t2 {
+
+    /* renamed from: c, reason: collision with root package name */
+    public static int f28440c = 1;
+
+    /* renamed from: a, reason: collision with root package name */
+    public final bh f28441a;
+
+    /* renamed from: b, reason: collision with root package name */
+    public final List f28442b = CollectionsKt.listOf(P28427.C1765h1.f27598e, P28427.C1757g1.f27590e, P28427.C1741e1.f27574e, P28427.C1871u3.f27704e, P28427.C1887w3.f27720e, P28427.C4.f27355e, P28427.C1763h.f27596e, P28427.C1738d6.f27571e, P28427.C1712a4.f27545e, P28427.C1883w.f27716e, P28427.C1834p6.f27667e, P28427.C1899y.f27732e, P28427.C1855s3.f27688e, P28427.C1783j3.f27616e, P28427.C1861t1.f27694e, P28427.H.f27390e, P28427.Z5.f27539e, P28427.C1722b6.f27555e, P28427.C1831p3.f27664e, P28427.I6.f27405e, P28427.C1906z.f27740e, P28427.C1858s6.f27691e, P28427.D3.f27362e, P28427.Q6.f27469e, P28427.M.f27430e, P28427.C1885w1.f27718e, P28427.C1747f.f27580e, P28427.W5.f27516e, P28427.C1851s.f27684e, P28427.C1845r1.f27678e, P28427.y6.f27739e, P28427.N.f27438e, P28427.C1843r.f27676e, P28427.R0.f27471e, P28427.R5.f27476e, P28427.I.f27398e, P28427.L.f27422e, P28427.C1874u6.f27707e, P28427.C1839q3.f27672e, P28427.Q0.f27463e, P28427.C1836q0.f27669e, P28427.C1739e.f27572e, P28427.P.f27454e, P28427.M1.f27432e, P28427.C1767h3.f27600e, P28427.K2.f27417e, P28427.Z3.f27537e, P28427.A4.f27339e, P28427.C1729c5.f27562e, P28427.S5.f27484e, P28427.N5.f27444e, P28427.P5.f27460e, P28427.F5.f27380e, P28427.C1730c6.f27563e, P28427.C1770h6.f27603e, P28427.C1746e6.f27579e, P28427.U5.f27500e, P28427.Y5.f27532e, P28427.P6.f27461e, P28427.M6.f27437e, P28427.J6.f27413e, P28427.S6.f27485e, P28427.F6.f27381e, P28427.W6.f27517e, P28427.U6.f27501e, P28427.Q.f27462e, P28427.R.f27470e, P28427.G6.f27389e, P28427.S.f27478e, P28427.T.f27486e, P28427.U.f27494e, P28427.W.f27510e, P28427.V.f27502e, P28427.X.f27518e, P28427.C1716b0.f27549e, P28427.Y.f27526e, P28427.C1724c0.f27557e, P28427.C1827p.f27660e, P28427.B.f27342e, P28427.C1798l2.f27631e, P28427.C1822o2.f27655e);
+
+    public C2004t2(bh bhVar) {
+        this.f28441a = bhVar;
+    }
+}

@@ -1,0 +1,360 @@
+{
+  "type": "OrderTrackingScreen",
+  "composition": {
+    "body": {
+      "extend_behind_app_bar": true,
+      "background_color": "neutralWhite",
+      "app_bar_background_color": "tertiary100",
+      "show_rounded_background": true,
+      "close_button": null,
+      "min_height_bottom_sheet": 0.38,
+      "trailing_action": null,
+      "status_bar_brightness": "dark",
+      "close_button_icon_color": "neutral100",
+      "layout": "body"
+    },
+    "bottom_sheet": null,
+    "floating_action_button": null
+  },
+  "common_tracking_event_attributes": {
+    "shop_name": "vendor_name_en",
+    "order_id": "485138513",
+    "order_pickup": false,
+    "delivery_status": "order_delivering",
+    "screen_type": "order_confirmation",
+    "cn_type": "none",
+    "eta_lower": "06/21/2021 05:38:46",
+    "eta_median": "06/21/2021 05:38:46",
+    "eta_upper": "06/21/2021 05:41:46",
+    "time_change_label_displayed": false
+  },
+  "meta": {
+    "polling_interval_milliseconds": 60000
+  },
+  "widgets": {
+    "order_status": {
+      "type": "Tag",
+      "data": {
+        "text": "Delivering"
+      },
+      "style": {
+        "text_color": "neutralWhite",
+        "background_color": "success100",
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "order_progress_update": {
+      "type": "OrderProgress",
+      "data": {
+        "header": "Estimated arrival",
+        "title": "9:35am-9:45am",
+        "subtitle": null,
+        "footer": null,
+        "badge": null,
+        "style": null
+      }
+    },
+    "tmp_banner": {
+      "type": "BasicBanner",
+      "data": {
+        "title": "sssssss is being prepared and delivered by vendor_name_en",
+        "text": "Rider call, chat, and live tracking unavailable",
+        "link_text": null,
+        "background_color": "alert30",
+        "image_url": "https://images.deliveryhero.io/image/talabat/poh/RIDER_BANNER_TMP.png",
+        "on_click": null,
+        "on_load": null,
+        "on_visible": null
+      },
+      "style": {
+        "text_color": null,
+        "background_color": "alert30",
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "where_is_my_order": {
+      "type": "BasicListItem",
+      "data": {
+        "label": "Where is my order?",
+        "descriptor": "Call vendor_name_en",
+        "leading_image": "https://images.deliveryhero.io/image/talabat/restaurants/logo_en",
+        "image_border_radius": 0.0,
+        "display_divider": true
+      },
+      "trailing_widget": {
+        "type": "RatioImage",
+        "data": {
+          "image_url": "https://images.deliveryhero.io/image/talabat/poh/TMP_VENDOR_CALL_BUTTON_NEW.png",
+          "image_ratio": "oneToOne",
+          "placeholder_image_url": "https://images.deliveryhero.io/image/talabat/poh/TMP_VENDOR_CALL_BUTTON_NEW.png"
+        },
+        "style": {
+          "height": 36.0,
+          "width": 77.0
+        }
+      },
+      "on_tap": {
+        "type": "Dialer",
+        "text": "Call",
+        "args": {
+          "phone_number": "+971501234567",
+          "tracking_event_name": "contact_option_clicked",
+          "feature_name": null,
+          "tracking_event_attributes": {
+            "contactOption": "call_shop"
+          }
+        }
+      }
+    },
+    "rider_info": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Romany",
+        "subtitle": null,
+        "text": "is your delivery hero for today",
+        "image_url": null,
+        "leading_image": "https://images.deliveryhero.io/image/talabat/poh/remix/fast-delivery-spot-icon.png",
+        "trailing_widget": {
+          "type": "RatioImage",
+          "data": {
+            "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png",
+            "image_ratio": "oneToOne",
+            "placeholder_image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png"
+          },
+          "style": {
+            "height": 36.0,
+            "width": 81.0
+          }
+        },
+        "on_tap": {
+          "type": "ShowBottomSheet",
+          "text": "Contact",
+          "tag": null,
+          "args": {
+            "widgets": {
+              "rider_contact": {
+                "type": "BasicBottomSheet",
+                "data": {
+                  "title": "How would you like to get in touch?",
+                  "text": "Romany currently on the road. To prioritize their safety, hold off on calling them just now.",
+                  "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/delivery-bike-talabat.png",
+                  "alignment": "center",
+                  "buttons": [
+                    {
+                      "type": "Secondary",
+                      "text": "Chat",
+                      "icon": "dsMessage",
+                      "on_click": {
+                        "type": "DeepLink",
+                        "text": "Chat",
+                        "args": {
+                          "link": "talabat://?s=rc&orderId=1718151691",
+                          "tracking_event_name": "contact_option_clicked",
+                          "feature_name": null,
+                          "tracking_event_attributes": {
+                            "contactOption": "message_rider"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "Primary",
+                      "text": "Call",
+                      "icon": "dsPhoneFilled",
+                      "on_click": {
+                        "type": "Dialer",
+                        "text": "Call",
+                        "args": {
+                          "phone_number": "+201272655925",
+                          "tracking_event_name": "contact_option_clicked",
+                          "feature_name": null,
+                          "tracking_event_attributes": {
+                            "contactOption": "call_rider"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "layouts": [
+              {
+                "name": "rider_contact_layout",
+                "column": [
+                  "rider_contact"
+                ],
+                "header": null
+              }
+            ]
+          }
+        },
+        "actions": [],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "xx_small_divider": {
+      "type": "Divider",
+      "style": {
+        "height": 8.0
+      }
+    },
+    "delivery_address": {
+      "type": "BasicInfo",
+      "data": {
+        "header": "Delivering to",
+        "title": "🏠 Apartment",
+        "subtitle": null,
+        "text": "44th,  25th,  45th, 23rd street, Business Bay",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "order_details": {
+      "type": "OrderDetails",
+      "data": {
+        "header": "Your order from",
+        "title": "vendor_name_en",
+        "subtitle": "area_name_en",
+        "text": null,
+        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/logo_en",
+        "items": [
+          {
+            "text": "item_english_name",
+            "quantity": 1,
+            "subtext": "english_choice_name"
+          }
+        ]
+      }
+    },
+    "payment_details": {
+      "type": "ListInfo",
+      "data": {
+        "title": "Payment details",
+        "rows": [
+          {
+            "label": "Total",
+            "value": "AED 1.23",
+            "text": "AED 1.23"
+          }
+        ]
+      }
+    },
+    "support": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Support",
+        "subtitle": null,
+        "text": "Order #485138513",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "help_center": {
+      "type": "BasicListItem",
+      "data": {
+        "label": "Help Center",
+        "descriptor": null,
+        "leading_image": null,
+        "image_border_radius": 0.0,
+        "display_divider": true
+      },
+      "trailing_widget": {
+        "type": "Icon",
+        "data": {
+          "icon": "dsChevronForward"
+        },
+        "style": {
+          "color": "neutral100"
+        }
+      },
+      "on_tap": {
+        "type": "DeepLink",
+        "text": null,
+        "args": {
+          "link": "talabat://?s=ghc&i=485138513",
+          "tracking_event_name": "helpcentre_link_clicked",
+          "feature_name": null
+        }
+      }
+    },
+    "xxx_large_vertical_spacing": {
+      "style": {
+        "background_color": "transparent",
+        "height": 144.0
+      },
+      "type": "Spacing"
+    },
+    "medium_vertical_spacing": {
+      "style": {
+        "height": 20.0
+      },
+      "type": "Spacing"
+    }
+  },
+  "layouts": [
+    {
+      "name": "body",
+      "column": [
+        "order_status",
+        "order_progress_update",
+        "tmp_banner",
+        "where_is_my_order",
+        "rider_info",
+        "delivery_address",
+        "order_details",
+        "support",
+        "help_center",
+        "xxx_large_vertical_spacing",
+        "medium_vertical_spacing"
+      ],
+      "header": null
+    }
+  ]
+}

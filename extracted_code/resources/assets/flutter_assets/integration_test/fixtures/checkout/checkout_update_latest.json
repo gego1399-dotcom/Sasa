@@ -1,0 +1,1376 @@
+{
+    "checkout": {
+        "title": "Checkout",
+        "subtitle": "Starbucks",
+        "disclaimer": null,
+        "footer": {
+            "placeOrder": {
+                "title": "Place order"
+            },
+            "total": null,
+            "stickyBanner": null,
+            "lazyFooter": {
+                "url": "https://api.talabat.com/incentives-discovery/bff/v1/footer/cart",
+                "data": {
+                    "appliedDiscount": "0.00",
+                    "areaId": 1244,
+                    "cartValue": "18.00",
+                    "deliveryMode": 0,
+                    "gemsExpiryDateUtc": "0001-01-01T00:00:00Z",
+                    "proMov": null,
+                    "shouldShowAnimation": false,
+                    "source": "checkout",
+                    "userIsPro": false,
+                    "vendorId": "660984",
+                    "vendorMov": "10.0000",
+                    "voucherAmount": null
+                },
+                "action": "POST"
+            }
+        },
+        "paymentSummary": {
+            "title": "Payment summary",
+            "feeDetails": {
+                "howFeesWork": {
+                    "linkDescription": "Read more about fees",
+                    "title": "Our fees explained",
+                    "description": "",
+                    "url": "https://blog.talabat.com/feesfaqs",
+                    "urlText": "Read about fees",
+                    "gotItCta": "Got it",
+                    "fees": [
+                        {
+                            "icon": "delivery_fee.svg",
+                            "icon_marshmallow": "dsDeliveryBikeTalabat",
+                            "description": "This is based on how far you are from the store or restaurant. The closer you are, the lower the fee.",
+                            "title": "Delivery fee",
+                            "feeType": "DeliveryFee"
+                        },
+                        {
+                            "icon": "service_fee.svg",
+                            "icon_marshmallow": "dsOnlyOnTalabatSpotIcon",
+                            "description": "This is 5% of the total order before discounts, and is capped at AED 3.90 with a minimum of AED 0.90. This fee helps to continue to provide a great experience.",
+                            "title": "Service fee",
+                            "feeType": "ServiceFee"
+                        }
+                    ]
+                },
+                "trackingInfo": {
+                    "disclaimerType": "serviceFeeInfo_External"
+                }
+            },
+            "tProBanner": null,
+            "topBanner": {
+                "url": "https://api.talabat.com/pro/v1/bff/AE/banners/dynamic-banner/topPaymentSummary",
+                "data": {
+                    "pro_benefits": {
+                        "booster_deal": {
+                            "amount": 0,
+                            "qualified": false,
+                            "reason": ""
+                        },
+                        "customer_pro_status": "INACTIVE",
+                        "delivery_fee": {
+                            "amount": 5.5,
+                            "pro_delivery_fee_mov": {
+                                "amount": 0,
+                                "is_met": false,
+                                "missing_difference": 0
+                            },
+                            "qualified": false,
+                            "reason": "VendorNotPro",
+                            "waived_off_amount": 0
+                        }
+                    },
+                    "source": "FOOD_CHECKOUT",
+                    "vendor_id": 660984,
+                    "vertical_id": 0
+                },
+                "action": "POST"
+            },
+            "items": [
+                {
+                    "title": "Subtotal",
+                    "titleColor": "neutral100",
+                    "titleStyle": "normal",
+                    "value": "AED 18.00",
+                    "valueColor": "neutral100",
+                    "valueStyle": "normal",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": null,
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "SubTotal",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 18,
+                    "tag": null,
+                    "entryPointBanner": null,
+                    "highlight": null
+                },
+                {
+                    "title": "Delivery fee",
+                    "titleColor": "neutral100",
+                    "titleStyle": "normal",
+                    "value": "AED 5.50",
+                    "valueColor": "neutral100",
+                    "valueStyle": "normal",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": "dsTooltip",
+                    "iconColor": "neutral30",
+                    "backgroundColor": null,
+                    "type": "DeliveryFee",
+                    "isTappable": true,
+                    "trackingInfo": {
+                        "disclaimerType": "deliveryFeeInfo"
+                    },
+                    "explanation": null,
+                    "amount": 5.5,
+                    "tag": null,
+                    "entryPointBanner": null,
+                    "highlight": null
+                },
+                {
+                    "title": "Service fee",
+                    "titleColor": "neutral100",
+                    "titleStyle": "normal",
+                    "value": "AED 0.90",
+                    "valueColor": "neutral100",
+                    "valueStyle": "normal",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": "dsTooltip",
+                    "iconColor": "neutral30",
+                    "backgroundColor": null,
+                    "type": "ServiceFee",
+                    "isTappable": true,
+                    "trackingInfo": {
+                        "disclaimerType": "serviceFeeInfo"
+                    },
+                    "explanation": null,
+                    "amount": 0.9,
+                    "tag": null,
+                    "entryPointBanner": null,
+                    "highlight": null
+                },
+                {
+                    "title": "Total amount",
+                    "titleColor": "neutral100",
+                    "titleStyle": "bold",
+                    "value": "AED 24.40",
+                    "valueColor": "neutral100",
+                    "valueStyle": "bold",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": null,
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "Total",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 24.4,
+                    "tag": null,
+                    "entryPointBanner": null,
+                    "highlight": null
+                }
+            ]
+        },
+        "gem": null,
+        "address": {
+            "titleIcon": "dsLocationPin",
+            "titleIconColor": "neutral100",
+            "title": "CityWalk (Al Wasl)",
+            "description": "1, 1, 1, 1",
+            "mobileNumber": "Mobile number: +971 509371038",
+            "landlineNumber": null,
+            "warning": null,
+            "latitude": 25.209052752342707,
+            "longitude": 55.26108730584383,
+            "changeAddressCta": "Change",
+            "areaId": 1244,
+            "pickupDetails": null
+        },
+        "riderTips": null,
+        "vouchers": null,
+        "binVoucher": null,
+        "amount": "24.4",
+        "branchId": 660984,
+        "deliveryArea": {
+            "id": 1244,
+            "name": "Al Wasl",
+            "isGeoReferenceLocationEnabled": true,
+            "isPolygonSearchEnabled": true,
+            "slug": "AL-WASL",
+            "city_id": 35,
+            "city_name": "Dubai"
+        },
+        "cart": {
+            "specialRequests": {
+                "title": "Special request",
+                "cutlery": {
+                    "title": "Cutlery",
+                    "description": "Reduce waste. Select this option only if you really need cutlery.",
+                    "value": false
+                },
+                "specialRequest": {
+                    "title": "Any special requests?",
+                    "value": "",
+                    "hint": "Anything else we need to know?",
+                    "characterLimit": 200
+                }
+            },
+            "items": [
+                {
+                    "id": 3936477050,
+                    "name": "Iced Café Americano",
+                    "quantity": 1,
+                    "price": "AED 18.00",
+                    "total": "AED 18.00",
+                    "specialRequest": "",
+                    "choicesString": "Grande"
+                }
+            ]
+        },
+        "deliveryTime": {
+            "icon": "dsDeliveryBike",
+            "title": "Delivery",
+            "description": "Arriving in approx. 20 - 30 mins",
+            "tooltip": "Want your order delivered later?\nTap ‘change’ to select a time",
+            "changeDeliveryButtonText": "Change"
+        },
+        "deliveryOptions": {
+            "confirmButtonText": "Confirm",
+            "description": "Choose what time your order is delivered",
+            "title": "Delivery time",
+            "titleTag": {
+                "color": "orange",
+                "icon": "dsAnnouncement",
+                "label": "New"
+            },
+            "values": [
+                {
+                    "actionButtonText": null,
+                    "description": null,
+                    "icon": "dsDeliveryBike",
+                    "isSelected": true,
+                    "optionType": "orderNow",
+                    "tag": null,
+                    "title": "Delivery in approx. 20 - 30 mins"
+                },
+                {
+                    "actionButtonText": "Choose time",
+                    "description": null,
+                    "icon": "dsTime",
+                    "isSelected": false,
+                    "optionType": "orderScheduling",
+                    "tag": null,
+                    "title": "Schedule for later"
+                }
+            ]
+        },
+        "deliveryPriority": null,
+        "orderScheduling": {
+            "title": "Choose a day and time",
+            "confirmButtonText": "Schedule for ",
+            "selectedOption": null,
+            "sections": [
+                {
+                    "abbreviation": "",
+                    "isSelected": false,
+                    "title": "Today",
+                    "values": [
+                        {
+                            "isSelected": false,
+                            "title": "12:45pm",
+                            "value": "06-02-2026 12:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:00pm",
+                            "value": "06-02-2026 13:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:15pm",
+                            "value": "06-02-2026 13:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:30pm",
+                            "value": "06-02-2026 13:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:45pm",
+                            "value": "06-02-2026 13:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:00pm",
+                            "value": "06-02-2026 14:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:15pm",
+                            "value": "06-02-2026 14:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:30pm",
+                            "value": "06-02-2026 14:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:45pm",
+                            "value": "06-02-2026 14:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:00pm",
+                            "value": "06-02-2026 15:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:15pm",
+                            "value": "06-02-2026 15:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:30pm",
+                            "value": "06-02-2026 15:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:45pm",
+                            "value": "06-02-2026 15:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:00pm",
+                            "value": "06-02-2026 16:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:15pm",
+                            "value": "06-02-2026 16:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:30pm",
+                            "value": "06-02-2026 16:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:45pm",
+                            "value": "06-02-2026 16:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:00pm",
+                            "value": "06-02-2026 17:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:15pm",
+                            "value": "06-02-2026 17:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:30pm",
+                            "value": "06-02-2026 17:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:45pm",
+                            "value": "06-02-2026 17:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:00pm",
+                            "value": "06-02-2026 18:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:15pm",
+                            "value": "06-02-2026 18:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:30pm",
+                            "value": "06-02-2026 18:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:45pm",
+                            "value": "06-02-2026 18:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:00pm",
+                            "value": "06-02-2026 19:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:15pm",
+                            "value": "06-02-2026 19:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:30pm",
+                            "value": "06-02-2026 19:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:45pm",
+                            "value": "06-02-2026 19:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:00pm",
+                            "value": "06-02-2026 20:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:15pm",
+                            "value": "06-02-2026 20:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:30pm",
+                            "value": "06-02-2026 20:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:45pm",
+                            "value": "06-02-2026 20:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:00pm",
+                            "value": "06-02-2026 21:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:15pm",
+                            "value": "06-02-2026 21:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:30pm",
+                            "value": "06-02-2026 21:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:45pm",
+                            "value": "06-02-2026 21:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:00pm",
+                            "value": "06-02-2026 22:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:15pm",
+                            "value": "06-02-2026 22:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:30pm",
+                            "value": "06-02-2026 22:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:45pm",
+                            "value": "06-02-2026 22:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:00pm",
+                            "value": "06-02-2026 23:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:15pm",
+                            "value": "06-02-2026 23:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:30pm",
+                            "value": "06-02-2026 23:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:45pm",
+                            "value": "06-02-2026 23:45"
+                        }
+                    ]
+                },
+                {
+                    "abbreviation": "Sat",
+                    "isSelected": false,
+                    "title": "Saturday",
+                    "values": [
+                        {
+                            "isSelected": false,
+                            "title": "7:30am",
+                            "value": "07-02-2026 07:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:45am",
+                            "value": "07-02-2026 07:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:00am",
+                            "value": "07-02-2026 08:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:15am",
+                            "value": "07-02-2026 08:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:30am",
+                            "value": "07-02-2026 08:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:45am",
+                            "value": "07-02-2026 08:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:00am",
+                            "value": "07-02-2026 09:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:15am",
+                            "value": "07-02-2026 09:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:30am",
+                            "value": "07-02-2026 09:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:45am",
+                            "value": "07-02-2026 09:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:00am",
+                            "value": "07-02-2026 10:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:15am",
+                            "value": "07-02-2026 10:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:30am",
+                            "value": "07-02-2026 10:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:45am",
+                            "value": "07-02-2026 10:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:00am",
+                            "value": "07-02-2026 11:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:15am",
+                            "value": "07-02-2026 11:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:30am",
+                            "value": "07-02-2026 11:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:45am",
+                            "value": "07-02-2026 11:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "12:00pm",
+                            "value": "07-02-2026 12:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "12:15pm",
+                            "value": "07-02-2026 12:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "12:30pm",
+                            "value": "07-02-2026 12:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "12:45pm",
+                            "value": "07-02-2026 12:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:00pm",
+                            "value": "07-02-2026 13:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:15pm",
+                            "value": "07-02-2026 13:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:30pm",
+                            "value": "07-02-2026 13:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:45pm",
+                            "value": "07-02-2026 13:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:00pm",
+                            "value": "07-02-2026 14:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:15pm",
+                            "value": "07-02-2026 14:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:30pm",
+                            "value": "07-02-2026 14:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:45pm",
+                            "value": "07-02-2026 14:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:00pm",
+                            "value": "07-02-2026 15:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:15pm",
+                            "value": "07-02-2026 15:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:30pm",
+                            "value": "07-02-2026 15:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:45pm",
+                            "value": "07-02-2026 15:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:00pm",
+                            "value": "07-02-2026 16:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:15pm",
+                            "value": "07-02-2026 16:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:30pm",
+                            "value": "07-02-2026 16:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:45pm",
+                            "value": "07-02-2026 16:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:00pm",
+                            "value": "07-02-2026 17:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:15pm",
+                            "value": "07-02-2026 17:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:30pm",
+                            "value": "07-02-2026 17:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:45pm",
+                            "value": "07-02-2026 17:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:00pm",
+                            "value": "07-02-2026 18:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:15pm",
+                            "value": "07-02-2026 18:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:30pm",
+                            "value": "07-02-2026 18:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:45pm",
+                            "value": "07-02-2026 18:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:00pm",
+                            "value": "07-02-2026 19:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:15pm",
+                            "value": "07-02-2026 19:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:30pm",
+                            "value": "07-02-2026 19:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:45pm",
+                            "value": "07-02-2026 19:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:00pm",
+                            "value": "07-02-2026 20:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:15pm",
+                            "value": "07-02-2026 20:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:30pm",
+                            "value": "07-02-2026 20:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:45pm",
+                            "value": "07-02-2026 20:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:00pm",
+                            "value": "07-02-2026 21:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:15pm",
+                            "value": "07-02-2026 21:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:30pm",
+                            "value": "07-02-2026 21:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:45pm",
+                            "value": "07-02-2026 21:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:00pm",
+                            "value": "07-02-2026 22:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:15pm",
+                            "value": "07-02-2026 22:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:30pm",
+                            "value": "07-02-2026 22:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:45pm",
+                            "value": "07-02-2026 22:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:00pm",
+                            "value": "07-02-2026 23:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:15pm",
+                            "value": "07-02-2026 23:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:30pm",
+                            "value": "07-02-2026 23:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:45pm",
+                            "value": "07-02-2026 23:45"
+                        }
+                    ]
+                },
+                {
+                    "abbreviation": "Sun",
+                    "isSelected": false,
+                    "title": "Sunday",
+                    "values": [
+                        {
+                            "isSelected": false,
+                            "title": "7:30am",
+                            "value": "08-02-2026 07:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:45am",
+                            "value": "08-02-2026 07:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:00am",
+                            "value": "08-02-2026 08:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:15am",
+                            "value": "08-02-2026 08:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:30am",
+                            "value": "08-02-2026 08:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:45am",
+                            "value": "08-02-2026 08:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:00am",
+                            "value": "08-02-2026 09:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:15am",
+                            "value": "08-02-2026 09:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:30am",
+                            "value": "08-02-2026 09:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:45am",
+                            "value": "08-02-2026 09:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:00am",
+                            "value": "08-02-2026 10:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:15am",
+                            "value": "08-02-2026 10:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:30am",
+                            "value": "08-02-2026 10:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:45am",
+                            "value": "08-02-2026 10:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:00am",
+                            "value": "08-02-2026 11:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:15am",
+                            "value": "08-02-2026 11:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:30am",
+                            "value": "08-02-2026 11:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:45am",
+                            "value": "08-02-2026 11:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "12:00pm",
+                            "value": "08-02-2026 12:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "12:15pm",
+                            "value": "08-02-2026 12:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "12:30pm",
+                            "value": "08-02-2026 12:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "12:45pm",
+                            "value": "08-02-2026 12:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:00pm",
+                            "value": "08-02-2026 13:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:15pm",
+                            "value": "08-02-2026 13:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:30pm",
+                            "value": "08-02-2026 13:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "1:45pm",
+                            "value": "08-02-2026 13:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:00pm",
+                            "value": "08-02-2026 14:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:15pm",
+                            "value": "08-02-2026 14:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:30pm",
+                            "value": "08-02-2026 14:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "2:45pm",
+                            "value": "08-02-2026 14:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:00pm",
+                            "value": "08-02-2026 15:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:15pm",
+                            "value": "08-02-2026 15:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:30pm",
+                            "value": "08-02-2026 15:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "3:45pm",
+                            "value": "08-02-2026 15:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:00pm",
+                            "value": "08-02-2026 16:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:15pm",
+                            "value": "08-02-2026 16:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:30pm",
+                            "value": "08-02-2026 16:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "4:45pm",
+                            "value": "08-02-2026 16:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:00pm",
+                            "value": "08-02-2026 17:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:15pm",
+                            "value": "08-02-2026 17:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:30pm",
+                            "value": "08-02-2026 17:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "5:45pm",
+                            "value": "08-02-2026 17:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:00pm",
+                            "value": "08-02-2026 18:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:15pm",
+                            "value": "08-02-2026 18:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:30pm",
+                            "value": "08-02-2026 18:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "6:45pm",
+                            "value": "08-02-2026 18:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:00pm",
+                            "value": "08-02-2026 19:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:15pm",
+                            "value": "08-02-2026 19:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:30pm",
+                            "value": "08-02-2026 19:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "7:45pm",
+                            "value": "08-02-2026 19:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:00pm",
+                            "value": "08-02-2026 20:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:15pm",
+                            "value": "08-02-2026 20:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:30pm",
+                            "value": "08-02-2026 20:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "8:45pm",
+                            "value": "08-02-2026 20:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:00pm",
+                            "value": "08-02-2026 21:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:15pm",
+                            "value": "08-02-2026 21:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:30pm",
+                            "value": "08-02-2026 21:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "9:45pm",
+                            "value": "08-02-2026 21:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:00pm",
+                            "value": "08-02-2026 22:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:15pm",
+                            "value": "08-02-2026 22:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:30pm",
+                            "value": "08-02-2026 22:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "10:45pm",
+                            "value": "08-02-2026 22:45"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:00pm",
+                            "value": "08-02-2026 23:00"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:15pm",
+                            "value": "08-02-2026 23:15"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:30pm",
+                            "value": "08-02-2026 23:30"
+                        },
+                        {
+                            "isSelected": false,
+                            "title": "11:45pm",
+                            "value": "08-02-2026 23:45"
+                        }
+                    ]
+                }
+            ]
+        },
+        "subscription": null,
+        "subscriptionBanner": null,
+        "carbonOffsettingFakeDoorBanner": null,
+        "deliveryInstructions": {
+            "title": "Delivery instructions",
+            "subTitle": "",
+            "instructions": [
+                {
+                    "id": "call_me",
+                    "title": "Call on arrival",
+                    "isSelected": false,
+                    "isEnabled": true,
+                    "iconName": "dsPhone"
+                },
+                {
+                    "id": "do_not_ring_bell",
+                    "title": "Don't ring bell",
+                    "isSelected": false,
+                    "isEnabled": true,
+                    "iconName": "dsNoNotification"
+                },
+                {
+                    "id": "leave_at_reception",
+                    "title": "Leave at reception",
+                    "isSelected": false,
+                    "isEnabled": false,
+                    "iconName": "dsReceptionBell"
+                },
+                {
+                    "id": "ring_bell",
+                    "title": "Ring doorbell",
+                    "isSelected": false,
+                    "isEnabled": true,
+                    "iconName": "dsNotification"
+                },
+                {
+                    "id": "send_message",
+                    "title": "Message on arrival",
+                    "isSelected": false,
+                    "isEnabled": true,
+                    "iconName": "dsMessage"
+                },
+                {
+                    "id": "leave_at_door",
+                    "title": "Leave at my door",
+                    "isSelected": false,
+                    "isEnabled": false,
+                    "iconName": "dsContactlessDelivery"
+                }
+            ],
+            "saveForLater": {
+                "saveInstructionsTextTitle": "Use my instructions for this address next time",
+                "isPreSaved": false
+            }
+        },
+        "cashOnDeliveryFees": null,
+        "orderConfirmation": {
+            "timer": 6,
+            "sectionTitle": "One last check...",
+            "icon": "dsTalabatMobileAppSpotIcon",
+            "sectionLoadingTitle": "Placing your order...",
+            "loadingIcon": "dsTalabatMobileAppSpotIcon",
+            "modifyTextStr": "Edit order",
+            "proceedTextStr": "Looks good"
+        }
+    },
+    "branchInfo": {
+        "restaurant": {
+            "branchId": 660984,
+            "slug": "",
+            "status": "OPEN",
+            "vendorName": "Starbucks",
+            "vendorLogo": "https://images.deliveryhero.io/image/talabat/restaurants/Starbucks-_ResizedLo_637732815247385665.jpg?height=600\u0026webp=1",
+            "shopType": "restaurants",
+            "chainId": "637907",
+            "verticalId": 0,
+            "acceptsCashPayment": true,
+            "acceptedPaymentMethods": [
+                "Cash",
+                "CreditCard"
+            ]
+        },
+        "country": {
+            "code": "AE",
+            "currencyCode": "AED",
+            "currencyDecimalsCount": 2,
+            "id": 4,
+            "isAmexAvailable": true,
+            "isCityInAddress": false,
+            "isGoGreen": true,
+            "isInternationalMobileEnabled": false,
+            "name": "UAE",
+            "dialCode": "971",
+            "slug": "uae",
+            "tokenizationProvider": 0
+        }
+    },
+    "tracking": {
+        "eventOrigin": "flutter",
+        "cartId": "2125537663",
+        "cartEmpty": "false",
+        "cartValue": "18.0000",
+        "chainId": "637907",
+        "chainName": "Starbucks",
+        "coupon": "",
+        "couponValue": "0.0000",
+        "currencyCode": "AED",
+        "deliveryProvider": "TGO",
+        "items": [
+            {
+                "is_meal_for_one": "false",
+                "item_brand": "Starbucks",
+                "item_id": 2295225025,
+                "item_name": "Iced Café Americano",
+                "price": 18,
+                "quantity": 1
+            }
+        ],
+        "languageSelected": "english",
+        "menuCategoryNumber": "",
+        "offerVoucherId": "",
+        "orderPickup": "false",
+        "productQuantity": "",
+        "shopArea": "",
+        "shopCategoryList": "",
+        "shopDeliveryFee": "5.5000",
+        "shopDeliveryTime": "20 - 30",
+        "shopId": "660984",
+        "shopListType": "restaurants",
+        "shopMainCuisine": "Coffee,Breakfast,Cafe",
+        "shopName": "Starbucks",
+        "shopOfferType": "Coupon",
+        "shopStatus": "OPEN",
+        "shopType": "restaurants",
+        "shopWithImages": "",
+        "shopWithOffer": "true",
+        "shopPaymentMethods": "Cash,CreditCard",
+        "surchargeValue": "0.90;0.00",
+        "userLoggedIn": "true",
+        "offerCampaignFreeItemId": "",
+        "offerCampaignId": "",
+        "chainShops": "N/A",
+        "incentiveFooterShown": "mov_not_reached",
+        "closingTime": "",
+        "isClosingBannerShown": "false",
+        "discounts": {},
+        "userId": "45187313",
+        "perseusClientId": "1770364044080.732824115976999873.lOfwWumGI8",
+        "totalAmount": 24.4,
+        "totalDiscount": 0,
+        "checkout_option": "",
+        "checkoutStep": "1",
+        "featureFlag": "N/A",
+        "floodActive": "N/A",
+        "floodMessage": "N/A",
+        "floodType": "N/A",
+        "floodValue": "N/A",
+        "orderPreorder": "false",
+        "listingPageType": "restaurants",
+        "orderInProgress": "true",
+        "orderDeliveryStatus": "N/A",
+        "prereleaseVersion": "1",
+        "subscribedUser": "",
+        "subscriptionEndDate": "",
+        "subscriptionStartDate": "",
+        "subscriptionType": "",
+        "userPreferences": "true",
+        "userTotalOrders": "N/A",
+        "value": "18.0000",
+        "riderTipInfoSheet": "riderTipInfoSheet",
+        "riderTipValue": "",
+        "riderTipMaxValue": "",
+        "riderTipMinValue": "",
+        "customerCode": "45187313",
+        "cashOrderFee": "",
+        "deliveryOption": "",
+        "additionalDeliveryFee": "",
+        "promisedDeliveryTime": "",
+        "priorityDeliveryTimeLowerBound": "",
+        "priorityDeliveryTimeUpperBound": "",
+        "combinedDeliveryFee": 0,
+        "actualDeliveryOption": ""
+    }
+}

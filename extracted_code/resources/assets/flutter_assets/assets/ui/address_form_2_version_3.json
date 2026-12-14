@@ -1,0 +1,408 @@
+{
+  "type": "AddressForm2",
+  "defaultLayout": "Apartment",
+  "data": {
+    "addressId": null
+  },
+  "layouts": [
+    {
+      "name": "Apartment",
+      "rows": [
+        ["location_map"],
+        ["x_small_vertical_spacing"],
+        ["area"],
+        ["large_vertical_spacing"],
+        ["address_types"],
+        ["small_vertical_spacing"],
+        ["building_apartment"],
+        ["small_vertical_spacing"],
+        ["apartment", "sizeL_horizontal_spacing", "floor_apartment"],
+        ["small_vertical_spacing"],
+        ["street"],
+        ["small_vertical_spacing"],
+        ["block", "sizeL_horizontal_spacing", "avenue"],
+        ["small_vertical_spacing"],
+        ["phone"],
+        ["small_vertical_spacing"],
+        ["additional_directions"],
+        ["small_vertical_spacing"],
+        ["profile_name"],
+        ["small_vertical_spacing"],
+        ["save_btn"]
+      ],
+      "footer": []
+    },
+    {
+      "name": "House",
+      "rows": [
+        ["location_map"],
+        ["x_small_vertical_spacing"],
+        ["area"],
+        ["large_vertical_spacing"],
+        ["address_types"],
+        ["small_vertical_spacing"],
+        ["building_house"],
+        ["small_vertical_spacing"],
+        ["floor_house"],
+        ["small_vertical_spacing"],
+        ["street"],
+        ["small_vertical_spacing"],
+        ["block", "sizeL_horizontal_spacing", "avenue"],
+        ["small_vertical_spacing"],
+        ["phone"],
+        ["small_vertical_spacing"],
+        ["additional_directions"],
+        ["small_vertical_spacing"],
+        ["profile_name"],
+        ["small_vertical_spacing"],
+        ["save_btn"]
+      ],
+      "footer": []
+    },
+    {
+      "name": "Office",
+      "rows": [
+        ["location_map"],
+        ["x_small_vertical_spacing"],
+        ["area"],
+        ["large_vertical_spacing"],
+        ["address_types"],
+        ["small_vertical_spacing"],
+        ["building_office"],
+        ["small_vertical_spacing"],
+        ["office", "sizeL_horizontal_spacing", "floor_office"],
+        ["small_vertical_spacing"],
+        ["street"],
+        ["small_vertical_spacing"],
+        ["block", "sizeL_horizontal_spacing", "avenue"],
+        ["small_vertical_spacing"],
+        ["phone"],
+        ["small_vertical_spacing"],
+        ["additional_directions"],
+        ["small_vertical_spacing"],
+        ["profile_name"],
+        ["small_vertical_spacing"],
+        ["save_btn"]
+      ],
+      "footer": []
+    }
+  ],
+  "widgets": {
+    "location_map": {
+      "type": "StaticMap",
+      "data": {
+        "height": 117.001,
+        "pin": {
+          "type": "address",
+          "latitude": {"request_key": "latitude", "request_value": 25.209},
+          "longitude": {"request_key": "longitude", "request_value": 55.261}
+        }
+      }
+    },
+    "area": {
+      "type": "DSSimpleCard",
+      "data": {
+        "label": "Area",
+        "labelColor": "neutral70",
+        "descriptorColor": "neutral50",
+        "descriptor": "Business Bay",
+        "request_key": "area_id",
+        "request_value": 42,
+        "latitude": 25.209,
+        "longitude": 55.261,
+        "icon": "dsLocationPinFilled",
+        "actionText": "Change"
+      }
+    },
+    "phone": {
+      "type": "InputTextFormField",
+      "data": {
+        "title": "Phone number",
+        "input_type": "phone",
+        "max_chars": 20,
+        "value": "585235411",
+        "selected_country": {
+          "code": "AE",
+          "request_key": "country_code",
+          "name": "United Arab Emirates",
+          "prefix": "+971",
+          "nameTranslations": {
+            "ar": "الإمارات العربية المتحدة"
+          }
+        },
+        "request_key": "mobile_number",
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "hint": "50 123 4567",
+        "prefixSearchEmptyStateTitle": "Nothing found",
+        "prefixSearchEmptyStateDetails": "Modify your search to find what you're looking for",
+        "prefixSearchHint": "Search by country or code",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "building_apartment": {
+      "type": "InputTextFormField",
+      "data": {
+        "title": "Building name",
+        "value": "Burj Heights",
+        "input_type": "streetAddress",
+        "max_chars": 50,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "building_no",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "building_house": {
+      "type": "InputTextFormField",
+      "data": {
+        "title": "House",
+        "value": "",
+        "input_type": "streetAddress",
+        "max_chars": 50,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "building_no",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "building_office": {
+      "type": "InputTextFormField",
+      "data": {
+        "title": "Building name",
+        "value": "",
+        "input_type": "streetAddress",
+        "max_chars": 50,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "building_no",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "apartment": {
+      "type": "InputTextFormField",
+      "flex": 12,
+      "data": {
+        "title": "Apt. no.",
+        "value": "12B",
+        "input_type": "streetAddress",
+        "max_chars": 30,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "suite",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "office": {
+      "type": "InputTextFormField",
+      "flex": 12,
+      "data": {
+        "title": "Company",
+        "value": "",
+        "input_type": "streetAddress",
+        "max_chars": 30,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "suite",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "floor_apartment": {
+      "type": "InputTextFormField",
+      "flex": 12,
+      "data": {
+        "title": "Floor",
+        "value": "3",
+        "input_type": "streetAddress",
+        "max_chars": 30,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "floor",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "floor_house": {
+      "type": "InputTextFormField",
+      "flex": 12,
+      "data": {
+        "title": "Floor (optional)",
+        "value": "",
+        "input_type": "streetAddress",
+        "max_chars": 30,
+        "request_key": "floor",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "floor_office": {
+      "type": "InputTextFormField",
+      "flex": 12,
+      "data": {
+        "title": "Floor",
+        "value": "",
+        "input_type": "streetAddress",
+        "max_chars": 30,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "floor",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "street": {
+      "type": "InputTextFormField",
+      "data": {
+        "title": "Street",
+        "value": "Sheikh Zayed Road",
+        "input_type": "streetAddress",
+        "max_chars": 100,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "street",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "block": {
+      "type": "InputTextFormField",
+      "flex": 12,
+      "data": {
+        "title": "Block",
+        "value": "Block 7",
+        "input_type": "streetAddress",
+        "max_chars": 30,
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "block",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "avenue": {
+      "type": "InputTextFormField",
+      "flex": 12,
+      "data": {
+        "title": "Avenue (optional)",
+        "value": "Avenue 12",
+        "input_type": "streetAddress",
+        "max_chars": 30,
+        "request_key": "judda",
+        "hint": null,
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "additional_directions": {
+      "type": "InputTextFormField",
+      "data": {
+        "title": "Additional directions (optional)",
+        "value": "Near the metro",
+        "input_type": "streetAddress",
+        "max_chars": 200,
+        "request_key": "extra_directions",
+        "hint": "eg. near metro station",
+        "input_action": "next",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "profile_name": {
+      "type": "InputTextFormField",
+      "data": {
+        "title": "Address label (optional)",
+        "value": "Work",
+        "input_type": "streetAddress",
+        "max_chars": 30,
+        "autovalidateMode": "onUserInteraction",
+        "request_key": "profile_name",
+        "hint": null,
+        "helper_text": "Give this address a label so you can easily choose between them (e.g. Parent's home)",
+        "input_action": "done",
+        "trailing_icon": "dsCheckCircleFilled"
+      }
+    },
+    "save_btn": {
+      "type": "DSPrimaryButton",
+      "data": {
+        "text": "Save address",
+        "actions": [{"type": "save", "args": null}]
+      }
+    },
+    "address_types": {
+      "type": "SingleSelectionChips",
+      "orientation": "horizontal",
+      "scrollable": true,
+      "data": {
+        "title": "Address types",
+        "request_key": "type",
+        "request_value": 1,
+        "layout_type": "Apartment",
+        "validation": [{"error_message": "", "regex": "^.+$"}],
+        "items": [
+          {
+            "type": "ChipsItem",
+            "data": {
+              "title": "Apartment",
+              "leadingIcon": "dsApartment",
+              "trailingIcon": null,
+              "actions": [{"type": "select", "args": {"request_value": 1, "layout_type": "Apartment"}}]
+            }
+          },
+          {
+            "type": "ChipsItem",
+            "data": {
+              "title": "House",
+              "leadingIcon": "dsHome",
+              "trailingIcon": null,
+              "actions": [{"type": "select", "args": {"request_value": 0, "layout_type": "House"}}]
+            }
+          },
+          {
+            "type": "ChipsItem",
+            "data": {
+              "title": "Office",
+              "leadingIcon": "dsWork",
+              "trailingIcon": null,
+              "actions": [{"type": "select", "args": {"request_value": 2, "layout_type": "Office"}}]
+            }
+          }
+        ]
+      }
+    },
+    "xx_small_vertical_spacing": {
+      "type": "Spacing",
+      "style": {"height": 8.001}
+    },
+    "small_vertical_spacing": {
+      "type": "Spacing",
+      "style": {"height": 12.001}
+    },
+    "large_vertical_spacing": {
+      "type": "Spacing",
+      "style": {"height": 24.001}
+    },
+    "sizeL_horizontal_spacing": {
+      "type": "Spacing",
+      "style": {"width": 12.001}
+    },
+    "x_small_vertical_spacing": {
+      "type": "Spacing",
+      "style": {"height": 4.001}
+    }
+  }
+}

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <stroke
+                        android:width="2dp"
+                        android:color="@color/shake_sdk_white"/>
+                    <size
+                        android:height="30dp"
+                        android:width="30dp"/>
+                </shape>
+            </item>
+            <item
+                android:left="8dp"
+                android:top="8dp"
+                android:right="8dp"
+                android:bottom="8dp">
+                <shape android:shape="oval">
+                    <solid
+                        android:width="2dp"
+                        android:color="@color/shake_sdk_white"/>
+                    <size
+                        android:height="10dp"
+                        android:width="10dp"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_checked="false">
+        <layer-list>
+            <item>
+                <shape android:shape="oval">
+                    <stroke
+                        android:width="2dp"
+                        android:color="@color/shake_sdk_transparent"/>
+                    <size
+                        android:height="30dp"
+                        android:width="30dp"/>
+                </shape>
+            </item>
+            <item
+                android:left="8dp"
+                android:top="8dp"
+                android:right="8dp"
+                android:bottom="8dp">
+                <shape android:shape="oval">
+                    <solid
+                        android:width="2dp"
+                        android:color="@color/shake_sdk_white"/>
+                    <size
+                        android:height="10dp"
+                        android:width="10dp"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

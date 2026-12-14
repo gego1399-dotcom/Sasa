@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/shake_sdk_picker_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/shake_sdk_component_spacing_medium">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:background="?attr/selectableItemBackground"
+        android:paddingTop="10dp"
+        android:paddingBottom="13.5dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="13.5dp"
+        android:paddingEnd="13.5dp">
+        <com.shakebugs.shake.internal.ui.base.view.ShakeSecondaryTextView
+            android:textAppearance="@style/shake_sdk_EditTextHint"
+            android:id="@+id/shake_sdk_picker_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toStartOf="@+id/shake_sdk_button_pick"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+        <com.shakebugs.shake.internal.ui.base.view.ShakePrimaryTextView
+            android:textAppearance="@style/shake_sdk_EditTextInput"
+            android:id="@+id/shake_sdk_picker_value"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toStartOf="@+id/shake_sdk_button_pick"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/shake_sdk_picker_title"/>
+        <com.shakebugs.shake.internal.ui.base.view.ShakeIconView
+            android:id="@+id/shake_sdk_button_pick"
+            android:background="@color/shake_sdk_transparent"
+            android:layout_width="32dp"
+            android:layout_height="0dp"
+            android:src="0x7f080237"
+            android:scaleType="centerInside"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

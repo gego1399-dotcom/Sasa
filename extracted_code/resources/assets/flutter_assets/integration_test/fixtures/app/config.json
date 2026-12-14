@@ -1,0 +1,21 @@
+{
+  "appVersion": "1.16.43",
+  "minSupportedVersion": "1.15.0",
+  "forceUpdate": false,
+  "maintenanceMode": false,
+  "features": {
+    "qcommerce": true,
+    "proSubscription": true,
+    "wallet": true,
+    "dineOut": true,
+    "giftCards": true
+  },
+  "defaultCountry": "AE",
+  "defaultLanguage": "en",
+  "supportedLanguages": ["en", "ar"],
+  "supportedCountries": ["AE", "SA", "KW", "QA", "BH", "OM", "EG", "JO"],
+  "apiEndpoints": {
+    "main": "https://api.talabat.com",
+    "auth": "https://api.talabat.com/customers"
+  }
+}

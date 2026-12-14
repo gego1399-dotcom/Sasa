@@ -1,0 +1,66 @@
+{
+  "headline": "The Ordinary",
+  "description": "",
+  "products": [
+    {
+      "id": "b512ec90-fc94-53e5-bac0-44921ec6c7fa",
+      "name": "The Ordinary Hyaluronic Acid 2% + B5 Serum, 30ml",
+      "description": "A hydration support formula with ultra-pure, vegan hyaluronic acid.",
+      "vendor_id": "28c6c033-e80e-4002-ba7c-52c355f37760",
+      "is_available": true,
+      "original_price": 7,
+      "price": 6,
+      "net_contents_description": "30ml",
+      "urls": [
+        "https://talabat.dhmedia.io/image/product-information-management/690b7b89918ef1e79df44723.jpg"
+      ],
+      "associated_vendors": {
+        "count": 2,
+        "vendors": [
+          {
+            "vendor_id": "28c6c033-e80e-4002-ba7c-52c355f37760",
+            "name": "Number C, Salmiya",
+            "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/TalabatNoCLogo638594179543847959.jpg"
+          },
+          {
+            "vendor_id": "39d7d144-f91f-5113-cb8d-63d466048871",
+            "name": "Number C, Hawally",
+            "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/TalabatNoCLogo638594179543847959.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c623fda1-0da5-64f6-cbd1-55a32fd7d80b",
+      "name": "The Ordinary Natural Moisturizing Factors + HA, 30ml",
+      "description": "A surface hydration formula with amino acids and hyaluronic acid.",
+      "vendor_id": "28c6c033-e80e-4002-ba7c-52c355f37760",
+      "is_available": true,
+      "original_price": 8,
+      "price": 8,
+      "net_contents_description": "30ml",
+      "urls": [
+        "https://talabat.dhmedia.io/image/product-information-management/690b7b8a918ef1e79df447a7.jpg"
+      ],
+      "associated_vendors": {
+        "count": 1,
+        "vendors": [
+          {
+            "vendor_id": "28c6c033-e80e-4002-ba7c-52c355f37760",
+            "name": "Number C, Salmiya",
+            "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/TalabatNoCLogo638594179543847959.jpg"
+          }
+        ]
+      }
+    }
+  ],
+  "page_info": {
+    "next_cursor": "",
+    "last": true
+  },
+  "filters": {
+    "categories": []
+  },
+  "background_image_url": "",
+  "background_color": "#E9E9E5"
+}

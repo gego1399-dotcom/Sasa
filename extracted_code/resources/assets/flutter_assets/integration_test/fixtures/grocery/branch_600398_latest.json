@@ -1,0 +1,67 @@
+{
+    "affordability_attributes": {
+        "basket_tiers": {
+            "range": "AED 0.00 - 6.99",
+            "tags": {
+                "bottom_sheet_button_title": "Got it",
+                "bottom_sheet_mov_message": "Spend a minimum of AED 20.00 to place your order",
+                "bottom_sheet_title": "Save more on delivery fees"
+            },
+            "tiers": [
+                {
+                    "from": 100.00,
+                    "tags": {
+                        "is_highlighted": true,
+                        "label": "Get FREE delivery",
+                        "message": "for orders AED 100 and above",
+                        "progress_percentage": 100
+                    },
+                    "total_delivery_fee": 0.00
+                },
+                {
+                    "from": 30.00,
+                    "tags": {
+                        "is_highlighted": false,
+                        "label": "Only AED 5.49 delivery fee",
+                        "message": "for orders AED 30 - 99.99",
+                        "progress_percentage": 30
+                    },
+                    "to": 99.99,
+                    "total_delivery_fee": 5.49
+                },
+                {
+                    "from": 0.00,
+                    "tags": {
+                        "is_highlighted": false,
+                        "label": "AED 6.99 delivery fee",
+                        "message": "for orders up to AED 29.99",
+                        "progress_percentage": 0
+                    },
+                    "to": 29.99,
+                    "total_delivery_fee": 6.99
+                }
+            ]
+        },
+        "delivery_fee": 6.99,
+        "is_vendor_pro": true,
+        "isfof": false,
+        "minimum_order_value": 20.00
+    },
+    "vendor": {
+        "chain_id": 25065,
+        "chain_name": "talabat mart",
+        "global_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+        "is_dark_store": true,
+        "is_migrated": false,
+        "is_tgo": true,
+        "is_tpro": true,
+        "logo": "https://images.deliveryhero.io/image/talabat/restaurants/Small_logo638731419411192097.jpg",
+        "shop_type": "darkstores",
+        "talabat_id": 600398,
+        "value_prop_tags": [
+            "freshness_guaranteed"
+        ],
+        "vendor_name": "talabat mart , Jumeirah 1",
+        "vertical_type": 1
+    }
+}

@@ -1,0 +1,839 @@
+{
+    "cart": {
+        "id": 2273086648,
+        "title": "Cart",
+        "subtitle": "Starbucks",
+        "delivery": null,
+        "specialRequests": {
+            "title": "Special request",
+            "cutlery": {
+                "title": "Cutlery",
+                "description": "Reduce waste. Select this option only if you really need cutlery.",
+                "value": false
+            },
+            "specialRequest": {
+                "title": "Any special requests?",
+                "value": "",
+                "hint": "Anything else we need to know?",
+                "characterLimit": 200
+            }
+        },
+        "items": [
+            {
+                "id": 4208428490,
+                "menuItemId": 2295224946,
+                "name": "Café Americano",
+                "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/403B3E04925D0317076BCE01287893B9?height=600\u0026webp=1",
+                "quantity": 1,
+                "price": "AED 12.60",
+                "priceValue": 12.6,
+                "originalUnitPrice": 18,
+                "discountedUnitPrice": 12.6,
+                "thumbnail": "https://images.deliveryhero.io/image/talabat/MenuItems/thumb/403B3E04925D0317076BCE01287893B9",
+                "localeNames": [
+                    {
+                        "locale": "en",
+                        "value": "Café Americano"
+                    },
+                    {
+                        "locale": "ar",
+                        "value": "كافيه أمريكانو"
+                    }
+                ],
+                "couponId": 1001931019,
+                "specialRequest": "",
+                "choices": [
+                    3010239839
+                ],
+                "choicesString": "Grande",
+                "choicesDetails": [
+                    {
+                        "id": 3010239839,
+                        "originalUnitPrice": 0,
+                        "discountedUnitPrice": 0,
+                        "couponId": null,
+                        "thumbnail": "",
+                        "localeNames": [
+                            {
+                                "locale": "en",
+                                "value": "Grande"
+                            },
+                            {
+                                "locale": "ar",
+                                "value": "وسط"
+                            }
+                        ],
+                        "quantity": 1,
+                        "subChoicesDetails": [],
+                        "itemChoiceSectionId": 1245194867,
+                        "posId": "MOD-SIZE-95"
+                    }
+                ],
+                "editItem": {
+                    "title": "Edit",
+                    "icon": "dsEdit"
+                },
+                "isFromUpsell": false,
+                "currentPrice": {
+                    "value": "12.60",
+                    "style": {
+                        "color": "colorPromo100",
+                        "font": "heading2"
+                    },
+                    "currency": {
+                        "value": "AED",
+                        "style": {
+                            "color": "colorPromo100",
+                            "font": "caption"
+                        }
+                    }
+                },
+                "originalPrice": {
+                    "value": "18.00",
+                    "style": {
+                        "color": "colorNeutral55",
+                        "font": "captionStrikeThrough"
+                    },
+                    "currency": {
+                        "value": "AED",
+                        "style": {
+                            "color": "colorNeutral55",
+                            "font": "captionStrikeThrough"
+                        }
+                    }
+                },
+                "priceType": "promo",
+                "isMealsForOne": false,
+                "posId": "SIZE-95"
+            }
+        ],
+        "menuDiscounts": [],
+        "menuDiscountsV2": {
+            "items": null,
+            "tracking": null
+        },
+        "vouchers": {
+            "appliedVoucherId": null,
+            "selectedVoucher": null,
+            "tracking": {
+                "ga": {
+                    "eventOrigin": "flutter",
+                    "cartId": "2273086648",
+                    "cartEmpty": "false",
+                    "cartValue": "12.6000",
+                    "chainId": "637907",
+                    "chainName": "Starbucks",
+                    "coupon": "",
+                    "couponRejected": "false",
+                    "couponRejectedMessage": "",
+                    "couponValue": "0.0000",
+                    "currencyCode": "AED",
+                    "deliveryProvider": "TGO",
+                    "items": [
+                        {
+                            "item_brand": "Starbucks",
+                            "item_id": 2295224946,
+                            "item_name": "Café Americano",
+                            "price": 12.6,
+                            "quantity": 1,
+                            "is_meal_for_one": "false"
+                        }
+                    ],
+                    "languageSelected": "english",
+                    "offerVoucherId": "",
+                    "orderPickup": "false",
+                    "productHasPhoto": "true",
+                    "productIndex": "0",
+                    "productName": "Café Americano",
+                    "productSku": "2295224946",
+                    "productToppings": "Grande",
+                    "productUnitPrice": "18.0000",
+                    "productUnitSalePrice": "12.6000",
+                    "shopArea": "",
+                    "shopCoordinates": "25.216452,55.25298660000001",
+                    "shopDeliveryFee": "",
+                    "shopDeliveryTime": "",
+                    "shopId": "660984",
+                    "shopListType": "restaurants",
+                    "shopMainCuisine": "Coffee,Breakfast,Cafe",
+                    "shopMinimumOrderValue": "0.0000",
+                    "shopName": "Starbucks",
+                    "shopOfferType": "no_offers",
+                    "shopOpen": "true",
+                    "shopPaymentMethods": "Cash,CreditCard",
+                    "shopRatingQuality": "4.7",
+                    "shopRatingQuantity": "100",
+                    "shopStatus": "OPEN",
+                    "shopType": "restaurants",
+                    "shopWithOffer": "false",
+                    "SubmittedVoucher": "",
+                    "surchargeValue": "0.00;0.00",
+                    "userLoggedIn": "true",
+                    "offerCampaignFreeItemId": "",
+                    "boosterCampaignId": "",
+                    "offerCampaignId": "",
+                    "deliveryVoucherAvailable": "false",
+                    "redeemOption": "",
+                    "chainShops": "N/A",
+                    "crossSellItems": "",
+                    "swimlaneVariation": "",
+                    "isStrikeThrough": "true",
+                    "binMessageShown": "false",
+                    "incentiveFooterShown": "item_discount",
+                    "closingTime": "",
+                    "isClosingBannerShown": "false",
+                    "isMealForOne": "false",
+                    "discounts": {
+                        "itemLevelDiscount": 5.4
+                    },
+                    "userId": "45187313",
+                    "perseusClientId": "1775041314425.346093050625834608.Ie4HVqJ0nY",
+                    "totalAmount": 18,
+                    "totalDiscount": 5.4,
+                    "paymentSummaryVariant": "original",
+                    "potentialDiscounts": {}
+                },
+                "braze": {
+                    "customer_voucher_id": "",
+                    "voucher_title": "",
+                    "voucher_tag": "",
+                    "voucher_description": "",
+                    "terms_and_conditions": "",
+                    "voucher_valid_till_date": null,
+                    "voucher_discount_type": "",
+                    "voucher_discount_value": 0,
+                    "voucher_discount_cap": null,
+                    "voucher_min_order_value": 0,
+                    "voucher_deeplink": "",
+                    "voucher_campaign_reference_id": "",
+                    "voucher_count": 0,
+                    "voucher_code": ""
+                }
+            },
+            "voucherWidget": {
+                "title": "Save on your order",
+                "titleAction": "Add voucher",
+                "titleCancelAction": "Cancel",
+                "titleActionColor": "orange",
+                "voucherCode": {
+                    "icon": "dsVoucher",
+                    "iconColor": "black",
+                    "description": "Enter voucher code",
+                    "actionTitle": "Submit"
+                },
+                "possibleVouchers": null,
+                "error": null,
+                "voucherDisclaimer": null
+            },
+            "binVoucher": null
+        },
+        "paymentSummary": {
+            "title": "Payment summary",
+            "feeDetails": null,
+            "tProBanner": null,
+            "topBanner": null,
+            "items": [
+                {
+                    "title": "Subtotal",
+                    "titleColor": "neutral100",
+                    "titleStyle": "normal",
+                    "value": "AED 18.00",
+                    "valueColor": "neutral100",
+                    "valueStyle": "normal",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": null,
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "SubTotal",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 18,
+                    "highlight": null,
+                    "tProQuickSubscribeBanner": null,
+                    "entryPointBanner": null,
+                    "feeDetails": null,
+                    "selectedValueColor": null
+                },
+                {
+                    "title": "Discount",
+                    "titleColor": "neutral100",
+                    "titleStyle": "normal",
+                    "value": "- AED 5.40",
+                    "valueColor": "neutral100",
+                    "valueStyle": "normal",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": null,
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "Coupon",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 5.4,
+                    "highlight": {
+                        "highlightType": "promo",
+                        "highlightThickness": "thick"
+                    },
+                    "tProQuickSubscribeBanner": null,
+                    "entryPointBanner": null,
+                    "feeDetails": null,
+                    "selectedValueColor": null
+                },
+                {
+                    "title": "Total amount",
+                    "titleColor": "neutral100",
+                    "titleStyle": "bold",
+                    "value": "AED 12.60",
+                    "valueColor": "neutral100",
+                    "valueStyle": "bold",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": null,
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "Total",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 12.6,
+                    "highlight": null,
+                    "tProQuickSubscribeBanner": null,
+                    "entryPointBanner": null,
+                    "feeDetails": null,
+                    "selectedValueColor": null
+                }
+            ]
+        },
+        "paymentSummaries": {
+            "title": "Payment summary",
+            "tProBanner": null,
+            "topBanner": null,
+            "list": [
+                {
+                    "id": "original",
+                    "border_color": "",
+                    "active_border_color": "",
+                    "icon": "",
+                    "active_icon": "",
+                    "is_selected": false,
+                    "is_tappable": true,
+                    "items": [
+                        {
+                            "title": "Subtotal",
+                            "titleColor": "neutral100",
+                            "titleStyle": "normal",
+                            "value": "AED 18.00",
+                            "valueColor": "neutral100",
+                            "valueStyle": "normal",
+                            "originalValue": null,
+                            "originalValueColor": null,
+                            "originalValueStyle": null,
+                            "icon": null,
+                            "iconColor": null,
+                            "backgroundColor": null,
+                            "type": "SubTotal",
+                            "isTappable": false,
+                            "trackingInfo": null,
+                            "explanation": null,
+                            "amount": 18,
+                            "highlight": null,
+                            "tProQuickSubscribeBanner": null,
+                            "entryPointBanner": null,
+                            "feeDetails": null,
+                            "selectedValueColor": null
+                        },
+                        {
+                            "title": "Discount",
+                            "titleColor": "neutral100",
+                            "titleStyle": "normal",
+                            "value": "- AED 5.40",
+                            "valueColor": "neutral100",
+                            "valueStyle": "normal",
+                            "originalValue": null,
+                            "originalValueColor": null,
+                            "originalValueStyle": null,
+                            "icon": null,
+                            "iconColor": null,
+                            "backgroundColor": null,
+                            "type": "Coupon",
+                            "isTappable": false,
+                            "trackingInfo": null,
+                            "explanation": null,
+                            "amount": 5.4,
+                            "highlight": {
+                                "highlightType": "promo",
+                                "highlightThickness": "thick"
+                            },
+                            "tProQuickSubscribeBanner": null,
+                            "entryPointBanner": null,
+                            "feeDetails": null,
+                            "selectedValueColor": null
+                        },
+                        {
+                            "title": "Total amount",
+                            "titleColor": "neutral100",
+                            "titleStyle": "bold",
+                            "value": "AED 12.60",
+                            "valueColor": "neutral100",
+                            "valueStyle": "bold",
+                            "originalValue": null,
+                            "originalValueColor": null,
+                            "originalValueStyle": null,
+                            "icon": null,
+                            "iconColor": null,
+                            "backgroundColor": null,
+                            "type": "Total",
+                            "isTappable": false,
+                            "trackingInfo": null,
+                            "explanation": null,
+                            "amount": 12.6,
+                            "highlight": null,
+                            "tProQuickSubscribeBanner": null,
+                            "entryPointBanner": null,
+                            "feeDetails": null,
+                            "selectedValueColor": null
+                        }
+                    ],
+                    "cartSubTotalAfterDiscounts": 5.4,
+                    "totalValue": 12.6,
+                    "trackingInfo": {
+                        "eventOrigin": "flutter",
+                        "cartId": "2273086648",
+                        "cartEmpty": "false",
+                        "cartValue": "12.6000",
+                        "chainId": "637907",
+                        "chainName": "Starbucks",
+                        "coupon": "",
+                        "couponRejected": "false",
+                        "couponRejectedMessage": "",
+                        "couponValue": "0.0000",
+                        "currencyCode": "AED",
+                        "deliveryProvider": "TGO",
+                        "items": [
+                            {
+                                "item_brand": "Starbucks",
+                                "item_id": 2295224946,
+                                "item_name": "Café Americano",
+                                "price": 12.6,
+                                "quantity": 1,
+                                "is_meal_for_one": "false"
+                            }
+                        ],
+                        "languageSelected": "english",
+                        "offerVoucherId": "",
+                        "orderPickup": "false",
+                        "productHasPhoto": "true",
+                        "productIndex": "0",
+                        "productName": "Café Americano",
+                        "productSku": "2295224946",
+                        "productToppings": "Grande",
+                        "productUnitPrice": "18.0000",
+                        "productUnitSalePrice": "12.6000",
+                        "shopArea": "",
+                        "shopCoordinates": "25.216452,55.25298660000001",
+                        "shopDeliveryFee": "",
+                        "shopDeliveryTime": "",
+                        "shopId": "660984",
+                        "shopListType": "restaurants",
+                        "shopMainCuisine": "Coffee,Breakfast,Cafe",
+                        "shopMinimumOrderValue": "0.0000",
+                        "shopName": "Starbucks",
+                        "shopOfferType": "no_offers",
+                        "shopOpen": "true",
+                        "shopPaymentMethods": "Cash,CreditCard",
+                        "shopRatingQuality": "4.7",
+                        "shopRatingQuantity": "100",
+                        "shopStatus": "OPEN",
+                        "shopType": "restaurants",
+                        "shopWithOffer": "false",
+                        "SubmittedVoucher": "",
+                        "surchargeValue": "0.00;0.00",
+                        "userLoggedIn": "true",
+                        "offerCampaignFreeItemId": "",
+                        "boosterCampaignId": "",
+                        "offerCampaignId": "",
+                        "deliveryVoucherAvailable": "false",
+                        "redeemOption": "",
+                        "chainShops": "N/A",
+                        "crossSellItems": "",
+                        "swimlaneVariation": "",
+                        "isStrikeThrough": "true",
+                        "binMessageShown": "false",
+                        "incentiveFooterShown": "item_discount",
+                        "closingTime": "",
+                        "isClosingBannerShown": "false",
+                        "isMealForOne": "false",
+                        "discounts": {
+                            "itemLevelDiscount": 5.4
+                        },
+                        "userId": "45187313",
+                        "perseusClientId": "1775041314425.346093050625834608.Ie4HVqJ0nY",
+                        "totalAmount": 18,
+                        "totalDiscount": 5.4,
+                        "paymentSummaryVariant": "non_pro_savings_variant",
+                        "potentialDiscounts": {}
+                    }
+                }
+            ],
+            "layoutType": "default"
+        },
+        "paymentSummaryV2": [
+            {
+                "id": "Default",
+                "subtotal": 18,
+                "items": [
+                    {
+                        "originalValue": 0,
+                        "discountValue": 5.4,
+                        "total": 5.4,
+                        "explanation": null,
+                        "discountReason": null,
+                        "type": "Coupon",
+                        "internalType": "ItemLevelDiscount",
+                        "title": ""
+                    }
+                ],
+                "total": 12.6,
+                "discountsTotal": 5.4
+            },
+            {
+                "id": "Pro",
+                "subtotal": 18,
+                "items": [
+                    {
+                        "originalValue": 0,
+                        "discountValue": 5.4,
+                        "total": 5.4,
+                        "explanation": null,
+                        "discountReason": null,
+                        "type": "Coupon",
+                        "internalType": "ItemLevelDiscount",
+                        "title": ""
+                    }
+                ],
+                "total": 12.6,
+                "discountsTotal": 5.4
+            },
+            {
+                "id": "Original",
+                "subtotal": 18,
+                "items": [
+                    {
+                        "originalValue": 0,
+                        "discountValue": 5.4,
+                        "total": 5.4,
+                        "explanation": null,
+                        "discountReason": null,
+                        "type": "Coupon",
+                        "internalType": "ItemLevelDiscount",
+                        "title": ""
+                    }
+                ],
+                "total": 12.6,
+                "discountsTotal": 5.4
+            }
+        ],
+        "footer": {
+            "movMessage": "",
+            "isCheckoutEnabled": true,
+            "checkoutText": "Checkout",
+            "addMoreItemsText": "Add items",
+            "proCheckoutDeeplink": "talabat://subscription/quick?eventOrigin=cart\u0026flow=paymentSummary\u0026cartId=2273086648",
+            "proCheckoutText": "Checkout with talabat pro",
+            "stickyBanner": null,
+            "incentivesBanner": {
+                "title": "",
+                "customTitle": [
+                    {
+                        "elementType": "TEXT",
+                        "elementContent": "Great! You’re saving",
+                        "elementStyle": "body1Bold",
+                        "elementColor": null,
+                        "elementHeight": "",
+                        "isHighlighted": false
+                    },
+                    {
+                        "elementType": "TEXT",
+                        "elementContent": " ",
+                        "elementStyle": "body1Bold",
+                        "elementColor": null,
+                        "elementHeight": "",
+                        "isHighlighted": false
+                    },
+                    {
+                        "elementType": "TEXT",
+                        "elementContent": "AED 5.40",
+                        "elementStyle": "body1Bold",
+                        "elementColor": null,
+                        "elementHeight": "",
+                        "isHighlighted": true
+                    }
+                ],
+                "textColor": "colorNeutral100",
+                "backgroundColor": "colorTertiary100",
+                "leadingIcon": "dsMinSpendCoinsSpotIcon",
+                "trackingMap": {
+                    "incentiveFooterShown": "item_discount"
+                },
+                "shouldShowAnimation": true
+            },
+            "lazyFooter": {
+                "url": "https://api.talabat.com/incentives-discovery/bff/v1/footer/cart",
+                "action": "POST",
+                "data": {
+                    "appliedDiscount": "5.40",
+                    "areaId": 1244,
+                    "cartValue": "18.00",
+                    "deliveryMode": 0,
+                    "gemsExpiryDateUtc": "0001-01-01T00:00:00Z",
+                    "proMov": null,
+                    "shouldShowAnimation": true,
+                    "source": "cart",
+                    "userIsPro": false,
+                    "vendorId": "660984",
+                    "vendorMov": "0.0000",
+                    "voucherAmount": null
+                }
+            }
+        },
+        "emptyState": {
+            "title": "There's nothing in your cart yet",
+            "subTitle": "Ready to order?",
+            "addMoreItemsText": "Add items"
+        },
+        "gem": null,
+        "subTotalValue": 18,
+        "cartSubTotalAfterDiscounts": 12.6,
+        "discountsTotal": 5.4,
+        "totalValue": 12.6,
+        "isPickUp": false,
+        "itemsCount": 1,
+        "subtotalWithoutItemDiscounts": 18,
+        "longitude": 55.26098538190127,
+        "latitude": 25.20877185514979,
+        "deliveryMode": 0,
+        "areaId": 1244,
+        "tProDetails": {
+            "proMovProgressBar": null,
+            "proMovMet": false
+        },
+        "upsell": null,
+        "deliveryTime": null,
+        "deliveryOptions": null,
+        "orderScheduling": null,
+        "xsell": null,
+        "isTProEligible": false,
+        "designVersion": "1",
+        "menuDataSource": "Menu",
+        "vendorDelivery": {
+            "deliveryTime": null,
+            "pickupTime": null,
+            "timeEstimate": null,
+            "experiments": null,
+            "ScheduledDelivery": {
+                "selectedTime": null,
+                "deliveryDays": null
+            },
+            "failureReason": "",
+            "lowerBound": null,
+            "upperBound": null,
+            "options": null,
+            "selectedOption": null,
+            "deliveryPriority": null,
+            "fallbackOption": null,
+            "tesCorrelationId": "",
+            "isFallback": false
+        },
+        "isMealsForOne": false,
+        "tproPotentialSavings": null,
+        "cashOnDeliveryFees": 0
+    },
+    "branchInfo": {
+        "restaurant": {
+            "id": 637907,
+            "branchId": 660984,
+            "vendorName": "Starbucks",
+            "areaName": "",
+            "averageDeliveryTime": "",
+            "acceptedPaymentMethods": [
+                "Cash",
+                "CreditCard"
+            ],
+            "isTalabatGo": true,
+            "disclaimerSummary": "",
+            "latitude": "25.216452",
+            "longitude": "55.25298660000001",
+            "branchSlug": "starbucks-mercato-center",
+            "supportsProPayment": true,
+            "verticalId": 0,
+            "logoUrl": "https://images.deliveryhero.io/image/talabat/restaurants/logo_44639098707167160936.jpg?height=600\u0026webp=1",
+            "cuisineNames": "Coffee, Breakfast, Cafe, Bakery",
+            "cuisines": [
+                {
+                    "id": 1116,
+                    "name": "Coffee"
+                },
+                {
+                    "id": 91,
+                    "name": "Breakfast"
+                },
+                {
+                    "id": 94,
+                    "name": "Cafe"
+                },
+                {
+                    "id": 954,
+                    "name": "Bakery"
+                }
+            ],
+            "isDarkStore": false,
+            "isNineCookie": false,
+            "isMealDealAvailable": false,
+            "isCouponAvailable": true,
+            "rateQuantity": "100",
+            "rateQuality": 4.7,
+            "isTalabatPro": false,
+            "acceptsCashPayment": true,
+            "status": "OPEN",
+            "isBusyDueToShrinkage": false
+        },
+        "country": {
+            "code": "AE",
+            "currencyCode": "AED",
+            "currencyDecimalsCount": 2,
+            "id": 4,
+            "isAmexAvailable": true,
+            "isCityInAddress": false,
+            "isGoGreen": true,
+            "isInternationalMobileEnabled": false,
+            "name": "UAE",
+            "phoneDialCode": "971",
+            "slug": "uae",
+            "tokenizationProvider": 0
+        }
+    },
+    "tracking": {
+        "eventOrigin": "flutter",
+        "cartId": "2273086648",
+        "cartEmpty": "false",
+        "cartValue": "12.6000",
+        "chainId": "637907",
+        "chainName": "Starbucks",
+        "coupon": "",
+        "couponRejected": "false",
+        "couponRejectedMessage": "",
+        "couponValue": "0.0000",
+        "currencyCode": "AED",
+        "deliveryProvider": "TGO",
+        "items": [
+            {
+                "item_brand": "Starbucks",
+                "item_id": 2295224946,
+                "item_name": "Café Americano",
+                "price": 12.6,
+                "quantity": 1,
+                "is_meal_for_one": "false"
+            }
+        ],
+        "languageSelected": "english",
+        "offerVoucherId": "",
+        "orderPickup": "false",
+        "productHasPhoto": "true",
+        "productIndex": "0",
+        "productName": "Café Americano",
+        "productSku": "2295224946",
+        "productToppings": "Grande",
+        "productUnitPrice": "18.0000",
+        "productUnitSalePrice": "12.6000",
+        "shopArea": "",
+        "shopCoordinates": "25.216452,55.25298660000001",
+        "shopDeliveryFee": "",
+        "shopDeliveryTime": "",
+        "shopId": "660984",
+        "shopListType": "restaurants",
+        "shopMainCuisine": "Coffee,Breakfast,Cafe",
+        "shopMinimumOrderValue": "0.0000",
+        "shopName": "Starbucks",
+        "shopOfferType": "no_offers",
+        "shopOpen": "true",
+        "shopPaymentMethods": "Cash,CreditCard",
+        "shopRatingQuality": "4.7",
+        "shopRatingQuantity": "100",
+        "shopStatus": "OPEN",
+        "shopType": "restaurants",
+        "shopWithOffer": "false",
+        "SubmittedVoucher": "",
+        "surchargeValue": "0.00;0.00",
+        "userLoggedIn": "true",
+        "offerCampaignFreeItemId": "",
+        "boosterCampaignId": "",
+        "offerCampaignId": "",
+        "deliveryVoucherAvailable": "false",
+        "redeemOption": "",
+        "chainShops": "N/A",
+        "crossSellItems": "",
+        "swimlaneVariation": "",
+        "isStrikeThrough": "true",
+        "binMessageShown": "false",
+        "incentiveFooterShown": "item_discount",
+        "closingTime": "",
+        "isClosingBannerShown": "false",
+        "isMealForOne": "false",
+        "discounts": {
+            "itemLevelDiscount": 5.4
+        },
+        "userId": "45187313",
+        "perseusClientId": "1775041314425.346093050625834608.Ie4HVqJ0nY",
+        "totalAmount": 18,
+        "totalDiscount": 5.4,
+        "paymentSummaryVariant": "original",
+        "potentialDiscounts": {}
+    },
+    "tracking_v2": {
+        "adjust": {
+            "events": {
+                "proceed_to_checkout": {
+                    "tslgks": {
+                        "CallbackParameter": {
+                            "vendor_id": "660984",
+                            "chain_id": "637907",
+                            "vendor_name": "Starbucks",
+                            "own_delivery": "false",
+                            "deal": "true",
+                            "rating_score": "4.7",
+                            "rating_quantity": "100",
+                            "cuisine_names": "Coffee, Breakfast, Cafe, Bakery"
+                        },
+                        "PartnerParameter": {
+                            "vendor_id": "660984",
+                            "chain_id": "637907",
+                            "vendor_name": "Starbucks",
+                            "own_delivery": "false",
+                            "deal": "true",
+                            "rating_score": "4.7",
+                            "rating_quantity": "100",
+                            "cuisine_names": "Coffee, Breakfast, Cafe, Bakery"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "fluid_footer_checkbox": {
+        "url": "https://tpay.talabat.com/api/v1/bff/cart-banner/countries/4?shopId=660984\u0026eventOrigin=cart_checkbox_footer_banner\u0026subtotal=12.60",
+        "action": "GET",
+        "data": {
+            "source": "FOOD_CART"
+        }
+    },
+    "topBanner": {
+        "bannerType": "STAMP_CARD",
+        "url": "https://api.talabat.com/incentives-discovery/bff"
+    }
+}

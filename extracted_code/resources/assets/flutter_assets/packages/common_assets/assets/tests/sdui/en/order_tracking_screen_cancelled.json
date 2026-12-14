@@ -1,0 +1,757 @@
+{
+  "type": "OrderTrackingScreen",
+  "composition": {
+    "body": {
+      "extend_behind_app_bar": true,
+      "background_color": "neutralWhite",
+      "app_bar_background_color": "transparent",
+      "show_rounded_background": true,
+      "close_button": null,
+      "min_height_bottom_sheet": 0.38,
+      "trailing_action": null,
+      "status_bar_brightness": "dark",
+      "close_button_icon_color": "neutral100",
+      "layout": "body"
+    },
+    "bottom_sheet": null,
+    "floating_action_button": null
+  },
+  "common_tracking_event_attributes": {
+    "shop_name": "Krispy Kreme",
+    "order_id": "3608616632",
+    "order_pickup": false,
+    "delivery_status": "order_cancelled",
+    "screenType": "order_tracking",
+    "screenName": "Order Tracking Screen",
+    "subscribedUser": true,
+    "cn_type": "none",
+    "eta_lower": null,
+    "eta_median": "01/01/0001 00:00:00",
+    "eta_upper": null,
+    "time_change_label_displayed": true,
+    "etaProvider": "internal",
+    "trackingType": "tgo",
+    "mapVisibilityState": "hidden"
+  },
+  "meta": {
+    "polling_interval_milliseconds": 250000
+  },
+  "widgets": {
+    "header_with_lifecycle_order_component": {
+      "type": "Stack",
+      "data": {
+        "children": [
+          {
+            "type": "ImageBanner",
+            "style": {
+              "text_color": null,
+              "background_color": null,
+              "text_style": null,
+              "corner_radius": null,
+              "vertical_padding": null,
+              "horizontal_padding": null,
+              "image_height": null,
+              "fill_width": null
+            },
+            "data": {
+              "name": "ImageBanner",
+              "background": {
+                "url": "https://images.dhmedia.io/image/talabat/poh/remix/headers/otp-remix-header-bg-food-orange-ltr.png",
+                "style": {
+                  "text_color": null,
+                  "background_color": "primary100",
+                  "text_style": null,
+                  "corner_radius": null,
+                  "vertical_padding": null,
+                  "horizontal_padding": null,
+                  "image_height": 350.0,
+                  "fill_width": true,
+                  "fill_height": true
+                }
+              }
+            }
+          },
+          {
+            "type": "FluidComponent",
+            "data": {
+              "component": {
+                "properties": {
+                  "order_container": {
+                    "properties": {
+                      "cells": [
+                        {
+                          "properties": {
+                            "tracking_key": "3608616632",
+                            "deeplink": null,
+                            "width": "379",
+                            "description": null,
+                            "leading_icon": "https://images.deliveryhero.io/image/talabat/restaurants/KK_Talabat_Logo637956765090656340.jpg",
+                            "sub_title": "Order cancelled",
+                            "sub_title_color": "@danger100",
+                            "title": "Krispy Kreme",
+                            "lottie_animation_offstage": false,
+                            "lottie_animation_url": "https://images.dhmedia.io/image/talabat/poh/order-status/cancelled_v2.json",
+                            "choose_replacement_button_title": null,
+                            "choose_replacement_button_deeplink": null,
+                            "choose_replacement_button_leading_icon": null,
+                            "delay_status_tag_label": null,
+                            "delay_status_tag_deeplink": null,
+                            "on_time_tag_hidden": true,
+                            "delayed_tag_hidden": true,
+                            "delay_status_tag_tooltip_dismissal_persistent_store_key": "delay_status_tag_tooltip_dismissal_key_v2",
+                            "delay_status_tag_tooltip_view_count_persistent_store_key": "delay_status_tag_tooltip_view_count_key_v2",
+                            "delay_status_tag_tooltip_max_view_count_before_dismissal": 0,
+                            "should_show_delay_status_tag_tooltip": false,
+                            "delay_status_tag_tooltip_impression_tracking_key": "delay_status_tag_tooltip",
+                            "delay_status_tag_tooltip_description": null
+                          },
+                          "id": "active-order-item-1",
+                          "template_id": "active-order-item-v2",
+                          "template_hash": "active-order-item-v2-hash",
+                          "metadata": {
+                            "tracking": {
+                              "on_shown_events": [
+                                {
+                                  "name": "order_tracking_widget.shown",
+                                  "type": "GA",
+                                  "attributes": {
+                                    "screenType": "order_tracking",
+                                    "screenName": "Order Tracking Screen",
+                                    "eventOrigin": "order_lifecycle_widget",
+                                    "deliveryStatus": "order_cancelled",
+                                    "transactionId": "3608616632",
+                                    "orderId": "3608616632",
+                                    "shopId": "696345",
+                                    "shopType": "Food",
+                                    "widgetName": "OrderLifecycle",
+                                    "itemReplacement": false,
+                                    "estimatedTimeOfArrivalRaw": "Krispy Kreme"
+                                  },
+                                  "cache_key": "3608616632_Cancelled",
+                                  "cache_reset_when": [
+                                    "refresh"
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": "active-order",
+                    "template_id": "active-order-container",
+                    "template_hash": "active-order-container-hash",
+                    "metadata": {
+                      "tracking": {}
+                    }
+                  }
+                },
+                "id": "otp-active-order",
+                "template_id": "otp-active-order-container",
+                "template_hash": "otp-active-order-container-hash",
+                "metadata": {
+                  "tracking": {}
+                }
+              },
+              "templates": [
+                {
+                  "schema_version": "v2",
+                  "id": "otp-active-order-container",
+                  "hash": "otp-active-order-container-hash",
+                  "type": "positioned",
+                  "bottom": "@xl",
+                  "left": "0",
+                  "right": "0",
+                  "child": "$order_container"
+                },
+                {
+                  "schema_version": "v2",
+                  "id": "active-order-container",
+                  "hash": "active-order-container-hash",
+                  "type": "container",
+                  "child": {
+                    "type": "column",
+                    "cross_axis_alignment": "start",
+                    "children": [
+                      {
+                        "type": "padding",
+                        "padding": {
+                          "type": "edge_insets@symmetric",
+                          "horizontal": "@s"
+                        },
+                        "child": {
+                          "type": "rich_text",
+                          "max_lines": 2,
+                          "text": {
+                            "type": "text_span",
+                            "text": "$title_highlighted",
+                            "style": "$title_highlighted_style",
+                            "style_overrides": {
+                              "color": "$title_highlighted_color"
+                            },
+                            "children": [
+                              {
+                                "type": "text_span",
+                                "text": "$title_body",
+                                "style": "$title_body_style",
+                                "style_overrides": {
+                                  "color": "$title_body_color"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "type": "sized_box",
+                        "height": "@xs"
+                      },
+                      {
+                        "type": "single_child_scroll_view",
+                        "padding": {
+                          "type": "edge_insets@symmetric",
+                          "horizontal": "@s"
+                        },
+                        "scroll_direction": "horizontal",
+                        "child": {
+                          "type": "row",
+                          "cross_axis_alignment": "start",
+                          "children": "$cells"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "schema_version": "v2",
+                  "id": "active-order-item-v2",
+                  "hash": "active-order-item-v2-hash",
+                  "type": "impression_detector",
+                  "tracking_key": "$tracking_key",
+                  "child": {
+                    "type": "gesture_detector",
+                    "on_tap": "$deeplink",
+                    "child": {
+                      "type": "container",
+                      "width": "$width",
+                      "margin": {
+                        "type": "edge_insets_directional",
+                        "end": "@xxs"
+                      },
+                      "decoration": {
+                        "color": "@neutralWhite",
+                        "border_radius": {
+                          "type": "border_radius@all",
+                          "radius": {
+                            "type": "radius@circular",
+                            "value": "@radiusXl"
+                          }
+                        },
+                        "border": {
+                          "color": "@neutral10",
+                          "width": 1,
+                          "type": "border@all"
+                        }
+                      },
+                      "child": {
+                        "type": "column",
+                        "cross_axis_alignment": "start",
+                        "children": [
+                          {
+                            "type": "container",
+                            "padding": {
+                              "type": "edge_insets@all",
+                              "value": "@s"
+                            },
+                            "child": {
+                              "type": "column",
+                              "spacing": "@xxs",
+                              "cross_axis_alignment": "start",
+                              "children": [
+                                {
+                                  "type": "container",
+                                  "padding": {
+                                    "vertical": "@xxxs",
+                                    "type": "edge_insets@symmetric"
+                                  },
+                                  "child": {
+                                    "type": "row",
+                                    "vertical_alignment": "center",
+                                    "children": [
+                                      {
+                                        "type": "container",
+                                        "height": "@xxl",
+                                        "width": "@xxl",
+                                        "decoration": {
+                                          "type": "box_decoration",
+                                          "color": "@neutral04",
+                                          "border_radius": {
+                                            "type": "border_radius@all",
+                                            "radius": {
+                                              "type": "radius@circular",
+                                              "value": "@radiusM"
+                                            }
+                                          }
+                                        },
+                                        "padding": {
+                                          "type": "edge_insets@all",
+                                          "value": "1"
+                                        },
+                                        "child": {
+                                          "type": "clip_r_rect",
+                                          "border_radius": {
+                                            "radius": {
+                                              "type": "radius@circular",
+                                              "value": "@radiusM"
+                                            },
+                                            "type": "border_radius@all"
+                                          },
+                                          "child": {
+                                            "type": "image",
+                                            "image": "$leading_icon",
+                                            "fit": "cover"
+                                          }
+                                        }
+                                      },
+                                      {
+                                        "type": "sized_box",
+                                        "width": "@xxs"
+                                      },
+                                      {
+                                        "type": "expanded",
+                                        "child": {
+                                          "accessibility_label": "$title",
+                                          "type": "text",
+                                          "text": "$title",
+                                          "style": "@heading2"
+                                        }
+                                      },
+                                      {
+                                        "type": "state_injector",
+                                        "initial_state": {
+                                          "is_delay_status_tag_tooltip_dismissed": {
+                                            "type": "if_null",
+                                            "value": {
+                                              "type": "shared_preferences@get_bool",
+                                              "key": "$delay_status_tag_tooltip_dismissal_persistent_store_key"
+                                            },
+                                            "if_null": false
+                                          },
+                                          "delay_status_tag_tooltip_current_view_count": {
+                                            "type": "if_null",
+                                            "value": {
+                                              "type": "shared_preferences@get_int",
+                                              "key": "$delay_status_tag_tooltip_view_count_persistent_store_key"
+                                            },
+                                            "if_null": 0
+                                          }
+                                        },
+                                        "listen": true,
+                                        "listen_keys": [
+                                          "is_delay_status_tag_tooltip_dismissed",
+                                          "delay_status_tag_tooltip_current_view_count"
+                                        ],
+                                        "child": {
+                                          "type": "impression_detector",
+                                          "tracking_key": "$delay_status_tag_tooltip_impression_tracking_key",
+                                          "on_impression": {
+                                            "type": "if",
+                                            "condition": {
+                                              "type": "expression",
+                                              "expression": "$state.delay_status_tag_tooltip_current_view_count < $delay_status_tag_tooltip_max_view_count_before_dismissal && !$state.is_delay_status_tag_tooltip_dismissed && $should_show_delay_status_tag_tooltip"
+                                            },
+                                            "then": {
+                                              "type": "actions_executor",
+                                              "id": "show_delay_status_tag_tooltip_actions",
+                                              "parallel": true,
+                                              "actions": [
+                                                {
+                                                  "type": "shared_preferences@set_int",
+                                                  "key": "$delay_status_tag_tooltip_view_count_persistent_store_key",
+                                                  "value": {
+                                                    "type": "expression",
+                                                    "expression": "$state.delay_status_tag_tooltip_current_view_count + 1"
+                                                  }
+                                                },
+                                                {
+                                                  "type": "ds_tooltip_controller@show",
+                                                  "id": "show_delay_status_tag_tooltip_controller",
+                                                  "tooltip_controller": {
+                                                    "type": "ds_tooltip_controller",
+                                                    "id": "delay-status-tag-tooltip-controller"
+                                                  }
+                                                },
+                                                {
+                                                  "type": "track",
+                                                  "events": [
+                                                    {
+                                                      "name": "tool_tip.shown",
+                                                      "type": "GA",
+                                                      "table_name": "otp-help-center",
+                                                      "attributes": {
+                                                        "tooltipName": "otp_orderstate_bottomsheet_intro",
+                                                        "screenName": "Order Tracking Screen",
+                                                        "screenType": "order_tracking"
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          "child": {
+                                            "type": "gesture_detector",
+                                            "on_tap": "$delay_status_tag_deeplink",
+                                            "child": {
+                                              "type": "ds_tooltip_wrapper",
+                                              "controller": {
+                                                "type": "ds_tooltip_controller",
+                                                "id": "delay-status-tag-tooltip-controller"
+                                              },
+                                              "tooltip": {
+                                                "type": "ds_tooltip",
+                                                "description": "$delay_status_tag_tooltip_description",
+                                                "preffered_tooltip_placement": "above_target",
+                                                "on_tap_close_button": {
+                                                  "type": "actions_executor",
+                                                  "id": "hide_delay_status_tag_tooltip_actions",
+                                                  "parallel": true,
+                                                  "actions": [
+                                                    {
+                                                      "type": "shared_preferences@set_bool",
+                                                      "key": "$delay_status_tag_tooltip_dismissal_persistent_store_key",
+                                                      "value": true
+                                                    },
+                                                    {
+                                                      "type": "set_state",
+                                                      "operations": [
+                                                        {
+                                                          "op": "replace",
+                                                          "path": "/is_delay_status_tag_tooltip_dismissed",
+                                                          "value": true
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "ds_tooltip_controller@hide",
+                                                      "id": "hide_delay_status_tag_tooltip_controller",
+                                                      "tooltip_controller": {
+                                                        "type": "ds_tooltip_controller",
+                                                        "id": "delay-status-tag-tooltip-controller"
+                                                      }
+                                                    },
+                                                    {
+                                                      "type": "track",
+                                                      "events": [
+                                                        {
+                                                          "name": "tool_tip.dismiss",
+                                                          "type": "GA",
+                                                          "table_name": "otp-help-center",
+                                                          "attributes": {
+                                                            "tooltipName": "otp_orderstate_bottomsheet_intro",
+                                                            "screenName": "Order Tracking Screen",
+                                                            "screenType": "order_tracking"
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              "child": {
+                                                "type": "container",
+                                                "decoration": {
+                                                  "type": "box_decoration",
+                                                  "color": "transparent"
+                                                },
+                                                "padding": {
+                                                  "type": "edge_insets@symmetric",
+                                                  "vertical": "10"
+                                                },
+                                                "child": {
+                                                  "type": "row",
+                                                  "children": [
+                                                    {
+                                                      "type": "offstage",
+                                                      "offstage": "$on_time_tag_hidden",
+                                                      "child": {
+                                                        "type": "ds_tag_success",
+                                                        "label": "$delay_status_tag_label",
+                                                        "emphasis": "medium"
+                                                      }
+                                                    },
+                                                    {
+                                                      "type": "offstage",
+                                                      "offstage": "$delayed_tag_hidden",
+                                                      "child": {
+                                                        "type": "ds_tag_info",
+                                                        "label": "$delay_status_tag_label",
+                                                        "emphasis": "medium"
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    ]
+                                  }
+                                },
+                                "$order_status_segmented_progress_bar",
+                                {
+                                  "type": "row",
+                                  "cross_axis_alignment": "center",
+                                  "spacing": "@s",
+                                  "children": [
+                                    {
+                                      "type": "expanded",
+                                      "child": {
+                                        "type": "column",
+                                        "spacing": "@xxxs",
+                                        "cross_axis_alignment": "start",
+                                        "children": [
+                                          {
+                                            "type": "text",
+                                            "accessibility_label": "$sub_title",
+                                            "text": "$sub_title",
+                                            "style": "@subheading1",
+                                            "style_overrides": {
+                                              "color": "$sub_title_color"
+                                            }
+                                          },
+                                          {
+                                            "type": "text",
+                                            "accessibility_label": "$description",
+                                            "text": "$description",
+                                            "style": "@body1Compact"
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "type": "offstage",
+                                      "key": "lottie_animation_offstage",
+                                      "offstage": "$lottie_animation_offstage",
+                                      "child": {
+                                        "type": "container",
+                                        "height": 48,
+                                        "width": 48,
+                                        "alignment": "centerRight",
+                                        "child": {
+                                          "type": "lottie_animation",
+                                          "animation": "$lottie_animation_url",
+                                          "animation_repeat_count": "infinite"
+                                        }
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "ds_secondary_button",
+                                  "title": "$choose_replacement_button_title",
+                                  "on_tap": "$choose_replacement_button_deeplink",
+                                  "leading_icon": "$choose_replacement_button_leading_icon"
+                                }
+                              ]
+                            }
+                          },
+                          "$on_time_guarantee_widget",
+                          "$customer_communication_widget",
+                          "$voucher_claim_banner"
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "schema_version": "v2",
+                  "id": "segmented-progress-bar",
+                  "hash": "segmented-progress-bar-hash",
+                  "type": "ds_segmented_progress_bar",
+                  "progress": "$progress",
+                  "segments": "$segments",
+                  "initial_progress": "$initial_progress",
+                  "initial_animation_delay_milliseconds": "$initial_animation_delay_milliseconds",
+                  "enable_icon_animation": "$enable_icon_animation",
+                  "enable_progress_shimmer_animation": "$enable_progress_shimmer_animation",
+                  "color": "$color"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "style": {
+        "device_height_percentage": 42.0,
+        "background_color": "neutralWhite",
+        "has_imperfect_line": true
+      }
+    },
+    "large_vertical_spacing": {
+      "style": {
+        "height": 24.0
+      },
+      "type": "Spacing"
+    },
+    "delivery_address": {
+      "type": "FluidComponent",
+      "data": {
+        "component": {
+          "template_id": "delivery_address",
+          "properties": {
+            "header": "Delivering to",
+            "title": "🏠 Apartment",
+            "address_text": "النرجس ٢ فيلا ٥١ الدور الارضي شقة ١,  الارضي,  1, narges 2, Tagammoa 5 - El Narges 2"
+          }
+        },
+        "templates": [
+          {
+            "schema_version": "v2",
+            "id": "delivery_address",
+            "type": "container",
+            "child": {
+              "type": "column",
+              "cross_axis_alignment": "start",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "$header",
+                  "style": "@body1"
+                },
+                {
+                  "type": "sized_box",
+                  "height": "@xxxs"
+                },
+                {
+                  "type": "text",
+                  "text": "$title",
+                  "style": "@heading1"
+                },
+                {
+                  "type": "sized_box",
+                  "height": "@xxxs"
+                },
+                {
+                  "type": "text",
+                  "text": "$address_text",
+                  "style": "@body1"
+                }
+              ]
+            },
+            "padding": {
+              "type": "edge_insets",
+              "left": "@m",
+              "right": "@m"
+            }
+          }
+        ]
+      }
+    },
+    "order_details": {
+      "type": "OrderDetails",
+      "data": {
+        "header": "Your order from",
+        "title": "Krispy Kreme",
+        "subtitle": "New Cairo",
+        "text": null,
+        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/KK_Talabat_Logo637956765090656340.jpg",
+        "items": [
+          {
+            "text": "Original Glazed Dozen",
+            "quantity": 6,
+            "subtext": ""
+          },
+          {
+            "text": "Choco iced with sprinkles",
+            "quantity": 6,
+            "subtext": ""
+          }
+        ],
+        "actions": [],
+        "actions_messages": []
+      }
+    },
+    "medium_vertical_spacing": {
+      "style": {
+        "height": 20.0
+      },
+      "type": "Spacing"
+    },
+    "payment_details": {
+      "type": "ListInfo",
+      "data": {
+        "title": "Payment details",
+        "rows": [
+          {
+            "label": "Total",
+            "value": "EGP 2364.98",
+            "text": "EGP 2364.98"
+          }
+        ]
+      }
+    },
+    "support": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Support",
+        "subtitle": null,
+        "text": "Order #3608616632",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null,
+        "actions": [
+          {
+            "type": "DeepLink",
+            "text": "Help Center",
+            "args": {
+              "link": "talabat://?s=ghc&i=3608616632",
+              "tracking_event_name": "helpcentre_link_clicked",
+              "feature_name": null,
+              "tracking_event_attributes": {}
+            }
+          }
+        ],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "xxx_large_vertical_spacing": {
+      "style": {
+        "height": 44.0
+      },
+      "type": "Spacing"
+    }
+  },
+  "layouts": [
+    {
+      "name": "body",
+      "column": [
+        "header_with_lifecycle_order_component",
+        "large_vertical_spacing",
+        "delivery_address",
+        "large_vertical_spacing",
+        "order_details",
+        "medium_vertical_spacing",
+        "payment_details",
+        "medium_vertical_spacing",
+        "support",
+        "xxx_large_vertical_spacing",
+        "medium_vertical_spacing"
+      ],
+      "header": null
+    }
+  ]
+}

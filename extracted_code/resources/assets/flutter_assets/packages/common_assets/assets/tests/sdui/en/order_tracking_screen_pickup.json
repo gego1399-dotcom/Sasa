@@ -1,0 +1,307 @@
+{
+  "type": "OrderTrackingScreen",
+  "composition": {
+    "body": {
+      "extend_behind_app_bar": false,
+      "background_color": "neutralWhite",
+      "app_bar_background_color": "tertiary100",
+      "show_rounded_background": true,
+      "close_button": null,
+      "min_height_bottom_sheet": 0.38,
+      "trailing_action": null,
+      "status_bar_brightness": "light",
+      "close_button_icon_color": "neutral100",
+      "layout": "body"
+    },
+    "bottom_sheet": null,
+    "floating_action_button": null
+  },
+  "common_tracking_event_attributes": {
+    "shop_name": "vendor_name_en",
+    "order_id": "485138513",
+    "order_pickup": true,
+    "delivery_status": "order_confirming",
+    "screen_type": "order_confirmation",
+    "cn_type": "none",
+    "eta_lower": "06/21/2021 05:37:46",
+    "eta_median": "06/21/2021 05:37:46",
+    "eta_upper": "06/21/2021 05:40:16",
+    "time_change_label_displayed": false
+  },
+  "meta": {
+    "polling_interval_milliseconds": 70000
+  },
+  "widgets": {
+    "order_progress_update": {
+      "type": "OrderProgress",
+      "data": {
+        "header": "Please arrive by",
+        "title": "9:37am-9:40am",
+        "subtitle": null,
+        "footer": "We’ve got your order. Hang on, vendor_name_en will confirm it soon",
+        "badge": null,
+        "progress_bars": [
+          {
+            "width": 1,
+            "fill": 0.12
+          },
+          {
+            "width": 2,
+            "fill": 0.0
+          },
+          {
+            "width": 1,
+            "fill": 0.0
+          }
+        ],
+        "style": null
+      }
+    },
+    "order_delivering_map": {
+      "type": "Map",
+      "data": {
+        "pins": [
+          {
+            "type": "destination",
+            "latitude": 12.3,
+            "longitude": 45.6,
+            "rotation": 0.0,
+            "text": "vendor_name_en",
+            "link": "https://www.google.com/maps?saddr=My+Location&daddr=12.3,45.6",
+            "link_text": "Get directions ❯",
+            "linkText": null,
+            "icon": "https://images.deliveryhero.io/image/talabat/poh/DESTINATION_MAP_IMAGE.png",
+            "leading_content": null,
+            "style": {
+              "link_text_color": "primary100",
+              "text_color": "neutral100",
+              "background_color": "neutralWhite",
+              "text_style": null,
+              "corner_radius": 8.0,
+              "vertical_padding": null,
+              "horizontal_padding": null,
+              "image_height": null,
+              "fill_width": null
+            }
+          }
+        ]
+      }
+    },
+    "order_details": {
+      "type": "OrderDetails",
+      "data": {
+        "header": "Your order from",
+        "title": "vendor_name_en",
+        "subtitle": "Order #485138513",
+        "text": null,
+        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/logo_en",
+        "items": [
+          {
+            "text": "item_english_name",
+            "quantity": 1,
+            "subtext": "english_choice_name"
+          }
+        ],
+        "actions": [
+          {
+            "type": "Dialer",
+            "text": "Call",
+            "args": {
+              "phone_number": "+971501234567",
+              "tracking_event_name": "contact_option_clicked",
+              "feature_name": null,
+              "tracking_event_attributes": {
+                "contactOption": "call_shop"
+              }
+            }
+          }
+        ],
+        "actions_messages": [
+          {
+            "type": "DSAlert",
+            "data": {
+              "alert_type": "Warning",
+              "title": null,
+              "descriptor": "Dine in is not available for this order",
+              "with_leading_icon": false
+            },
+            "style": {
+              "text_color": null,
+              "background_color": null,
+              "text_style": null,
+              "corner_radius": null,
+              "vertical_padding": null,
+              "horizontal_padding": 16.0,
+              "image_height": null,
+              "fill_width": null
+            }
+          }
+        ]
+      }
+    },
+    "support": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Support",
+        "subtitle": null,
+        "text": null,
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null,
+        "actions": [
+          {
+            "type": "DeepLink",
+            "text": "Help Center",
+            "args": {
+              "link": "talabat://?s=ghc&i=485138513",
+              "tracking_event_name": "helpcentre_link_clicked",
+              "feature_name": null
+            }
+          },
+          {
+            "type": "ShowBottomSheet",
+            "text": "Cancel Order",
+            "tag": null,
+            "args": {
+              "tracking_event_name": "cancel_order_clicked",
+              "feature_name": "order_tracking",
+              "widgets": {
+                "cancellation_confirmation": {
+                  "type": "DynamicBottomSheet",
+                  "data": {
+                    "body": [
+                      {
+                        "type": "BasicInfo",
+                        "data": {
+                          "header": null,
+                          "title": "Are you sure you want to cancel?",
+                          "subtitle": null,
+                          "text": "Orders cancelled within a few minutes won't be charged. Since you opted to pay by cash this time, there is no refund.",
+                          "image_url": null,
+                          "leading_image": null,
+                          "trailing_widget": null,
+                          "on_tap": null
+                        },
+                        "style": {
+                          "text_color": null,
+                          "background_color": "neutralWhite",
+                          "text_style": null,
+                          "corner_radius": null,
+                          "vertical_padding": null,
+                          "horizontal_padding": null,
+                          "image_height": null,
+                          "fill_width": null
+                        }
+                      }
+                    ],
+                    "footer": {
+                      "type": "HorizontalButtons",
+                      "data": {
+                        "buttons": [
+                          {
+                            "type": "SecondaryButton",
+                            "data": {
+                              "text": "No, keep order",
+                              "icon": null,
+                              "on_click": [
+                                {
+                                  "type": "Dismiss",
+                                  "text": "",
+                                  "args": {
+                                    "tracking_event_name": "cancel_order_declined",
+                                    "feature_name": null
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "PrimaryButton",
+                            "data": {
+                              "text": "Cancel Order",
+                              "icon": null,
+                              "on_click": [
+                                {
+                                  "type": "Dismiss",
+                                  "text": "",
+                                  "args": {
+                                    "tracking_event_name": "cancel_order_confirmed",
+                                    "feature_name": null
+                                  }
+                                },
+                                {
+                                  "type": "Api",
+                                  "args": {
+                                    "url": "https://track-dev.dhhmena.com/order-tracking/v3/order-tracking/485138513/cancel",
+                                    "method": "POST",
+                                    "body": null,
+                                    "tracking_event_name": null,
+                                    "feature_name": null
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    "max_height_ratio": 1.0,
+                    "with_navigation_bar": true
+                  }
+                }
+              },
+              "layouts": [
+                {
+                  "name": "default_layout",
+                  "column": [
+                    "cancellation_confirmation"
+                  ],
+                  "header": null
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "xxx_large_vertical_spacing": {
+      "style": {
+        "height": 44.0
+      },
+      "type": "Spacing"
+    },
+    "medium_vertical_spacing": {
+      "style": {
+        "background_color": "green50",
+        "height": 44.0
+      },
+      "type": "Spacing"
+    }
+  },
+  "layouts": [
+    {
+      "name": "body",
+      "column": [
+        "order_progress_update",
+        "order_delivering_map",
+        "order_details",
+        "support",
+        "xxx_large_vertical_spacing",
+        "medium_vertical_spacing"
+      ],
+      "header": null
+    }
+  ]
+}

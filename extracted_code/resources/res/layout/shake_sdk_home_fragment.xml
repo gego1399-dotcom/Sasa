@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/shake_sdk_fragment_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:id="@+id/shake_sdk_toolbar_root"
+        layout="@layout/shake_sdk_toolbar"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/shake_sdk_recycler_ui"
+        android:paddingTop="@dimen/shake_sdk_content_padding_top"
+        android:paddingBottom="@dimen/shake_sdk_content_padding_bottom"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:paddingStart="@dimen/shake_sdk_content_padding_start"
+        android:paddingEnd="@dimen/shake_sdk_content_padding_end"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+</LinearLayout>

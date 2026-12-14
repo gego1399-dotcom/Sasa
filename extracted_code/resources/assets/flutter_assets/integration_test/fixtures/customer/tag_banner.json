@@ -1,0 +1,157 @@
+{"template":[
+  {
+    "schema_version": "v1",
+    "id": "tag_banner",
+    "type": "row",
+    "width": "match_parent",
+    "height": "$height",
+    "margin_leading": "$margin",
+    "margin_trailing": "$margin",
+    "margin_top": "$margin",
+    "background_radius_top_left": "@xxs",
+    "background_radius_bottom_right": "@xxs",
+    "background_radius_bottom_left": "@xxs",
+    "background_radius_top_right": "@xxs",
+    "background_colors": [
+      "$background_color"
+    ],
+    "children": [
+      {
+        "height": "24",
+        "margin_leading": "@s",
+        "horizontal_alignment": "leading",
+        "vertical_alignment": "center",
+        "width": "28",
+        "image": "$image",
+        "content_mode": "aspect_fit",
+        "type": "image"
+      },
+      {
+        "vertical_alignment": "center",
+        "height": "wrap_content",
+        "line_break_mode": "truncating_tail",
+        "margin_leading": "@xxs",
+        "max_lines": "$max_lines",
+        "text": "$title",
+        "text_color": "$text_color",
+        "text_style": "@body1Bold",
+        "type": "text",
+        "width": "match_parent"
+      },
+      {
+        "vertical_alignment": "trailing",
+        "height": "wrap_content",
+        "line_break_mode": "truncating_tail",
+        "margin_leading": "@xxs",
+        "padding_trailing": "@xs",
+        "max_lines": "\u0060",
+        "is_visible": "$show_action",
+        "text": "$action_title",
+        "text_color": "$action_text_color",
+        "text_style": "@tag",
+        "type": "text",
+        "width": "wrap_content",
+        "on_click": "$destination"
+      }
+    ]
+  }
+],"content":[
+  {
+    "template_id": "tag_banner",
+    "properties": {
+      "title": "Get free delivery with pro",
+      "show_action": true,
+      "action_title": "\u003Cu\u003ETry free\u003C/u\u003E",
+      "destination": "subscription/quick?eventOrigin=shop_details",
+      "margin": "0",
+      "background_color": "@pro10",
+      "image": "@dsProTagFilled",
+      "text_color": "@pro100",
+      "action_text_color": "@neutral100",
+      "height": 32,
+      "max_lines": "\u0060"
+    },
+    "metadata": {
+      "tracking": {
+        "on_load_events": [
+          {
+            "name": "subscription_banner_loaded",
+            "attributes": {
+              "isRefresh": "false",
+              "verticalId": "1",
+              "shopId": "667316",
+              "chainId": "641943",
+              "chainName": "Full Cart",
+              "source": "QC_MENU",
+              "screenType": "shop_details",
+              "bannerName": "tpro-subscription",
+              "bannerId": "tpro-3921 | try_free",
+              "subscribedUser": false
+            },
+            "type": "GA"
+          },
+          {
+            "name": "FreeTrial:loaded",
+            "attributes": {},
+            "type": "NR_METRIC",
+            "table_name": "tpro_banners"
+          }
+        ],
+        "on_click_events": [
+          {
+            "name": "subscription_banner_clicked",
+            "attributes": {
+              "isRefresh": "false",
+              "verticalId": "1",
+              "shopId": "667316",
+              "chainId": "641943",
+              "chainName": "Full Cart",
+              "source": "QC_MENU",
+              "screenType": "shop_details",
+              "bannerName": "tpro-subscription",
+              "bannerId": "tpro-3921 | try_free",
+              "subscribedUser": false
+            },
+            "action": "subscription/quick?eventOrigin=shop_details",
+            "type": "GA"
+          },
+          {
+            "name": "FreeTrial:clicked",
+            "attributes": {},
+            "action": "subscription/quick?eventOrigin=shop_details",
+            "type": "NR_METRIC",
+            "table_name": "tpro_banners"
+          },
+          {
+            "name": "subscription_banner_clicked",
+            "attributes": {
+              "metric_name": "FreeTrial:clicked"
+            },
+            "action": "subscription/quick?eventOrigin=shop_details",
+            "type": "NR",
+            "table_name": "tpro_banners"
+          }
+        ],
+        "on_shown_events": [
+          {
+            "name": "subscription_banner_shown",
+            "attributes": {
+              "isRefresh": "false",
+              "verticalId": "1",
+              "shopId": "667316",
+              "chainId": "641943",
+              "chainName": "Full Cart",
+              "source": "QC_MENU",
+              "screenType": "shop_details",
+              "bannerName": "tpro-subscription",
+              "bannerId": "tpro-3921 | try_free",
+              "subscribedUser": false
+            },
+            "type": "GA"
+          }
+        ]
+      },
+      "force_refresh": true
+    }
+  }
+]}

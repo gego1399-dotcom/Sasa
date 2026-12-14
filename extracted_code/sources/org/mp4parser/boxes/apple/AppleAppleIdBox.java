@@ -1,0 +1,8 @@
+package org.mp4parser.boxes.apple;
+
+/* loaded from: classes4.dex */
+public class AppleAppleIdBox extends Utf8AppleDataBox {
+    public AppleAppleIdBox() {
+        super("apID");
+    }
+}

@@ -1,0 +1,174 @@
+package uk;
+
+import Ak.AbstractC0105b;
+import Ak.AbstractC0108e;
+import Ak.AbstractC0115l;
+import Ak.AbstractC0120q;
+import Ak.C0107d;
+import Ak.C0109f;
+import Ak.C0111h;
+import Ak.C0113j;
+import Ak.C0122t;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+/* loaded from: classes4.dex */
+public final class K extends AbstractC0120q {
+
+    /* renamed from: e, reason: collision with root package name */
+    public static final K f56037e;
+
+    /* renamed from: f, reason: collision with root package name */
+    public static final C4982a f56038f = new C4982a(13);
+
+    /* renamed from: a, reason: collision with root package name */
+    public final AbstractC0108e f56039a;
+
+    /* renamed from: b, reason: collision with root package name */
+    public List f56040b;
+
+    /* renamed from: c, reason: collision with root package name */
+    public byte f56041c;
+
+    /* renamed from: d, reason: collision with root package name */
+    public int f56042d;
+
+    static {
+        K k10 = new K();
+        f56037e = k10;
+        k10.f56040b = Collections.EMPTY_LIST;
+    }
+
+    public K() {
+        this.f56041c = (byte) -1;
+        this.f56042d = -1;
+        this.f56039a = AbstractC0108e.f909a;
+    }
+
+    @Override // Ak.AbstractC0105b
+    public final int a() {
+        int i10 = this.f56042d;
+        if (i10 != -1) {
+            return i10;
+        }
+        int i11 = 0;
+        for (int i12 = 0; i12 < this.f56040b.size(); i12++) {
+            i11 += C0111h.f(1, (AbstractC0105b) this.f56040b.get(i12));
+        }
+        int size = this.f56039a.size() + i11;
+        this.f56042d = size;
+        return size;
+    }
+
+    @Override // Ak.AbstractC0105b
+    public final AbstractC0115l b() {
+        C4994m c4994m = new C4994m(1);
+        c4994m.f56343d = Collections.EMPTY_LIST;
+        return c4994m;
+    }
+
+    @Override // Ak.AbstractC0105b
+    public final AbstractC0115l c() {
+        C4994m c4994m = new C4994m(1);
+        c4994m.f56343d = Collections.EMPTY_LIST;
+        c4994m.i(this);
+        return c4994m;
+    }
+
+    @Override // Ak.AbstractC0105b
+    public final void d(C0111h c0111h) {
+        a();
+        for (int i10 = 0; i10 < this.f56040b.size(); i10++) {
+            c0111h.E(1, (AbstractC0105b) this.f56040b.get(i10));
+        }
+        c0111h.H(this.f56039a);
+    }
+
+    @Override // Ak.y
+    public final boolean isInitialized() {
+        byte b7 = this.f56041c;
+        if (b7 == 1) {
+            return true;
+        }
+        if (b7 == 0) {
+            return false;
+        }
+        for (int i10 = 0; i10 < this.f56040b.size(); i10++) {
+            if (!((J) this.f56040b.get(i10)).isInitialized()) {
+                this.f56041c = (byte) 0;
+                return false;
+            }
+        }
+        this.f56041c = (byte) 1;
+        return true;
+    }
+
+    public K(C0109f c0109f, C0113j c0113j) {
+        this.f56041c = (byte) -1;
+        this.f56042d = -1;
+        this.f56040b = Collections.EMPTY_LIST;
+        C0107d c0107d = new C0107d();
+        C0111h t9 = C0111h.t(c0107d, 1);
+        boolean z5 = false;
+        boolean z6 = false;
+        while (!z5) {
+            try {
+                try {
+                    int n = c0109f.n();
+                    if (n != 0) {
+                        if (n != 10) {
+                            if (!c0109f.q(n, t9)) {
+                            }
+                        } else {
+                            if (!z6) {
+                                this.f56040b = new ArrayList();
+                                z6 = true;
+                            }
+                            this.f56040b.add(c0109f.g(J.f56029i, c0113j));
+                        }
+                    }
+                    z5 = true;
+                } catch (Throwable th2) {
+                    if (z6) {
+                        this.f56040b = Collections.unmodifiableList(this.f56040b);
+                    }
+                    try {
+                        t9.k();
+                    } catch (IOException unused) {
+                    } catch (Throwable th3) {
+                        this.f56039a = c0107d.c();
+                        throw th3;
+                    }
+                    this.f56039a = c0107d.c();
+                    throw th2;
+                }
+            } catch (C0122t e10) {
+                e10.f944a = this;
+                throw e10;
+            } catch (IOException e11) {
+                C0122t c0122t = new C0122t(e11.getMessage());
+                c0122t.f944a = this;
+                throw c0122t;
+            }
+        }
+        if (z6) {
+            this.f56040b = Collections.unmodifiableList(this.f56040b);
+        }
+        try {
+            t9.k();
+        } catch (IOException unused2) {
+        } catch (Throwable th4) {
+            this.f56039a = c0107d.c();
+            throw th4;
+        }
+        this.f56039a = c0107d.c();
+    }
+
+    public K(C4994m c4994m) {
+        this.f56041c = (byte) -1;
+        this.f56042d = -1;
+        this.f56039a = c4994m.f931a;
+    }
+}

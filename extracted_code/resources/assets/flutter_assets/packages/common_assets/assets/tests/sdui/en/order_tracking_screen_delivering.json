@@ -1,0 +1,709 @@
+{
+  "type": "OrderTrackingScreen",
+  "composition": {
+    "body": {
+      "extend_behind_app_bar": true,
+      "background_color": "neutralWhite",
+      "app_bar_background_color": "transparent",
+      "show_rounded_background": true,
+      "close_button": null,
+      "min_height_bottom_sheet": 0.38,
+      "trailing_action": null,
+      "status_bar_brightness": "dark",
+      "close_button_icon_color": "neutral100",
+      "layout": "body"
+    },
+    "bottom_sheet": null,
+    "floating_action_button": null
+  },
+  "common_tracking_event_attributes": {
+    "shop_name": "Everyday Roastery",
+    "order_id": "1803048466",
+    "order_pickup": false,
+    "delivery_status": "order_delivering",
+    "screen_type": "order_confirmation",
+    "cn_type": "overallorderlate",
+    "eta_lower": "10/19/2024 09:05:00",
+    "eta_median": "10/19/2024 09:05:05",
+    "eta_upper": "10/19/2024 09:10:00",
+    "time_change_label_displayed": true
+  },
+  "meta": {
+    "polling_interval_milliseconds": 5000
+  },
+  "widgets": {
+    "header_with_lifecycle_order_component": {
+      "type": "Stack",
+      "data": {
+        "children": [
+          {
+            "type": "Map",
+            "data": {
+              "metadata": {
+                "recenter_observability_enabled": true,
+                "recenter_retry_enabled": true,
+                "order_id": "1803048466"
+              },
+              "pins": [
+                {
+                  "type": "destination",
+                  "latitude": 29.992518,
+                  "longitude": 31.420281,
+                  "rotation": 0.0,
+                  "text": "Apartment",
+                  "link": null,
+                  "link_text": null,
+                  "linkText": null,
+                  "icon": "https://images.deliveryhero.io/image/talabat/poh/CUSTOMER_DESTINATION_MAP_IMAGE.png",
+                  "leading_content": {
+                    "type": "Icon",
+                    "data": {
+                      "icon": "dsHomeFilled"
+                    },
+                    "style": null
+                  },
+                  "style": {
+                    "link_text_color": "transparent",
+                    "text_color": "neutralWhite",
+                    "background_color": "neutral100",
+                    "text_style": null,
+                    "corner_radius": 20.0,
+                    "vertical_padding": null,
+                    "horizontal_padding": null,
+                    "image_height": null,
+                    "fill_width": null
+                  }
+                },
+                {
+                  "type": "source",
+                  "latitude": 29.932518,
+                  "longitude": 31.430281,
+                  "rotation": 145.09234619140625,
+                  "text": "",
+                  "link": null,
+                  "link_text": null,
+                  "linkText": null,
+                  "icon": "https://images.deliveryhero.io/image/talabat/poh/remix/rider-bike-map-remix-padded.png",
+                  "leading_content": null,
+                  "style": null
+                }
+              ],
+              "paths": [],
+              "style": {
+                "height": 10000.0,
+                "viewable_area_padding": {
+                  "top": 56.0,
+                  "bottom": 154.0,
+                  "left": 0.0,
+                  "right": 0.0
+                }
+              }
+            }
+          },
+          {
+            "type": "FluidComponent",
+            "data": {
+              "component": {
+                "properties": {
+                  "order_container": {
+                    "properties": {
+                      "cells": [
+                        {
+                          "properties": {
+                            "background_color": "@neutralWhite",
+                            "border_color": "@neutral10",
+                            "deeplink": null,
+                            "description": "Everyday Roastery",
+                            "leading_icon": "https://images.deliveryhero.io/image/talabat/restaurants/logo638060294659966500.jpg",
+                            "sub_title": "Estimated arrival",
+                            "is_subtitle_hidden": false,
+                            "title": "within 5 minutes",
+                            "animation": "https://images.dhmedia.io/image/talabat/poh/order-status/delivering_v2.json",
+                            "animation_repeat_count": "infinite",
+                            "height": "1",
+                            "width": "358",
+                            "tag_text": "On the way",
+                            "trailing_icon": "",
+                            "title_body_color": "@neutral100",
+                            "tracking_key": "1803048466",
+                            "sub_title_color": "@neutral70"
+                          },
+                          "id": "active-order-item-1",
+                          "template_id": "active-order-item",
+                          "template_hash": "active-order-item-hash",
+                          "metadata": {
+                            "tracking": {
+                              "on_shown_events": [
+                                {
+                                  "name": "order_tracking_widget.shown",
+                                  "type": "GA",
+                                  "attributes": {
+                                    "screenType": "order_tracking",
+                                    "screenName": "Order Tracking Screen",
+                                    "eventOrigin": "order_lifecycle_widget",
+                                    "deliveryStatus": "order_delivering",
+                                    "transactionId": "1803048466",
+                                    "orderId": "1803048466",
+                                    "shopId": "728067",
+                                    "shopType": "SpecialtyStores"
+                                  },
+                                  "cache_key": "1803048466_Delivering",
+                                  "cache_reset_when": [
+                                    "refresh"
+                                  ]
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      ],
+                      "title_highlighted": "",
+                      "title_highlighted_style": "@heading1",
+                      "title_highlighted_color": "@neutralWhite",
+                      "title_body": "",
+                      "title_body_style": "@heading1",
+                      "title_body_color": "@neutralWhite"
+                    },
+                    "id": "active-order",
+                    "template_id": "active-order-container",
+                    "template_hash": "active-order-container-hash",
+                    "metadata": {
+                      "tracking": {}
+                    }
+                  }
+                },
+                "id": "otp-active-order",
+                "template_id": "otp-active-order-container",
+                "template_hash": "otp-active-order-container-hash",
+                "metadata": {
+                  "tracking": {}
+                }
+              },
+              "templates": [
+                {
+                  "schema_version": "v2",
+                  "id": "otp-active-order-container",
+                  "hash": "otp-active-order-container-hash",
+                  "type": "positioned",
+                  "bottom": "@xl",
+                  "left": "0",
+                  "right": "0",
+                  "child": "$order_container"
+                },
+                {
+                  "schema_version": "v2",
+                  "id": "active-order-container",
+                  "hash": "active-order-container-hash",
+                  "type": "container",
+                  "child": {
+                    "type": "column",
+                    "cross_axis_alignment": "start",
+                    "children": [
+                      {
+                        "type": "padding",
+                        "padding": {
+                          "type": "edge_insets@symmetric",
+                          "horizontal": "@s"
+                        },
+                        "child": {
+                          "type": "rich_text",
+                          "max_lines": 2,
+                          "text": {
+                            "type": "text_span",
+                            "text": "$title_highlighted",
+                            "style": "$title_highlighted_style",
+                            "style_overrides": {
+                              "color": "$title_highlighted_color"
+                            },
+                            "children": [
+                              {
+                                "type": "text_span",
+                                "text": "$title_body",
+                                "style": "$title_body_style",
+                                "style_overrides": {
+                                  "color": "$title_body_color"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      {
+                        "type": "sized_box",
+                        "height": "@xs"
+                      },
+                      {
+                        "type": "container",
+                        "height": "130",
+                        "child": {
+                          "type": "list_view@separated",
+                          "padding": {
+                            "type": "edge_insets@symmetric",
+                            "horizontal": "@s"
+                          },
+                          "scroll_direction": "horizontal",
+                          "separators": [
+                            {
+                              "type": "sized_box",
+                              "width": "@xxs"
+                            }
+                          ],
+                          "children": "$cells"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "schema_version": "v2",
+                  "id": "active-order-item",
+                  "hash": "active-order-item-hash",
+                  "type": "impression_detector",
+                  "tracking_key": "$tracking_key",
+                  "child": {
+                    "type": "gesture_detector",
+                    "on_tap": "$deeplink",
+                    "child": {
+                      "type": "container",
+                      "width": "$width",
+                      "padding": {
+                        "type": "edge_insets@all",
+                        "value": "@s"
+                      },
+                      "decoration": {
+                        "color": "$background_color",
+                        "border_radius": {
+                          "type": "border_radius@all",
+                          "radius": {
+                            "type": "radius@circular",
+                            "value": "@s"
+                          }
+                        },
+                        "border": {
+                          "color": "$border_color",
+                          "width": 1,
+                          "type": "border@all"
+                        }
+                      },
+                      "child": {
+                        "type": "column",
+                        "cross_axis_alignment": "start",
+                        "children": [
+                          {
+                            "type": "row",
+                            "vertical_alignment": "center",
+                            "children": [
+                              {
+                                "type": "container",
+                                "alignment": "center",
+                                "width": "32",
+                                "height": "32",
+                                "clip_behavior": "hard_edge",
+                                "decoration": {
+                                  "type": "shape_decoration",
+                                  "shape": {
+                                    "type": "rounded_rectangle_border",
+                                    "border_radius": {
+                                      "type": "border_radius@all",
+                                      "radius": {
+                                        "type": "radius@circular",
+                                        "value": "@s"
+                                      }
+                                    }
+                                  },
+                                  "color": "@neutralWhite"
+                                },
+                                "foreground_decoration": {
+                                  "type": "box_decoration",
+                                  "shape": "circle",
+                                  "border": {
+                                    "type": "border@all",
+                                    "color": "@neutral04",
+                                    "width": 1
+                                  }
+                                },
+                                "child": {
+                                  "type": "image",
+                                  "image": "$leading_icon",
+                                  "fit": "cover"
+                                }
+                              },
+                              {
+                                "width": "@xs",
+                                "type": "sized_box"
+                              },
+                              {
+                                "type": "expanded",
+                                "child": {
+                                  "type": "text",
+                                  "text": "$description",
+                                  "style": "@subheading2",
+                                  "style_overrides": {
+                                    "color": "@neutral100"
+                                  },
+                                  "max_lines": "1",
+                                  "overflow": "ellipsis"
+                                }
+                              },
+                              {
+                                "width": "@s",
+                                "type": "sized_box"
+                              },
+                              {
+                                "type": "ds_tag",
+                                "design_type": "bold",
+                                "tag_color": "black",
+                                "text": "$tag_text",
+                                "horizontal_alignment": "trailing"
+                              }
+                            ]
+                          },
+                          {
+                            "height": "@xs",
+                            "type": "sized_box"
+                          },
+                          {
+                            "type": "row",
+                            "cross_axis_alignment": "center",
+                            "children": [
+                              {
+                                "type": "expanded",
+                                "child": {
+                                  "type": "column",
+                                  "cross_axis_alignment": "start",
+                                  "children": [
+                                    {
+                                      "type": "offstage",
+                                      "key": "offstage_sub_title_text",
+                                      "offstage": "$is_subtitle_hidden",
+                                      "child": {
+                                        "type": "text",
+                                        "accessibility_label": "$sub_title",
+                                        "text": "$sub_title",
+                                        "style": "@body1",
+                                        "style_overrides": {
+                                          "color": "$sub_title_color"
+                                        },
+                                        "max_lines": "1",
+                                        "overflow": "ellipsis"
+                                      }
+                                    },
+                                    {
+                                      "type": "text",
+                                      "accessibility_label": "$title",
+                                      "text": "$title",
+                                      "style": "@heading0",
+                                      "style_overrides": {
+                                        "color": "$title_body_color"
+                                      },
+                                      "max_lines": "1",
+                                      "overflow": "ellipsis"
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "width": "@xs",
+                                "type": "sized_box"
+                              },
+                              {
+                                "type": "container",
+                                "height": 56,
+                                "width": 56,
+                                "alignment": "centerRight",
+                                "child": {
+                                  "type": "lottie_animation",
+                                  "animation": "$animation",
+                                  "animation_repeat_count": "$animation_repeat_count"
+                                }
+                              },
+                              {
+                                "type": "container",
+                                "alignment": "centerRight",
+                                "child": {
+                                  "type": "image",
+                                  "image": "$trailing_icon",
+                                  "height": 24,
+                                  "width": 24,
+                                  "match_text_direction": true
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "style": {
+        "device_height_percentage": 70.0,
+        "background_color": "neutralWhite",
+        "has_imperfect_line": true
+      }
+    },
+    "large_vertical_spacing": {
+      "style": {
+        "height": 24.0
+      },
+      "type": "Spacing"
+    },
+    "rider_info": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Karim",
+        "subtitle": null,
+        "text": "is your delivery hero for today",
+        "image_url": null,
+        "leading_image": "https://images.deliveryhero.io/image/talabat/poh/remix/fast-delivery-spot-icon-ltr.png",
+        "trailing_widget": {
+          "type": "RatioImage",
+          "data": {
+            "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png",
+            "image_ratio": "oneToOne",
+            "placeholder_image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png"
+          },
+          "style": {
+            "height": 36.0,
+            "width": 81.0
+          }
+        },
+        "on_tap": {
+          "type": "ShowBottomSheet",
+          "text": "Contact",
+          "tag": null,
+          "args": {
+            "widgets": {
+              "rider_contact": {
+                "type": "BasicBottomSheet",
+                "data": {
+                  "title": "How would you like to get in touch?",
+                  "text": "Karim currently on the road. To prioritize their safety, hold off on calling them just now.",
+                  "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/delivery-bike-talabat-orange.png",
+                  "alignment": "center",
+                  "buttons": [
+                    {
+                      "type": "Secondary",
+                      "text": "Chat",
+                      "icon": "dsMessage",
+                      "on_click": {
+                        "type": "DeepLink",
+                        "text": "Chat",
+                        "args": {
+                          "link": "talabat://?s=rc&orderId=1803048466",
+                          "tracking_event_name": "contact_option_clicked",
+                          "feature_name": null,
+                          "tracking_event_attributes": {
+                            "contactOption": "message_rider"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "Primary",
+                      "text": "Call",
+                      "icon": "dsPhoneFilled",
+                      "on_click": {
+                        "type": "Dialer",
+                        "text": "Call",
+                        "args": {
+                          "phone_number": "+201070027656",
+                          "tracking_event_name": "contact_option_clicked",
+                          "feature_name": null,
+                          "tracking_event_attributes": {
+                            "contactOption": "call_rider"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "layouts": [
+              {
+                "name": "rider_contact_layout",
+                "column": [
+                  "rider_contact"
+                ],
+                "header": null
+              }
+            ]
+          }
+        },
+        "actions": [],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "ipm_banner": {
+      "type": "BasicBanner",
+      "data": {
+        "title": "You've earned 147 points!",
+        "text": "Redeem them on your faves to save extra on your next order.",
+        "link_text": "Redeem now",
+        "background_color": "orange10",
+        "image_url": "https://images.deliveryhero.io/image/talabat/ipm/poh-primary/en-US/2a0feaed-0f7d-4993-8bcc-c3f87d098cd5.png",
+        "on_click": {
+          "type": "DeepLink",
+          "text": null,
+          "args": {
+            "link": "talabat://?s=rewards/dashboard",
+            "tracking_event_name": "banner_clicked",
+            "feature_name": null,
+            "tracking_event_attributes": {
+              "screenName": "Order Confirmation Screen",
+              "screenType": "order_confirmation",
+              "bannerName": "rewards_benefits_page",
+              "bannerId": "EG_Rewards-nonpro_AUG"
+            }
+          }
+        },
+        "on_load": null,
+        "on_visible": {
+          "type": "None",
+          "tracking": {
+            "tracking_event_name": "banner_shown",
+            "feature_name": null,
+            "tracking_event_attributes": {
+              "screenName": "Order Confirmation Screen",
+              "screenType": "order_confirmation",
+              "bannerName": "rewards_benefits_page",
+              "bannerId": "EG_Rewards-nonpro_AUG"
+            }
+          }
+        }
+      },
+      "style": {
+        "text_color": null,
+        "background_color": "orange10",
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": 0.0,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "delivery_address": {
+      "type": "BasicInfo",
+      "data": {
+        "header": "Delivering to",
+        "title": "🏠 Apartment",
+        "subtitle": null,
+        "text": "2340 Bird Spring Lane, Houston, Texas, 77060",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null,
+        "actions": [],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "order_details": {
+      "type": "OrderDetails",
+      "data": {
+        "header": "Your order from",
+        "title": "Everyday Roastery",
+        "subtitle": "Tagammoa 5 - Hay 1",
+        "text": null,
+        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/logo638060294659966500.jpg",
+        "items": [
+          {
+            "text": "Americano",
+            "quantity": 1,
+            "subtext": "16 Oz, No Sugar"
+          },
+          {
+            "text": "Iced Dulce De Leche Latte",
+            "quantity": 1,
+            "subtext": "12 Oz, Full Fat Milk"
+          }
+        ],
+        "actions": [],
+        "actions_messages": []
+      }
+    },
+    "medium_vertical_spacing": {
+      "style": {
+        "height": 20.0
+      },
+      "type": "Spacing"
+    },
+    "support": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Support",
+        "subtitle": null,
+        "text": "Order #1803048466",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null,
+        "actions": [
+          {
+            "type": "DeepLink",
+            "text": "Help Center",
+            "args": {
+              "link": "talabat://?s=ghc&i=1803048466",
+              "tracking_event_name": "helpcentre_link_clicked",
+              "feature_name": null,
+              "tracking_event_attributes": {}
+            }
+          }
+        ],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "xxx_large_vertical_spacing": {
+      "style": {
+        "height": 44.0
+      },
+      "type": "Spacing"
+    }
+  },
+  "layouts": [
+    {
+      "name": "body",
+      "column": [
+        "header_with_lifecycle_order_component"
+      ],
+      "header": null
+    }
+  ]
+}

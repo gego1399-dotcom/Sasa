@@ -1,0 +1,487 @@
+{
+    "payment_summaries": {
+        "default_payment_summary_id": "default",
+        "title": "Payment summary",
+        "list": [
+            {
+                "id": "default",
+                "border_color": "colorNeutral10",
+                "active_border_color": "colorPrimary100",
+                "icon": null,
+                "active_icon": null,
+                "is_tappable": true,
+                "items": [
+                    {
+                        "title": "Cart total",
+                        "title_color": "colorNeutral100",
+                        "title_style": "normal",
+                        "value": "183.00",
+                        "value_color": "colorNeutral100",
+                        "value_style": "normal",
+                        "original_value": null,
+                        "original_value_color": null,
+                        "original_value_style": null,
+                        "selected_value_color": null,
+                        "icon": null,
+                        "icon_color": null,
+                        "highlight": null,
+                        "fee_details": null,
+                        "type": "Subtotal",
+                        "tpro_quick_subscribe_banner": null,
+                        "fluid_tag": null
+                    },
+                    {
+                        "title": "Delivery fee",
+                        "title_color": "colorNeutral100",
+                        "title_style": "normal",
+                        "value": "5.90",
+                        "value_color": "colorNeutral100",
+                        "value_style": "normal",
+                        "original_value": null,
+                        "original_value_color": null,
+                        "original_value_style": null,
+                        "selected_value_color": null,
+                        "icon": "dsTooltip",
+                        "icon_color": "colorNeutral70",
+                        "highlight": null,
+                        "fee_details": {
+                            "how_fees_work": {
+                                "title": "We're changing how our fees work",
+                                "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 4% based on the pre-discount price of your order, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+                                "url": "https://blog.talabat.com/feesfaqs/",
+                                "url_text": "Read about fees",
+                                "got_it_cta": "Got it",
+                                "fees": [
+                                    {
+                                        "title": "Delivery fee",
+                                        "description": "This fee is based on your location, and how far you are from the vendor.",
+                                        "icon": "dsDeliveryBikeTalabat"
+                                    },
+                                    {
+                                        "title": "Service fee",
+                                        "description": "This is 4% of the total order before discounts, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+                                        "icon": "dsOnlyOnTalabatSpotIcon"
+                                    }
+                                ]
+                            },
+                            "deeplink": null
+                        },
+                        "type": "DeliveryFee",
+                        "tpro_quick_subscribe_banner": null,
+                        "fluid_tag": null
+                    },
+                    {
+                        "title": "Service fee",
+                        "title_color": "colorNeutral100",
+                        "title_style": "normal",
+                        "value": "4.90",
+                        "value_color": "colorNeutral100",
+                        "value_style": "normal",
+                        "original_value": null,
+                        "original_value_color": null,
+                        "original_value_style": null,
+                        "selected_value_color": null,
+                        "icon": "dsTooltip",
+                        "icon_color": "colorNeutral70",
+                        "highlight": null,
+                        "fee_details": {
+                            "how_fees_work": {
+                                "title": "We're changing how our fees work",
+                                "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 4% based on the pre-discount price of your order, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+                                "url": "https://blog.talabat.com/feesfaqs/",
+                                "url_text": "Read about fees",
+                                "got_it_cta": "Got it",
+                                "fees": [
+                                    {
+                                        "title": "Delivery fee",
+                                        "description": "This fee is based on your location, and how far you are from the vendor.",
+                                        "icon": "dsDeliveryBikeTalabat"
+                                    },
+                                    {
+                                        "title": "Service fee",
+                                        "description": "This is 4% of the total order before discounts, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+                                        "icon": "dsOnlyOnTalabatSpotIcon"
+                                    }
+                                ]
+                            },
+                            "deeplink": null
+                        },
+                        "type": "ServiceFee",
+                        "tpro_quick_subscribe_banner": null,
+                        "fluid_tag": null
+                    },
+                    {
+                        "title": "Total amount (AED)",
+                        "title_color": "colorNeutral100",
+                        "title_style": "bold",
+                        "value": "193.80",
+                        "value_color": "colorNeutral100",
+                        "value_style": "bold",
+                        "original_value": null,
+                        "original_value_color": null,
+                        "original_value_style": null,
+                        "selected_value_color": "colorPrimary100",
+                        "icon": null,
+                        "icon_color": null,
+                        "highlight": null,
+                        "fee_details": null,
+                        "type": "Total",
+                        "tpro_quick_subscribe_banner": null,
+                        "fluid_tag": null
+                    }
+                ],
+                "cta": {
+                    "deeplink": "talabat://subscription/quick?eventOrigin=cart&flow=paymentSummaryQc&potentialSavings=5.9"
+                },
+                "tracking_info": {
+                    "paymentSummaryVariant": "non_pro_savings_variant",
+                    "potentialDiscounts": {
+                        "exclusiveDiscount": {
+                            "tmartDiscount": 0
+                        },
+                        "tproDeliveryFeeDiscount": 5.9
+                    },
+                    "cartId": "5c59e104-759c-4dfe-8017-7c5c775bf6d9",
+                    "shopId": 667316,
+                    "surchargeValue": 4.9,
+                    "shopDeliveryFee": 5.9,
+                    "cartValue": 183,
+                    "totalDiscount": 0,
+                    "totalAmount": 193.8,
+                    "discounts": []
+                }
+            },
+            {
+                "id": "pro",
+                "border_color": "colorNeutral10",
+                "active_border_color": "colorPro100",
+                "icon": "dsProTagFilled",
+                "active_icon": "dsProTagFilled",
+                "is_tappable": true,
+                "items": [
+                    {
+                        "title": "Cart total",
+                        "title_color": "colorNeutral100",
+                        "title_style": "normal",
+                        "value": "183.00",
+                        "value_color": "colorNeutral100",
+                        "value_style": "normal",
+                        "original_value": null,
+                        "original_value_color": null,
+                        "original_value_style": null,
+                        "selected_value_color": null,
+                        "icon": null,
+                        "icon_color": null,
+                        "highlight": null,
+                        "fee_details": null,
+                        "type": "Subtotal",
+                        "tpro_quick_subscribe_banner": null,
+                        "fluid_tag": null
+                    },
+                    {
+                        "title": "Delivery fee",
+                        "title_color": "colorNeutral100",
+                        "title_style": "normal",
+                        "value": "0.00",
+                        "value_color": "colorPro100",
+                        "value_style": "normal",
+                        "original_value": null,
+                        "original_value_color": null,
+                        "original_value_style": null,
+                        "selected_value_color": "colorPro100",
+                        "icon": "dsTooltip",
+                        "icon_color": "colorNeutral70",
+                        "highlight": {
+                            "type": "pro",
+                            "thickness": "thick"
+                        },
+                        "fee_details": {
+                            "how_fees_work": {
+                                "title": "We're changing how our fees work",
+                                "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 4% based on the pre-discount price of your order, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+                                "url": "https://blog.talabat.com/feesfaqs/",
+                                "url_text": "Read about fees",
+                                "got_it_cta": "Got it",
+                                "fees": [
+                                    {
+                                        "title": "Delivery fee",
+                                        "description": "This fee is based on your location, and how far you are from the vendor.",
+                                        "icon": "dsDeliveryBikeTalabat"
+                                    },
+                                    {
+                                        "title": "Service fee",
+                                        "description": "This is 4% of the total order before discounts, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+                                        "icon": "dsOnlyOnTalabatSpotIcon"
+                                    }
+                                ]
+                            },
+                            "deeplink": null
+                        },
+                        "type": "DeliveryFee",
+                        "tpro_quick_subscribe_banner": null,
+                        "fluid_tag": null
+                    },
+                    {
+                        "title": "Service fee",
+                        "title_color": "colorNeutral100",
+                        "title_style": "normal",
+                        "value": "4.90",
+                        "value_color": "colorNeutral100",
+                        "value_style": "normal",
+                        "original_value": null,
+                        "original_value_color": null,
+                        "original_value_style": null,
+                        "selected_value_color": null,
+                        "icon": "dsTooltip",
+                        "icon_color": "colorNeutral70",
+                        "highlight": null,
+                        "fee_details": {
+                            "how_fees_work": {
+                                "title": "We're changing how our fees work",
+                                "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 4% based on the pre-discount price of your order, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+                                "url": "https://blog.talabat.com/feesfaqs/",
+                                "url_text": "Read about fees",
+                                "got_it_cta": "Got it",
+                                "fees": [
+                                    {
+                                        "title": "Delivery fee",
+                                        "description": "This fee is based on your location, and how far you are from the vendor.",
+                                        "icon": "dsDeliveryBikeTalabat"
+                                    },
+                                    {
+                                        "title": "Service fee",
+                                        "description": "This is 4% of the total order before discounts, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+                                        "icon": "dsOnlyOnTalabatSpotIcon"
+                                    }
+                                ]
+                            },
+                            "deeplink": null
+                        },
+                        "type": "ServiceFee",
+                        "tpro_quick_subscribe_banner": null,
+                        "fluid_tag": null
+                    },
+                    {
+                        "title": "Total amount (AED)",
+                        "title_color": "colorNeutral100",
+                        "title_style": "bold",
+                        "value": "187.90",
+                        "value_color": "colorNeutral100",
+                        "value_style": "bold",
+                        "original_value": null,
+                        "original_value_color": null,
+                        "original_value_style": null,
+                        "selected_value_color": "colorPro100",
+                        "icon": null,
+                        "icon_color": null,
+                        "highlight": null,
+                        "fee_details": null,
+                        "type": "Total",
+                        "tpro_quick_subscribe_banner": null,
+                        "fluid_tag": null
+                    }
+                ],
+                "cta": {
+                    "deeplink": "talabat://subscription/quick?eventOrigin=cart&flow=paymentSummaryQc&potentialSavings=5.9"
+                },
+                "tracking_info": {
+                    "paymentSummaryVariant": "pro_savings_variant",
+                    "potentialDiscounts": {
+                        "exclusiveDiscount": {
+                            "tmartDiscount": 0
+                        },
+                        "tproDeliveryFeeDiscount": 5.9
+                    },
+                    "cartId": "5c59e104-759c-4dfe-8017-7c5c775bf6d9",
+                    "shopId": 667316,
+                    "surchargeValue": 4.9,
+                    "shopDeliveryFee": 5.9,
+                    "cartValue": 183,
+                    "totalDiscount": 0,
+                    "totalAmount": 193.8,
+                    "discounts": []
+                }
+            }
+        ],
+        "top_banner": null
+    },
+    "cart_id": "5c59e104-759c-4dfe-8017-7c5c775bf6d9",
+    "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+    "total": 193.8,
+    "subtotal": 183,
+    "target_audience": "ALL",
+    "absolute_discount": 0,
+    "delivery_absolute_discount": 0.0,
+    "delivery_fee": 5.9,
+    "minimum_order_value": 30,
+    "delivery_total": 5.9,
+    "free_delivery_first_order": false,
+    "delivery_fee_tag": null,
+    "applied_campaigns": [],
+    "service_fee": 4.9,
+    "fees_desc": [
+        {
+            "name": "Service fee",
+            "type": "ServiceFee",
+            "description": "This is 4% of the total order before discounts, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+            "url": "",
+            "url_text": ""
+        },
+        {
+            "name": "We're changing how our fees work",
+            "type": "HowFeesWork",
+            "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 4% based on the pre-discount price of your order, and is capped at 4.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
+            "url": "https://blog.talabat.com/feesfaqs/",
+            "url_text": "Read about fees"
+        },
+        {
+            "name": "Delivery fee",
+            "type": "DeliveryFee",
+            "description": "This fee is based on your location, and how far you are from the vendor.",
+            "url": "",
+            "url_text": ""
+        }
+    ],
+    "taxes": [],
+    "subtotal_after_discount": 183,
+    "campaign_progress": {
+        "permanent": {
+            "message": "",
+            "progress_value": 0,
+            "view_state": "hidden",
+            "is_tpro_campaign": false,
+            "message_source": "NoCampaign"
+        },
+        "post_paid_campaign": {
+            "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/menu",
+            "data": {
+                "shopId": null,
+                "eventOrigin": "grocery_menu",
+                "source": "grocery_menu",
+                "subtotal": null
+            },
+            "action": "GET",
+            "idempotency_key": ""
+        }
+    },
+    "special_fields": {
+        "special_request": null
+    },
+    "items": [
+        {
+            "product_id": "7cccd79e-1453-48f3-93e2-a5332675de7b",
+            "product_sku": "8445290212863",
+            "offer_text": "",
+            "product_name": "Nescafe Roasted Gold Instant Coffee, 47.5g",
+            "product_image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba7d33327cffdff57bf.jpg",
+            "product_category_ids": [
+                "bca65be6-0817-4ce2-ad05-bb34afbb8228"
+            ],
+            "qty": 6,
+            "free_qty": 0,
+            "price": 30.5,
+            "distributed_discounted_price": 30.5,
+            "absolute_discount": 0,
+            "applied_campaigns": [],
+            "total": 183,
+            "subtotal": 183,
+            "age_limit": 0,
+            "increment_weight": null,
+            "tags": [],
+            "child_products": [],
+            "campaign_progress_id": null,
+            "tooltip_alert_text": "",
+            "price_highlight_style": "default",
+            "tag_style": null,
+            "teaser": null,
+            "stock": 255,
+            "tracking": {
+                "query_id": ""
+            }
+        }
+    ],
+    "packaging": null,
+    "campaign_groups": [],
+    "cart_update_messages": [],
+    "discounts": [],
+    "lazy_banners": {
+        "top_payment_summary": {
+            "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dynamic-banner/topPaymentSummary",
+            "data": {
+                "source": "NFV_CART",
+                "vendor_id": "667316",
+                "vertical_id": 1,
+                "pro_benefits": {
+                    "delivery_fee": {
+                        "pro_delivery_fee_mov": {
+                            "missing_difference": 0,
+                            "amount": 50,
+                            "is_met": true
+                        },
+                        "amount": 5.9,
+                        "qualified": false,
+                        "reason": "CustomerNotPro",
+                        "waived_off_amount": 0
+                    },
+                    "booster_deal": {
+                        "amount": 0,
+                        "qualified": false,
+                        "reason": ""
+                    }
+                }
+            },
+            "action": "POST"
+        },
+        "sticky_banner": null,
+        "payment_item_banner": {
+            "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dynamic-banner/paymentSummaryItem",
+            "data": {
+                "source": "NFV_CART",
+                "vendor_id": "667316",
+                "vertical_id": 1,
+                "pro_benefits": {
+                    "delivery_fee": {
+                        "pro_delivery_fee_mov": {
+                            "missing_difference": 0,
+                            "amount": 50,
+                            "is_met": true
+                        },
+                        "amount": 5.9,
+                        "qualified": false,
+                        "reason": "CustomerNotPro",
+                        "waived_off_amount": 0
+                    },
+                    "booster_deal": {
+                        "amount": 0,
+                        "qualified": false,
+                        "reason": ""
+                    }
+                }
+            },
+            "action": "POST"
+        },
+        "post_paid_sticky_banner": null,
+        "post_paid_footer_banner": {
+            "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/cart",
+            "data": {
+                "shopId": 667316,
+                "eventOrigin": "grocery_cart_checkbox_footer_banner",
+                "source": "grocery_cart_checkbox_footer_banner",
+                "subtotal": 193.8
+            },
+            "action": "GET",
+            "idempotency_key": ""
+        }
+    },
+    "post_paid_campaign": {
+        "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/cart",
+        "data": {
+            "shopId": 667316,
+            "eventOrigin": "grocery_cart_checkbox_footer_banner",
+            "source": "grocery_cart_checkbox_footer_banner",
+            "subtotal": 193.8
+        },
+        "action": "GET",
+        "idempotency_key": ""
+    }
+}

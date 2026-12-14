@@ -1,0 +1,106 @@
+{
+  "template": [
+    {
+      "schema_version": "v2",
+      "id": "footer_prompt",
+      "type": "ink_well",
+      "on_tap": "$url",
+      "child": {
+        "type": "container",
+        "child": {
+          "type": "clip_r_rect",
+          "border_radius": {
+            "type": "border_radius",
+            "top_left": {
+              "type": "radius@circular",
+              "value": "@radiusXl"
+            },
+            "top_right": {
+              "type": "radius@circular",
+              "value": "@radiusXl"
+            }
+          },
+          "child": {
+            "type": "padding",
+            "child": {
+              "type": "row",
+              "children": [
+                {
+                  "type": "expanded",
+                  "child": {
+                    "type": "row",
+                    "children": [
+                      {
+                        "type": "sized_box",
+                        "height": "@l",
+                        "width": "@l",
+                        "child": {
+                          "type": "image",
+                          "image": "@dsAlertFilled",
+                          "color": "@neutralWhite"
+                        }
+                      },
+                      {
+                        "type": "sized_box",
+                        "width": "@xxxs"
+                      },
+                      {
+                        "type": "expanded",
+                        "child": {
+                          "type": "text",
+                          "text": "$text",
+                          "style": "@body1Bold",
+                          "style_overrides": {
+                            "color": "@neutralWhite"
+                          },
+                          "overflow": "ellipsis",
+                          "max_lines": 2
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "$link_text",
+                        "style": "@link",
+                        "style_overrides": {
+                          "color": "@neutralWhite",
+                          "decoration_color": "@neutralWhite"
+                        },
+                        "overflow": "ellipsis"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "padding": {
+              "type": "edge_insets",
+              "left": "@s",
+              "right": "@s",
+              "top": "@xxs",
+              "bottom": "@xxs"
+            }
+          }
+        },
+        "decoration": {
+          "type": "box_decoration",
+          "color": "@danger100",
+          "border_radius": {
+            "type": "border_radius",
+            "top_left": {
+              "type": "radius@circular",
+              "value": "@radiusXl"
+            },
+            "top_right": {
+              "type": "radius@circular",
+              "value": "@radiusXl"
+            }
+          }
+        },
+        "width": "infinity"
+      }
+    }
+  ],
+  "content": [
+    null
+  ]
+}

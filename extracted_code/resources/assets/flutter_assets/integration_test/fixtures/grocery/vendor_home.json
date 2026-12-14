@@ -1,0 +1,1167 @@
+{
+    "page_info": {
+        "last": true,
+        "page_number": 0
+    },
+    "components": [
+        {
+            "title": "Shop by categories",
+            "is_scrollable": true,
+            "items": [
+                {
+                    "id": "3f5666af-36fe-4501-a289-6a2f5b236ab9",
+                    "title": "Shop Local",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/7ce2779d-a28d-42c8-a6d5-9589cb5c4790.png"
+                },
+                {
+                    "id": "af4d99ff-b649-4cf7-b57c-4fc3f6c33e28",
+                    "title": "Fruit & Veg\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/780e37fe-fe09-42af-9fba-72c3f5c9296c.png"
+                },
+                {
+                    "id": "46d05a65-e031-4011-9e1a-8da7e883908f",
+                    "title": "Bakery\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/d3d8152a-664d-4733-9d55-22e10011aa9f.png"
+                },
+                {
+                    "id": "b548f246-60f8-4ad8-bbce-6ab38d57a4fe",
+                    "title": "Poultry, Meat & Seafood\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/Poultry%20&%20meat%20seaaaaa.png"
+                },
+                {
+                    "id": "34a7b25c-1486-4b20-9826-5c57fec41cf4",
+                    "title": "Deli\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/c3ad00e4-d33c-4ea1-90f9-55936c712e02.png"
+                },
+                {
+                    "id": "e0067ac9-4014-4d80-b86f-dc27272e5ba5",
+                    "title": "Ready To Eat\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/d58795b9-e8c1-4f36-b4e7-c1effb6af10d.png"
+                },
+                {
+                    "id": "a1433e7c-80c9-42fe-b512-ad89bb084524",
+                    "title": "Dairy & Eggs\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/00f88d40-ab81-495e-afcd-babe5b6154f1.png"
+                },
+                {
+                    "id": "f70d80d0-1542-47bb-b6a2-c23ee2b5c98e",
+                    "title": "Beverages\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/45be226b-e887-4234-a38c-c050d9444133.png"
+                },
+                {
+                    "id": "6c9d1544-0e2e-41ba-a112-e80c99d66ec5",
+                    "title": "Milk\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Category_New_Images/Milk.png"
+                },
+                {
+                    "id": "f0e22285-bafb-454c-83e1-9c87a069ea38",
+                    "title": "Snacks & Chocolate\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/jo/efef3ff9-64d5-4856-9411-7954bdf89656.png"
+                },
+                {
+                    "id": "decd2c46-30c2-4e02-baaf-0bc2c73764f9",
+                    "title": "Ice Cream\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/jo/6472f18c-2606-4c6b-b2ef-ac8cdd898ded.png"
+                },
+                {
+                    "id": "e66fe968-eae4-4aab-a554-672c866d0ba3",
+                    "title": "Frozen Food\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/8e0e2618-9ead-4c24-bf1e-c79c30891b3b.png"
+                },
+                {
+                    "id": "a6be4182-eff0-420a-b9e2-1341100bfa4f",
+                    "title": "Coffee & Tea\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/aaf9c4e2-f8c5-4320-8d18-ac60af3e76ca.png"
+                },
+                {
+                    "id": "b85fa8fc-2f2c-4edc-915d-5401cd66899d",
+                    "title": "Breakfast Food\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/757e61ed-d052-416f-9b03-2a1ab46556a5.png"
+                },
+                {
+                    "id": "7fc5f0e9-b3d3-4ec5-8d48-49d0f90820e2",
+                    "title": "Condiments\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/fb26893a-176f-4254-b706-b61d6b170554.png"
+                },
+                {
+                    "id": "f68e7b12-402f-4577-b465-374a5678d612",
+                    "title": "Cooking & Baking\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/6c317696-6b06-4ad9-95dc-380ed39e7de7.png"
+                },
+                {
+                    "id": "fdd7f100-85d2-4903-b68e-dea45610b1a7",
+                    "title": "Canned & Jarred\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/84771392-da66-482a-aa0b-ab7e7dae9456.png"
+                },
+                {
+                    "id": "f69a5995-2910-4aae-a380-ebde5feaeb2b",
+                    "title": "Protein & Special Diet\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/d1a1c19f-14a5-47d3-8665-26f37e581cac.png"
+                },
+                {
+                    "id": "93969527-a633-43a9-ad22-f18e53052623",
+                    "title": "Cleaning & Laundry\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/098d0716-1da1-45e9-9d5f-8acebe0192fd.png"
+                },
+                {
+                    "id": "d093b67a-9d8c-4118-a8dc-bd463bcb4af2",
+                    "title": "Disposables\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/c768560b-4f15-4f3f-9601-d53952de7737.png"
+                },
+                {
+                    "id": "edafd431-4f14-43f5-b295-e69731098018",
+                    "title": "Personal Care\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/747e7b7b-8541-4ef5-8360-24c50efc5ae6.png"
+                },
+                {
+                    "id": "ebf0f5b2-c6f0-4bb1-994b-5305b37710af",
+                    "title": "Health & Beauty\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/bf54464a-09df-4b30-a796-f18b0f6aa2ef.png"
+                },
+                {
+                    "id": "28a702d5-dec8-428e-9138-7e77a3d315c7",
+                    "title": "Household Essentials\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/15905c9e-ce78-44d7-b5d7-9b8fcb228ac4.png"
+                },
+                {
+                    "id": "4066eaec-df43-47a8-a40c-e0a26d708de2",
+                    "title": "Baby Corner\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Category_New_Images/baby%20products%20(1).png"
+                },
+                {
+                    "id": "ee26f7d6-74f1-4cef-9b4d-206b405118c7",
+                    "title": "Pet Care\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Category_New_Images/Pet_1000x1000px.png"
+                },
+                {
+                    "id": "b7c79818-5c07-45c2-853f-523760f7fadf",
+                    "title": "Stationery & Games\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/494494ba-8fe4-4787-a129-9e74726e564b.png"
+                },
+                {
+                    "id": "fb97fd30-deea-4717-a0cd-4929149f9cc6",
+                    "title": "Electronics\u200A",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/b739a7d8-d15b-4421-a1e6-75e180e5620c.png"
+                }
+            ],
+            "component_version": "v0",
+            "type": "categories"
+        },
+        {
+            "lists": [],
+            "component_version": "v0",
+            "type": "grocery_lists"
+        },
+        {
+            "title": "Best sellers near you\uD83D\uDD25",
+            "id": "4641ccc0-406d-4edb-b28b-b6e45cf65bc9.34d37d65-c0cf-498a-8258-524356908469.63d605d1-9df3-42a7-945a-5bf794a19b04",
+            "item_layout": "medium",
+            "tracking": {
+                "request_id": "63d605d1-9df3-42a7-945a-5bf794a19b04",
+                "swimlane_strategy": "34d37d65-c0cf-498a-8258-524356908469.63d605d1-9df3-42a7-945a-5bf794a19b04"
+            },
+            "items": [
+                {
+                    "original_price": 18,
+                    "id": "01242b49-44f6-4b4f-b103-b4a714e9641e",
+                    "price": 18,
+                    "name": "Raw Classic Connoisseur King Size Slim Rolling Papers + Tips",
+                    "pricing_details": {
+                        "original_price": 18,
+                        "price": 18,
+                        "highlight_style": "default"
+                    },
+                    "sku": "J4Q713",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/6797469454e1800f082c8fa2.png",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "6166cb8bd40853ea5afeff4b"
+                    }
+                },
+                {
+                    "original_price": 14,
+                    "id": "a58ae65c-ee27-425a-9ef9-76c79a1ffeee",
+                    "price": 14,
+                    "name": "Mai Dubai Bottled Drinking Water, 12x500ml",
+                    "pricing_details": {
+                        "original_price": 14,
+                        "price": 14,
+                        "highlight_style": "default"
+                    },
+                    "sku": "6297000611044",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4218a51393f1428cdf.png",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KW8G7B9V"
+                    }
+                },
+                {
+                    "original_price": 14,
+                    "id": "749f8fd7-6448-43fb-9c73-88b8e88fe406",
+                    "price": 14,
+                    "name": "Mai Dubai Bottled Drinking Water, 6x1.5L",
+                    "pricing_details": {
+                        "original_price": 14,
+                        "price": 14,
+                        "highlight_style": "default"
+                    },
+                    "sku": "6297000611013",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4618a51393f1428ceb.png",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KW0KU8O3"
+                    }
+                },
+                {
+                    "original_price": 11,
+                    "id": "cbe18ca8-b3e8-4ab4-97b0-6fc93a413265",
+                    "price": 11,
+                    "name": "Banana, 1kg",
+                    "pricing_details": {
+                        "original_price": 11,
+                        "price": 11,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10061",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Kareem/285694.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23581481a372ebd5e1ba1"
+                    }
+                },
+                {
+                    "original_price": 13.5,
+                    "id": "5455df59-35d6-4d2a-bf4f-c499cd32ce80",
+                    "price": 13.5,
+                    "name": "Red Bull Energy Drink, 250ml",
+                    "pricing_details": {
+                        "original_price": 13.5,
+                        "price": 13.5,
+                        "highlight_style": "default"
+                    },
+                    "sku": "90162602",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/6890801e9b4f97cfa16f7191.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KW11A606"
+                    }
+                },
+                {
+                    "original_price": 14,
+                    "id": "e97a9e96-f53a-4215-88fa-3cb5ebd8d962",
+                    "price": 14,
+                    "name": "Mai Dubai Bottled Drinking Water, 12x330ml",
+                    "pricing_details": {
+                        "original_price": 14,
+                        "price": 14,
+                        "highlight_style": "default"
+                    },
+                    "sku": "6297000611082",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4518a51393f1428ce7.png",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KW5ZF2YH"
+                    }
+                },
+                {
+                    "original_price": 9.75,
+                    "id": "04c4c6b3-2cc1-4780-b19b-72c309a63236",
+                    "price": 9.75,
+                    "name": "Oronamin C Drink, 120ml",
+                    "pricing_details": {
+                        "original_price": 9.75,
+                        "price": 9.75,
+                        "highlight_style": "default"
+                    },
+                    "sku": "4987035481911",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902371d64d3b816f63a81ce.jpg-1200Wx1200H",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KWPF9287"
+                    }
+                },
+                {
+                    "original_price": 21,
+                    "id": "1c2f6393-9195-4e19-b77a-b972762e32a1",
+                    "price": 21,
+                    "name": "Australian Seedless Grapes Red 500g",
+                    "pricing_details": {
+                        "original_price": 21,
+                        "price": 21,
+                        "highlight_style": "default"
+                    },
+                    "sku": "H1XCX0",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/UAE/Fruits_and_vegetables/AE2M42P1_Seedless_Grapes_Red_500_g.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "AE2M42P1"
+                    }
+                },
+                {
+                    "original_price": 24,
+                    "id": "9ff1f346-fe75-4b65-8af8-ce5310b6505c",
+                    "price": 24,
+                    "name": "White Grapes Australia 500 g",
+                    "pricing_details": {
+                        "original_price": 24,
+                        "price": 24,
+                        "highlight_style": "default"
+                    },
+                    "sku": "Y11HIM",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/UAE/Fruits_and_vegetables/AE64M4NL_White_Grapes_Australia_500_g.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "AE64M4NL"
+                    }
+                },
+                {
+                    "original_price": 14,
+                    "id": "9fb45951-bacf-4413-ab84-a042880cef82",
+                    "price": 14,
+                    "name": "Masafi Pure Low Sodium Water, 6x1.5L",
+                    "pricing_details": {
+                        "original_price": 14,
+                        "price": 14,
+                        "highlight_style": "default"
+                    },
+                    "sku": "6291001002146",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/672db3461b4febd14c8939e8.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KW1E18DA"
+                    }
+                },
+                {
+                    "original_price": 22.5,
+                    "id": "67837e5a-678a-408d-b291-caa23b388fe2",
+                    "price": 22.5,
+                    "name": "Blueberries, 125g",
+                    "pricing_details": {
+                        "original_price": 22.5,
+                        "price": 22.5,
+                        "highlight_style": "default"
+                    },
+                    "sku": "11722",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/6349a172fbc5e91bf6bb22c7.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23582481a372ebd5e1c55"
+                    }
+                },
+                {
+                    "original_price": 18.5,
+                    "id": "46fbf1d6-24c9-4c23-a691-4cfe869f64bb",
+                    "price": 18.5,
+                    "name": "Fruit Cut Premium Mango Cup 180 g",
+                    "pricing_details": {
+                        "original_price": 18.5,
+                        "price": 18.5,
+                        "highlight_style": "default"
+                    },
+                    "sku": "YJC0KK",
+                    "image_url": "https://images.deliveryhero.io/image/darkstores/groceries-catalog/products/KW_904655.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KWQT3P2U"
+                    }
+                },
+                {
+                    "original_price": 18.5,
+                    "id": "dbc80ad6-cd81-45ea-b59f-8946318efda5",
+                    "price": 18.5,
+                    "name": "Fresh Mango Cut Salad",
+                    "pricing_details": {
+                        "original_price": 18.5,
+                        "price": 18.5,
+                        "highlight_style": "default"
+                    },
+                    "sku": "NWZJ9U",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/QA/SIDRA/4140000904406.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "QA79I921"
+                    }
+                },
+                {
+                    "original_price": 17,
+                    "id": "0fbb37e7-738c-4b82-a42d-3c746b0a6b82",
+                    "price": 17,
+                    "name": "Al Ain Zero Bottled Drinking Water, 12x500ml",
+                    "pricing_details": {
+                        "original_price": 17,
+                        "price": 17,
+                        "highlight_style": "default"
+                    },
+                    "sku": "6291105813631",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b33006e02a2c0ee6d560b5.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KWN709JC"
+                    }
+                },
+                {
+                    "original_price": 26,
+                    "id": "95a6fa31-3255-4988-afdb-3a04c8cab9bc",
+                    "price": 26,
+                    "name": "Mandarin Orange, 1kg",
+                    "pricing_details": {
+                        "original_price": 26,
+                        "price": 26,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10049",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/ImagesOMFNV163.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d2358a481a372ebd5e215f"
+                    }
+                },
+                {
+                    "original_price": 27.75,
+                    "id": "601ceff4-3ec1-4754-aa49-bac474ef089e",
+                    "price": 27.75,
+                    "name": "Panadol Night Caplets, 24 caplets",
+                    "pricing_details": {
+                        "original_price": 27.75,
+                        "price": 27.75,
+                        "highlight_style": "default"
+                    },
+                    "sku": "2961544500143",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/68ff0db01cd88d668a90a812.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "AEM480HB"
+                    }
+                },
+                {
+                    "original_price": 14.75,
+                    "id": "aa97a0a5-681c-4d24-a9f1-e373f3777e80",
+                    "price": 14.75,
+                    "name": "Red Bull The Red Edition Watermelon Energy Drink, 250ml",
+                    "pricing_details": {
+                        "original_price": 14.75,
+                        "price": 14.75,
+                        "highlight_style": "default"
+                    },
+                    "sku": "90415661",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/6742f65b1e0d2e53c41ae1e7.png",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "60b73ef1e6b10d440a0c8e67"
+                    }
+                },
+                {
+                    "original_price": 12.5,
+                    "id": "9a2ddd5d-5a72-49f2-b6bb-d9d8a754cf0a",
+                    "price": 12.5,
+                    "name": "Redbull Energy Drink 250Ml",
+                    "pricing_details": {
+                        "original_price": 12.5,
+                        "price": 12.5,
+                        "highlight_style": "default"
+                    },
+                    "sku": "0ZEOSZ",
+                    "image_url": "https://talabat.dhmedia.io/image/talabat-nv/Kuwait/Enrichment/9002490212087.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "QAT8036M"
+                    }
+                },
+                {
+                    "original_price": 16.2,
+                    "id": "2f2deed7-f995-46f7-810f-6312a6fe7cfc",
+                    "price": 16.2,
+                    "name": "Almarai Fresh Full Fat Milk, 2L",
+                    "pricing_details": {
+                        "original_price": 16.2,
+                        "price": 16.2,
+                        "highlight_style": "default"
+                    },
+                    "sku": "6281007120401",
+                    "image_url": "https://talabat.dhmedia.io/image/product-information-management/68bdb953754b2cdae91f26f2.jpeg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "KWHXDSRO"
+                    }
+                },
+                {
+                    "original_price": 10.5,
+                    "id": "6db7d8e1-fd18-4bc1-9641-96264b4c0022",
+                    "price": 10.5,
+                    "name": "Cucumber, 1kg",
+                    "pricing_details": {
+                        "original_price": 10.5,
+                        "price": 10.5,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10039",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Local_Cucumber_1_Kg.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23585481a372ebd5e1e8f"
+                    }
+                }
+            ],
+            "image_url": "",
+            "is_last_page": false,
+            "count": 0,
+            "is_buy_again": false,
+            "component_version": "v0",
+            "type": "product_swimlanes"
+        },
+        {
+            "title": "Fresh fruits\uD83C\uDF4E",
+            "id": "4641ccc0-406d-4edb-b28b-b6e45cf65bc9.4229c9c6-8401-4960-8d5b-d6516f6a281c.63d605d1-9df3-42a7-945a-5bf794a19b04",
+            "item_layout": "medium",
+            "tracking": {
+                "request_id": "63d605d1-9df3-42a7-945a-5bf794a19b04",
+                "swimlane_strategy": "4229c9c6-8401-4960-8d5b-d6516f6a281c.63d605d1-9df3-42a7-945a-5bf794a19b04"
+            },
+            "items": [
+                {
+                    "original_price": 62,
+                    "id": "0a6074ab-cc78-4588-b9b7-50cd140096fd",
+                    "price": 62,
+                    "name": "Kaka Fruit, 1kg",
+                    "pricing_details": {
+                        "original_price": 62,
+                        "price": 62,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10890",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Earth_SM/9900776.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23589481a372ebd5e206f"
+                    }
+                },
+                {
+                    "original_price": 46,
+                    "id": "0ad707ca-0085-43cd-bcf0-998557f2a216",
+                    "price": 46,
+                    "name": "Grape White, 1kg",
+                    "pricing_details": {
+                        "original_price": 46,
+                        "price": 46,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10060",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/ImagesOMFNV362.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23588481a372ebd5e1fd9"
+                    }
+                },
+                {
+                    "original_price": 28,
+                    "id": "17de09bb-d2d2-4f61-8714-bc16fea1379c",
+                    "price": 28,
+                    "name": "Ripe Licious Avocado, 2 Pieces",
+                    "pricing_details": {
+                        "original_price": 28,
+                        "price": 28,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10377",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Ajman_Coop/404911111.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d2358e481a372ebd5e23f3"
+                    }
+                },
+                {
+                    "original_price": 28,
+                    "id": "183f9b7f-1fa8-43bf-b66a-0161d90d5c17",
+                    "price": 28,
+                    "name": "Pear, 1kg",
+                    "pricing_details": {
+                        "original_price": 28,
+                        "price": 28,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10053",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Kareem/283421.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d2358c481a372ebd5e228b"
+                    }
+                },
+                {
+                    "original_price": 26,
+                    "id": "2b65377b-c75a-4e6f-9ac9-e99029a276b0",
+                    "price": 26,
+                    "name": "Mango Yemen, 1kg",
+                    "pricing_details": {
+                        "original_price": 26,
+                        "price": 26,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10066",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Dsaas/Warqa/9910743000000.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d2358b481a372ebd5e21b9"
+                    }
+                },
+                {
+                    "original_price": 44,
+                    "id": "30b27a08-92ff-49a2-bedf-1aeece89e322",
+                    "price": 44,
+                    "name": "Avacado, 1kg",
+                    "pricing_details": {
+                        "original_price": 44,
+                        "price": 44,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10069",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Kuwait_FnV/202300223.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23580481a372ebd5e1acf"
+                    }
+                },
+                {
+                    "original_price": 39.5,
+                    "id": "33e693b5-bf15-4a52-ba19-30e9d14edcb9",
+                    "price": 39.5,
+                    "name": "Peach, 1kg",
+                    "pricing_details": {
+                        "original_price": 39.5,
+                        "price": 39.5,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10051",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Dsaas/Warqa/9911209000000.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d2358c481a372ebd5e226d"
+                    }
+                },
+                {
+                    "original_price": 16,
+                    "id": "39bac998-0816-4d83-a552-772779b0a14f",
+                    "price": 16,
+                    "name": "Sweet Melon, 1kg",
+                    "pricing_details": {
+                        "original_price": 16,
+                        "price": 16,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10078",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/ImagesOMFNV308.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23590481a372ebd5e24a7"
+                    }
+                },
+                {
+                    "original_price": 16.5,
+                    "id": "3e2c90e0-a29a-43bb-80da-41a78b98d243",
+                    "price": 16.5,
+                    "name": "Grape Fruit, 1kg",
+                    "pricing_details": {
+                        "original_price": 16.5,
+                        "price": 16.5,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10050",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/UAE/Grape_Fruit_South_Africa_1Kg.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23587481a372ebd5e1f9d"
+                    }
+                },
+                {
+                    "original_price": 30,
+                    "id": "430eb5a3-8d9c-4a04-82ab-f1653f92f504",
+                    "price": 30,
+                    "name": "Raspberry - Mexico, 125g",
+                    "pricing_details": {
+                        "original_price": 30,
+                        "price": 30,
+                        "highlight_style": "default"
+                    },
+                    "sku": "07131",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Ajman_Coop/358711111.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d2358e481a372ebd5e237b"
+                    }
+                }
+            ],
+            "image_url": "",
+            "is_last_page": true,
+            "count": 0,
+            "is_buy_again": false,
+            "component_version": "v0",
+            "type": "product_swimlanes"
+        },
+        {
+            "title": "Fresh vegetables\uD83E\uDD66",
+            "id": "4641ccc0-406d-4edb-b28b-b6e45cf65bc9.01f20de7-94e1-448b-8f3e-a4d3dbcf126c.63d605d1-9df3-42a7-945a-5bf794a19b04",
+            "item_layout": "medium",
+            "tracking": {
+                "request_id": "63d605d1-9df3-42a7-945a-5bf794a19b04",
+                "swimlane_strategy": "01f20de7-94e1-448b-8f3e-a4d3dbcf126c.63d605d1-9df3-42a7-945a-5bf794a19b04"
+            },
+            "items": [
+                {
+                    "original_price": 15,
+                    "id": "06283106-8737-4daf-8232-edb5955e13d2",
+                    "price": 15,
+                    "name": "Baby Leaf Lettuce, 1 Pack",
+                    "pricing_details": {
+                        "original_price": 15,
+                        "price": 15,
+                        "highlight_style": "default"
+                    },
+                    "sku": "06517",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Al_Maya_Fnvs/6297000828343.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23580481a372ebd5e1b65"
+                    }
+                },
+                {
+                    "original_price": 19,
+                    "id": "0e0db4b5-fcbb-4e0f-893f-b27c6dbc17f0",
+                    "price": 19,
+                    "name": "Lady Finger, 1kg",
+                    "pricing_details": {
+                        "original_price": 19,
+                        "price": 19,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10024",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/UAE/Lady_Finger_1Kg.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23589481a372ebd5e20e7"
+                    }
+                },
+                {
+                    "original_price": 13,
+                    "id": "158b487d-5636-40d1-a4d3-1b6097b2c013",
+                    "price": 13,
+                    "name": "Cherry Tomato, 250g",
+                    "pricing_details": {
+                        "original_price": 13,
+                        "price": 13,
+                        "highlight_style": "default"
+                    },
+                    "sku": "11604",
+                    "image_url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/Grandiose/3000000001170.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23585481a372ebd5e1e17"
+                    }
+                },
+                {
+                    "original_price": 10,
+                    "id": "198d29c1-f16b-4a8d-a999-dd62495a7b18",
+                    "price": 10,
+                    "name": "Cabbage, 1kg",
+                    "pricing_details": {
+                        "original_price": 10,
+                        "price": 10,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10038",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Cabbage_Flat_2kg.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23583481a372ebd5e1ccd"
+                    }
+                },
+                {
+                    "original_price": 24,
+                    "id": "1d9b630a-b4e5-440a-85fa-f74e0f86dd01",
+                    "price": 24,
+                    "name": "Capsicum Yellow, 1kg",
+                    "pricing_details": {
+                        "original_price": 24,
+                        "price": 24,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10030",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/ImagesOMFNV384.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23583481a372ebd5e1d45"
+                    }
+                },
+                {
+                    "original_price": 19,
+                    "id": "2e4ece26-1999-43a6-9923-b89f7533e8b8",
+                    "price": 19,
+                    "name": "Capsicum Green, 1kg",
+                    "pricing_details": {
+                        "original_price": 19,
+                        "price": 19,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10029",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Capsicum_Green_1kg.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23583481a372ebd5e1d09"
+                    }
+                },
+                {
+                    "original_price": 24,
+                    "id": "36a31cd9-1aa5-4ff0-a041-551d1b1ef70e",
+                    "price": 24,
+                    "name": "Capsicum Orange, 1kg",
+                    "pricing_details": {
+                        "original_price": 24,
+                        "price": 24,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10031",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/ImagesOMFNV191.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23583481a372ebd5e1d27"
+                    }
+                },
+                {
+                    "original_price": 16,
+                    "id": "39d0f65b-9768-4c24-8c3d-16797747cf37",
+                    "price": 16,
+                    "name": "Garlic, 1kg",
+                    "pricing_details": {
+                        "original_price": 16,
+                        "price": 16,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10022",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Garlic_1_Kg.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23586481a372ebd5e1f25"
+                    }
+                },
+                {
+                    "original_price": 3,
+                    "id": "40b4505b-5c09-4d97-b148-913c3854fbea",
+                    "price": 3,
+                    "name": "Curry Leaves, 1 Piece",
+                    "pricing_details": {
+                        "original_price": 3,
+                        "price": 3,
+                        "highlight_style": "default"
+                    },
+                    "sku": "10092",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Ajman_Coop/348911111.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d23586481a372ebd5e1ead"
+                    }
+                },
+                {
+                    "original_price": 10,
+                    "id": "5294e00d-9cd1-4607-9ffd-174a9338294e",
+                    "price": 10,
+                    "name": "Mushroom White, 250g",
+                    "pricing_details": {
+                        "original_price": 10,
+                        "price": 10,
+                        "highlight_style": "default"
+                    },
+                    "sku": "06653",
+                    "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Al_Maya_Fnvs/6970108290037.jpg",
+                    "stock_amount": 20,
+                    "max_sales_quantity": 20,
+                    "is_sponsored": false,
+                    "tracking": {
+                        "nmr_ad_id": "",
+                        "query_id": ""
+                    },
+                    "display_tags": [],
+                    "characteristics": {
+                        "masterCode": "63d2358b481a372ebd5e21d7"
+                    }
+                }
+            ],
+            "image_url": "",
+            "is_last_page": true,
+            "count": 0,
+            "is_buy_again": false,
+            "component_version": "v0",
+            "type": "product_swimlanes"
+        }
+    ]
+}

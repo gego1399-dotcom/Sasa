@@ -1,0 +1,33 @@
+package androidx.datastore.preferences.protobuf;
+
+import java.io.IOException;
+
+/* loaded from: classes.dex */
+public class C extends IOException {
+
+    /* renamed from: a, reason: collision with root package name */
+    public boolean f21202a;
+
+    public static class a extends C {
+    }
+
+    public static C a() {
+        return new C("Protocol message had invalid UTF-8.");
+    }
+
+    public static a b() {
+        return new a("Protocol message tag had invalid wire type.");
+    }
+
+    public static C c() {
+        return new C("CodedInputStream encountered a malformed varint.");
+    }
+
+    public static C d() {
+        return new C("CodedInputStream encountered an embedded string or message which claimed to have negative size.");
+    }
+
+    public static C e() {
+        return new C("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either that the input has been truncated or that an embedded message misreported its own length.");
+    }
+}

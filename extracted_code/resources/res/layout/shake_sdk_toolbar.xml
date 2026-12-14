@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/shake_sdk_toolbar_height">
+    <com.shakebugs.shake.internal.ui.base.view.ShakeToolbarView
+        android:id="@+id/shake_sdk_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:contentInsetStartWithNavigation="@dimen/shake_sdk_title_margin"
+        app:elevation="0dp"
+        app:menu="@menu/shake_sdk_menu_default"/>
+    <com.shakebugs.shake.internal.ui.base.view.ShakePrimaryTextView
+        android:textAppearance="@style/shake_sdk_ToolbarTitle"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/shake_sdk_toolbar_title"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:lines="1"
+        android:layout_marginStart="64dp"
+        android:layout_marginEnd="64dp"/>
+    <ImageView
+        android:id="@+id/shake_sdk_toolbar_badge"
+        android:visibility="gone"
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/shake_sdk_unread_message_indicator"
+        android:layout_marginStart="36dp"/>
+</FrameLayout>

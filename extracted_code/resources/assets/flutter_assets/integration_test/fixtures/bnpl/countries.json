@@ -1,0 +1,17 @@
+{
+  "result": {
+    "isBnplCustomer": false,
+    "overdue": null,
+    "postPaidProfile": {
+      "hasPostPaidAccess": false,
+      "totalOverdue": 0,
+      "isNewUser": false,
+      "thresholds": null,
+      "availableBalance": 0,
+      "totalLimit": 0,
+      "isPostPaidMenuNudgeEligible": false,
+      "discountValue": 0
+    }
+  },
+  "errors": []
+}

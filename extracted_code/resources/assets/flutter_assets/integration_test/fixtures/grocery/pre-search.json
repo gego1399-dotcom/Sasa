@@ -1,0 +1,56 @@
+{"templates":[
+  {
+    "schema_version": "v2",
+    "id": "pre_search_screen",
+    "type": "container",
+    "child": "$product_spotlight_banner"
+  },
+  {
+    "schema_version": "v2",
+    "id": "product_spotlight_banner",
+    "type": "impression_detector",
+    "child": {
+      "type": "gesture_detector",
+      "on_tap": "$deeplink",
+      "child": {
+        "type": "clip_r_rect",
+        "border_radius": {
+          "type": "border_radius@circular",
+          "radius": "@xs"
+        },
+        "child": {
+          "type": "container",
+          "child": {
+            "type": "ds_image_base",
+            "image": "$image_url",
+            "fit": "fit_width",
+            "image_ratio": {
+              "type": "custom",
+              "ratio": 5.04
+            },
+            "border_radius": {
+              "type": "border_radius@circular",
+              "radius": "@xs"
+            }
+          },
+          "padding": {
+            "type": "edge_insets",
+            "left": "@s",
+            "right": "@s",
+            "top": "@m",
+            "bottom": "@zero"
+          }
+        }
+      },
+      "trackpad_scroll_causes_scale": false,
+      "trackpad_scroll_to_scale_factor": {
+        "type": "offset",
+        "x": 0,
+        "y": -0.005
+      },
+      "drag_start_behavior": "start",
+      "exclude_from_semantics": false
+    },
+    "tracking_key": "$tracking_key"
+  }
+],"components":[]}

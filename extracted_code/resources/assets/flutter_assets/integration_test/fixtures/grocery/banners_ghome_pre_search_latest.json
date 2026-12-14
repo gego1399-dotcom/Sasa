@@ -1,0 +1,36 @@
+{
+    "components": [
+        {
+            "metadata": {
+                "tracking": {
+                    "on_load_events": [
+                        {
+                            "attributes": {
+                                "bannerSlotAvailable": "[]",
+                                "featureName": "QCommerceHomePresearch",
+                                "screenName": "Groceries Search Screen",
+                                "screenType": "shop_list"
+                            },
+                            "name": "banner_rendered_loaded",
+                            "type": "GA"
+                        }
+                    ]
+                }
+            },
+            "properties": {
+                "children": [],
+                "title": "In the spotlight",
+                "viewport_fraction": 0.941
+            },
+            "template_hash": "qc_carousel_banner_empty_hash",
+            "template_id": "qc_carousel_banner_empty"
+        }
+    ],
+    "templates": [
+        {
+            "id": "qc_carousel_banner_empty",
+            "schema_version": "v2",
+            "type": "container"
+        }
+    ]
+}

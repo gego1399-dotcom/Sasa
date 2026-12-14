@@ -1,0 +1,23 @@
+{
+    "affordability_attributes": {
+        "delivery_fee": 5.90,
+        "is_vendor_pro": true,
+        "isfof": false,
+        "minimum_order_value": 30.00
+    },
+    "vendor": {
+        "chain_id": 641943,
+        "chain_name": "Full Cart",
+        "global_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+        "is_dark_store": false,
+        "is_migrated": true,
+        "is_tgo": true,
+        "is_tpro": true,
+        "logo": "https://images.deliveryhero.io/image/talabat/restaurants/LOGO_FINAL637788277700564603.jpg",
+        "shop_type": "supermarket",
+        "talabat_id": 667316,
+        "value_prop_tags": [],
+        "vendor_name": "Full Cart, Business Bay",
+        "vertical_type": 1
+    }
+}

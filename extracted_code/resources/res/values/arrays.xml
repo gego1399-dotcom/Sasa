@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_braze_internal_sdk_metadata">
+        <item>FLUTTER</item>
+    </array>
+    <array name="emv_aids_array">
+        <item>A0000000031010</item>
+        <item>A0000000032010</item>
+        <item>A0000000032020</item>
+        <item>A0000000038010</item>
+        <item>A0000000041010</item>
+        <item>A0000000049999</item>
+        <item>A0000000043060</item>
+        <item>A0000000046000</item>
+        <item>A0000000048002</item>
+        <item>A0000000050001</item>
+        <item>A00000002501</item>
+        <item>A00000079001</item>
+        <item>A0000000011010</item>
+        <item>A0000000980840</item>
+        <item>A0000000042203</item>
+        <item>A0000001524010</item>
+        <item>A000000817002001</item>
+        <item>A0000000291010</item>
+        <item>A0000000421010</item>
+        <item>A0000000422010</item>
+        <item>A0000000651010</item>
+        <item>A0000001211010</item>
+        <item>A0000001214711</item>
+        <item>A0000001214712</item>
+        <item>A0000001410001</item>
+        <item>A0000001523010</item>
+        <item>A0000001544442</item>
+        <item>A0000002281010</item>
+        <item>A0000002771010</item>
+        <item>A0000003241010</item>
+        <item>A000000333010101</item>
+        <item>A000000333010102</item>
+        <item>A000000333010103</item>
+        <item>A000000333010106</item>
+        <item>A0000003591010028001</item>
+        <item>A00000035910100380</item>
+        <item>A0000003710001</item>
+        <item>A0000004391010</item>
+        <item>A0000005241010</item>
+        <item>A0000006300101</item>
+        <item>A0000006582010</item>
+        <item>A0000006581010</item>
+        <item>A0000004360100</item>
+        <item>A00000038410</item>
+        <item>A00000038420</item>
+        <item>A000000337301000</item>
+        <item>A000000337101000</item>
+        <item>A000000337102000</item>
+        <item>A000000337101001</item>
+        <item>A000000337102001</item>
+        <item>A000000337601001</item>
+        <item>A000000732100123</item>
+        <item>A0000005291010</item>
+    </array>
+    <array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </array>
+    <array name="shake_sdk_palette">
+        <item>#ff0646</item>
+        <item>#ffcc00</item>
+        <item>#00c274</item>
+        <item>#008dff</item>
+        <item>#6552ff</item>
+        <item>#515f6b</item>
+    </array>
+</resources>

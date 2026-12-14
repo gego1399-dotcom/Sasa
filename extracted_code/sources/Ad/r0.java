@@ -1,0 +1,45 @@
+package Ad;
+
+/* loaded from: classes.dex */
+public enum r0 implements com.google.crypto.tink.shaded.protobuf.C {
+    UNKNOWN_PREFIX(0),
+    TINK(1),
+    LEGACY(2),
+    RAW(3),
+    CRUNCHY(4),
+    UNRECOGNIZED(-1);
+
+
+    /* renamed from: a, reason: collision with root package name */
+    public final int f782a;
+
+    r0(int i10) {
+        this.f782a = i10;
+    }
+
+    public static r0 a(int i10) {
+        if (i10 == 0) {
+            return UNKNOWN_PREFIX;
+        }
+        if (i10 == 1) {
+            return TINK;
+        }
+        if (i10 == 2) {
+            return LEGACY;
+        }
+        if (i10 == 3) {
+            return RAW;
+        }
+        if (i10 != 4) {
+            return null;
+        }
+        return CRUNCHY;
+    }
+
+    public final int b() {
+        if (this != UNRECOGNIZED) {
+            return this.f782a;
+        }
+        throw new IllegalArgumentException("Can't get the number of an unknown enum value.");
+    }
+}

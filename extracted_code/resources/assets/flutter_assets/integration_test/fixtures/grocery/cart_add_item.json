@@ -1,0 +1,40 @@
+{
+  "id": "3d0f56f3-f2ae-4a71-a3e2-9d051598fdce",
+  "subtotal_after_discount": 30.5,
+  "campaign_progress": {
+    "permanent": {
+      "message": "",
+      "progress_value": 0,
+      "view_state": "hidden",
+      "is_tpro_campaign": false,
+      "message_source": "NoCampaign"
+    },
+    "post_paid_campaign": {
+      "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/menu",
+      "data": {
+        "shopId": null,
+        "eventOrigin": "grocery_menu",
+        "source": "grocery_menu",
+        "subtotal": null
+      },
+      "action": "GET",
+      "idempotency_key": ""
+    }
+  },
+  "items": [
+    {
+      "product_id": "7cccd79e-1453-48f3-93e2-a5332675de7b",
+      "quantity": 1,
+      "free_quantity": 0,
+      "increment_weight": null
+    }
+  ],
+  "cart_update_messages": [],
+  "lazy_banners": {
+    "top_payment_summary": null,
+    "sticky_banner": null,
+    "payment_item_banner": null,
+    "post_paid_sticky_banner": null,
+    "post_paid_footer_banner": null
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "type": "OrderTrackingScreen",
+  "composition": {
+    "body": {
+      "extend_behind_app_bar": true,
+      "background_color": "neutralWhite",
+      "app_bar_background_color": "transparent",
+      "show_rounded_background": true,
+      "close_button": null,
+      "min_height_bottom_sheet": 0.38,
+      "trailing_action": null,
+      "status_bar_brightness": "light",
+      "close_button_icon_color": "neutral100",
+      "layout": "body"
+    },
+    "bottom_sheet": null,
+    "floating_action_button": null
+  },
+  "common_tracking_event_attributes": {
+    "shop_name": "99 Grill , Al Aadhameya",
+    "order_id": "1707313320",
+    "order_pickup": false,
+    "delivery_status": "order_delivered",
+    "screen_type": "order_confirmation",
+    "cn_type": "none",
+    "eta_lower": "08/15/2024 18:55:40",
+    "eta_median": "08/15/2024 18:55:40",
+    "eta_upper": "08/15/2024 19:14:10",
+    "time_change_label_displayed": true
+  },
+  "meta": {
+    "polling_interval_milliseconds": 250000
+  },
+  "widgets": {
+    "static_header": {
+      "type": "ImageBanner",
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      },
+      "data": {
+        "name": "https://images.deliveryhero.io/image/talabat/poh/remix/otp-static-header-default-wide.png",
+        "background": {
+          "url": "https://images.deliveryhero.io/image/talabat/poh/remix/otp-static-header-default-wide.png",
+          "style": {
+            "text_color": null,
+            "background_color": "primary10",
+            "text_style": null,
+            "corner_radius": null,
+            "vertical_padding": null,
+            "horizontal_padding": null,
+            "image_height": 170.0,
+            "fill_width": true
+          }
+        }
+      }
+    },
+    "small_vertical_spacing": {
+      "style": {
+        "height": 16.0
+      },
+      "type": "Spacing"
+    },
+    "order_delivered": {
+      "type": "OrderCompleted",
+      "data": {
+        "header": "Order delivered",
+        "title": "Enjoy your order obida",
+        "text": null
+      }
+    },
+    "ipm_banner": {
+      "type": "BasicBanner",
+      "data": {
+        "title": "You've earned 146 points!",
+        "text": "Redeem them on your faves to save extra on your next order.",
+        "link_text": "Redeem now",
+        "background_color": "orange10",
+        "image_url": "https://images.deliveryhero.io/image/talabat/ipm/poh-primary/en-US/2a0feaed-0f7d-4993-8bcc-c3f87d098cd5.png",
+        "on_click": {
+          "type": "DeepLink",
+          "text": null,
+          "args": {
+            "link": "talabat://?s=re",
+            "tracking_event_name": "banner_clicked",
+            "feature_name": null,
+            "tracking_event_attributes": {
+              "screenName": "Order Confirmation Screen",
+              "screenType": "order_confirmation",
+              "bannerName": "rewards_benefits_page",
+              "bannerId": "IRQ_Rewards-nonpro_AUG"
+            }
+          }
+        },
+        "on_load": null,
+        "on_visible": {
+          "type": "None",
+          "tracking": {
+            "tracking_event_name": "banner_shown",
+            "feature_name": null,
+            "tracking_event_attributes": {
+              "screenName": "Order Confirmation Screen",
+              "screenType": "order_confirmation",
+              "bannerName": "rewards_benefits_page",
+              "bannerId": "IRQ_Rewards-nonpro_AUG"
+            }
+          }
+        }
+      },
+      "style": {
+        "text_color": null,
+        "background_color": "orange10",
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "delivery_address": {
+      "type": "BasicInfo",
+      "data": {
+        "header": "Delivered to",
+        "title": "🏠 Home",
+        "subtitle": null,
+        "text": "15, مقابيل اعدادية الأعظمية للبنات , Al aathameya",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null,
+        "actions": [],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    },
+    "order_details": {
+      "type": "OrderDetails",
+      "data": {
+        "header": "Your order from",
+        "title": "99 Grill , Al Aadhameya",
+        "subtitle": "Al aathameya",
+        "text": null,
+        "image_url": null,
+        "items": [
+          {
+            "text": "French Fries",
+            "quantity": 1,
+            "subtext": ""
+          },
+          {
+            "text": "Chicken Tender",
+            "quantity": 1,
+            "subtext": "Medium, Honey Mustard Sauce"
+          }
+        ],
+        "actions": [],
+        "actions_messages": []
+      }
+    },
+    "payment_details": {
+      "type": "ListInfo",
+      "data": {
+        "title": "Payment details",
+        "rows": [
+          {
+            "label": "Total",
+            "value": "IQD 8750.00",
+            "text": "IQD 8750.00"
+          }
+        ]
+      }
+    },
+    "support": {
+      "type": "BasicInfo",
+      "data": {
+        "header": null,
+        "title": "Support",
+        "subtitle": null,
+        "text": "Order #1707313320",
+        "image_url": null,
+        "leading_image": null,
+        "trailing_widget": null,
+        "on_tap": null,
+        "actions": [
+          {
+            "type": "DeepLink",
+            "text": "Help Center",
+            "args": {
+              "link": "talabat://?s=ghc&i=1707313320",
+              "tracking_event_name": "helpcentre_link_clicked",
+              "feature_name": null,
+              "tracking_event_attributes": {}
+            }
+          }
+        ],
+        "actions_messages": []
+      },
+      "style": {
+        "text_color": null,
+        "background_color": null,
+        "text_style": null,
+        "corner_radius": null,
+        "vertical_padding": null,
+        "horizontal_padding": null,
+        "image_height": null,
+        "fill_width": null
+      }
+    }
+  },
+  "layouts": [
+    {
+      "name": "body",
+      "column": [
+        "static_header",
+        "order_delivered",
+        "ipm_banner",
+        "delivery_address",
+        "order_details",
+        "support"
+      ],
+      "header": null
+    }
+  ]
+}

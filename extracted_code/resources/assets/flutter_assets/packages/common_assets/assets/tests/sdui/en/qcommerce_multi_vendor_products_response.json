@@ -1,0 +1,104 @@
+{
+  "templates":  [{
+    "id": "banner",
+    "type": "container",
+    "width": "infinity",
+    "margin": {
+      "type": "edge_insets_directional",
+      "start": 10,
+      "end": 10
+    },
+    "decoration": {
+      "color": "#FFEEE5",
+      "border_radius": {
+        "type": "border_radius@circular",
+        "radius": 8
+      }
+    },
+    "child": {
+      "type": "stack",
+      "children": [
+        {
+          "type": "positioned_directional",
+          "end": 0,
+          "bottom": 0,
+          "child": {
+            "type": "image",
+            "height": "186",
+            "image": "$image"
+          }
+        },
+        {
+          "type": "container",
+          "padding": {
+            "type": "edge_insets_directional",
+            "start": 16,
+            "end": 16,
+            "bottom": 24
+          },
+          "child": {
+            "type": "column",
+            "cross_axis_alignment": "start",
+            "children": [
+              {
+                "type": "sized_box",
+                "height": "22"
+              },
+              {
+                "type": "text",
+                "text": "$title",
+                "style": "@heading1"
+              },
+              {
+                "type": "sized_box",
+                "height": "26"
+              },
+              {
+                "type": "text",
+                "text": "$description",
+                "style": "@body1"
+              },
+              {
+                "type": "container",
+                "margin": {
+                  "type": "edge_insets_directional",
+                  "top": 16
+                },
+                "padding": {
+                  "type": "edge_insets@symmetric",
+                  "vertical": 8,
+                  "horizontal": 16
+                },
+                "decoration": {
+                  "color": "@primary100",
+                  "border_radius": {
+                    "type": "border_radius@circular",
+                    "radius": 8
+                  }
+                },
+                "child": {
+                  "type": "text",
+                  "text": "Log in",
+                  "style": "@link",
+                  "style_overrides": {
+                    "color": "@white"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }],
+  "components": [
+    {
+      "template_id": "banner",
+      "properties": {
+        "title": "Hey there!",
+        "description": "Log in or create an account for\\na faster ordering experience.",
+        "image": "https://images.deliveryhero.io/image/talabat/home/hero/en/Login2.3.png"
+      }
+    }
+  ]
+}

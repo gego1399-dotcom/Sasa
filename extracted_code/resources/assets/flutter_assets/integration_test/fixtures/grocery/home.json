@@ -1,0 +1,140 @@
+{
+    "components": [
+        {
+            "items": [
+                {
+                    "id": "all",
+                    "title": "All stores",
+                    "image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Store%20type%20filters/Grocery%20vertical/Allstores.png",
+                    "vertical_ids": [
+                        1,
+                        9
+                    ],
+                    "supported_shop_types": []
+                },
+                {
+                    "id": "supermarket_collection",
+                    "title": "Super markets",
+                    "image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Store%20type%20filters/Grocery%20vertical/Supermarkets2.png",
+                    "vertical_ids": [
+                        1,
+                        9
+                    ],
+                    "supported_shop_types": [
+                        "darkstores",
+                        "groceries",
+                        "supermarket",
+                        "discounters",
+                        "hypermarket",
+                        "drinks",
+                        "dairy_products",
+                        "gourmet",
+                        "mini_market",
+                        "convenience",
+                        "kiosks"
+                    ]
+                },
+                {
+                    "id": "roastries",
+                    "title": "Roasters",
+                    "image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Store%20type%20filters/Grocery%20vertical/Roasters.png",
+                    "vertical_ids": [
+                        1,
+                        9
+                    ],
+                    "supported_shop_types": [
+                        "specialty_coffee_and_tea",
+                        "nuts_and_dried_fruits"
+                    ]
+                },
+                {
+                    "id": "butchers_and_seafood",
+                    "title": "Butchers & seafood",
+                    "image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Store%20type%20filters/Grocery%20vertical/Butchers.png",
+                    "vertical_ids": [
+                        1,
+                        9
+                    ],
+                    "supported_shop_types": [
+                        "fishery",
+                        "butchery"
+                    ]
+                },
+                {
+                    "id": "fresh_produce",
+                    "title": "Fresh produce",
+                    "image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Store%20type%20filters/Grocery%20vertical/Fresh.png",
+                    "vertical_ids": [
+                        1,
+                        9
+                    ],
+                    "supported_shop_types": [
+                        "fruits_and_vegetables"
+                    ]
+                },
+                {
+                    "id": "global_and_organic",
+                    "title": "Global & organic",
+                    "image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Store%20type%20filters/Grocery%20vertical/Global&organic.png",
+                    "vertical_ids": [
+                        1,
+                        9
+                    ],
+                    "supported_shop_types": [
+                        "specialty_and_ethnic",
+                        "gourmet"
+                    ]
+                },
+                {
+                    "id": "bakeries",
+                    "title": "Bakeries & sweets",
+                    "image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Store%20type%20filters/Grocery%20vertical/Bakeries&sweets.png",
+                    "vertical_ids": [
+                        1,
+                        9
+                    ],
+                    "supported_shop_types": [
+                        "bakery",
+                        "frozen_food",
+                        "snacks_and_sweets"
+                    ]
+                }
+            ],
+            "type": "shop_types"
+        },
+        {
+            "auto_scroll_enabled": false,
+            "background_color": "0xFFFFFFFF",
+            "indicator_active_color": "0xFFF55905",
+            "indicator_inactive_color": "0xFFE5E5E5",
+            "indicator_pager_spacing": 12,
+            "indicator_size": 8,
+            "indicator_spacing": 8,
+            "indicator_type": "none",
+            "item_spacing": 4,
+            "border_radius": 16,
+            "viewport_fraction": 0.95,
+            "aspect_ratio": 0.5,
+            "ads_count": 10,
+            "type": "display_banner_ads"
+        },
+        {
+            "title": "Browse all stores",
+            "items": [
+                {
+                    "id": "offers",
+                    "title": "Offers"
+                },
+                {
+                    "id": "under_30_mins",
+                    "title": "Under 30 mins"
+                },
+                {
+                    "id": "tpro",
+                    "title": "pro"
+                }
+            ],
+            "type": "organic_list_filters"
+        }
+    ]
+}

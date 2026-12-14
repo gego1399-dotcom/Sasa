@@ -1,0 +1,351 @@
+{
+    "checkout": {
+        "title": "Checkout",
+        "subtitle": "MINT, City Walk",
+        "disclaimer": null,
+        "footer": {
+            "placeOrder": {
+                "title": "Place order"
+            },
+            "total": {
+                "title": {
+                    "text": "Total Amount",
+                    "color": "colorNeutral100",
+                    "style": "normal"
+                },
+                "totalAfterDiscounts": {
+                    "text": "AED 18.00",
+                    "color": "colorNeutral100",
+                    "style": "normal"
+                },
+                "totalBeforeDiscounts": {
+                    "text": "AED 20.00",
+                    "color": "neutral70",
+                    "style": "striked"
+                }
+            },
+            "stickyBanner": null
+        },
+        "paymentSummary": {
+            "title": "Payment summary",
+            "feeDetails": null,
+            "tProBanner": null,
+            "topBanner": {
+                "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dineout",
+                "data": {
+                    "discountPercentage": 5,
+                    "discountType": "booster",
+                    "screenType": "tdine",
+                    "source": "checkout_screen"
+                },
+                "action": "POST"
+            },
+            "items": [
+                {
+                    "title": "Subtotal",
+                    "titleColor": "colorNeutral100",
+                    "titleStyle": "normal",
+                    "value": "AED 20.00",
+                    "valueColor": "colorNeutral100",
+                    "valueStyle": "normal",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": "",
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 20,
+                    "tag": null,
+                    "entryPointBanner": null,
+                    "highlight": null
+                },
+                {
+                    "title": "DineOut discount",
+                    "titleColor": "neutral100",
+                    "titleStyle": "normal",
+                    "value": "- AED 4.00",
+                    "valueColor": "neutral100",
+                    "valueStyle": "normal",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": "",
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "Coupon",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 4,
+                    "tag": null,
+                    "entryPointBanner": null,
+                    "highlight": {
+                        "highlightType": "promo",
+                        "highlightThickness": "thick"
+                    }
+                },
+                {
+                    "title": "Waiter tips",
+                    "titleColor": "colorNeutral100",
+                    "titleStyle": "normal",
+                    "value": "AED 2.00",
+                    "valueColor": "colorNeutral100",
+                    "valueStyle": "normal",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": "",
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 2,
+                    "tag": null,
+                    "entryPointBanner": null,
+                    "highlight": null
+                },
+                {
+                    "title": "Total Amount",
+                    "titleColor": "colorNeutral100",
+                    "titleStyle": "bold",
+                    "value": "AED 18.00",
+                    "valueColor": "colorNeutral100",
+                    "valueStyle": "bold",
+                    "originalValue": null,
+                    "originalValueColor": null,
+                    "originalValueStyle": null,
+                    "icon": "",
+                    "iconColor": null,
+                    "backgroundColor": null,
+                    "type": "",
+                    "isTappable": false,
+                    "trackingInfo": null,
+                    "explanation": null,
+                    "amount": 18,
+                    "tag": null,
+                    "entryPointBanner": null,
+                    "highlight": null
+                }
+            ]
+        },
+        "gem": null,
+        "address": {
+            "titleIcon": "dsLocationPin",
+            "titleIconColor": "neutral100",
+            "title": "CityWalk (Al Wasl)",
+            "description": "1, 1, 1, 1",
+            "mobileNumber": "Mobile number: +971 509371038",
+            "landlineNumber": null,
+            "warning": null,
+            "latitude": 25.209052752342707,
+            "longitude": 55.26108730584383,
+            "changeAddressCta": "Change",
+            "areaId": 1244,
+            "pickupDetails": null
+        },
+        "riderTips": null,
+        "waiterTips": {
+            "type": "PERCENTAGE",
+            "values": [
+                10,
+                15
+            ]
+        },
+        "vouchers": {
+            "appliedVoucherId": "",
+            "selectedVoucher": {
+                "id": "",
+                "title": "",
+                "tag": "",
+                "description": "",
+                "termsAndConditions": "",
+                "validTillDate": null,
+                "discountType": "",
+                "discountValue": 0,
+                "maxDiscountCap": null,
+                "minOrderValue": 0,
+                "deeplink": "",
+                "campaignReferenceId": "",
+                "redeemedVouchersCount": 0,
+                "voucherCode": "",
+                "bounds": {
+                    "productIds": null,
+                    "categoryIds": null
+                },
+                "actionType": "",
+                "isBinRestricted": false
+            },
+            "tracking": null,
+            "voucherWidget": {
+                "title": "Save on your order",
+                "titleAction": "Add voucher",
+                "titleCancelAction": "Cancel",
+                "titleActionColor": "orange",
+                "voucherCode": {
+                    "icon": "dsVoucher",
+                    "iconColor": "black",
+                    "description": "Enter voucher code",
+                    "actionTitle": "Submit"
+                },
+                "possibleVouchers": null,
+                "error": null
+            },
+            "binVoucher": null
+        },
+        "binVoucher": null,
+        "amount": "20",
+        "discountsTotal": "4",
+        "branchId": 704720,
+        "deliveryArea": {
+            "id": 0,
+            "name": "",
+            "isGeoReferenceLocationEnabled": false,
+            "isPolygonSearchEnabled": false,
+            "slug": "",
+            "city_id": 0,
+            "city_name": ""
+        },
+        "cart": {
+            "specialRequests": null,
+            "items": [
+                {
+                    "id": 0,
+                    "name": "Dine out",
+                    "quantity": 1,
+                    "price": "20",
+                    "total": "18",
+                    "specialRequest": "",
+                    "choicesString": ""
+                }
+            ]
+        },
+        "deliveryTime": null,
+        "deliveryOptions": null,
+        "deliveryPriority": null,
+        "orderScheduling": null,
+        "subscription": null,
+        "subscriptionBanner": {
+            "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dineout",
+            "data": {
+                "discountPercentage": 5,
+                "discountType": "booster",
+                "screenType": "tdine",
+                "source": "checkout_screen"
+            },
+            "action": "POST"
+        },
+        "carbonOffsettingFakeDoorBanner": null,
+        "deliveryInstructions": null,
+        "cashOnDeliveryFees": null
+    },
+    "branchInfo": {
+        "restaurant": {
+            "branchId": 704720,
+            "slug": "",
+            "status": "open",
+            "vendorName": "MINT, City Walk",
+            "vendorLogo": "",
+            "shopType": "",
+            "chainId": "",
+            "verticalId": 0,
+            "acceptsCashPayment": false,
+            "acceptedPaymentMethods": null
+        },
+        "country": {
+            "code": "AE",
+            "currencyCode": "AED",
+            "currencyDecimalsCount": 2,
+            "id": 4,
+            "isAmexAvailable": false,
+            "isCityInAddress": false,
+            "isGoGreen": false,
+            "isInternationalMobileEnabled": false,
+            "name": "UAE",
+            "dialCode": "971",
+            "slug": "",
+            "tokenizationProvider": 0
+        }
+    },
+    "tracking": {
+        "eventOrigin": "",
+        "cartId": "",
+        "cartEmpty": "",
+        "cartValue": "",
+        "chainId": "",
+        "chainName": "",
+        "coupon": "",
+        "couponValue": "",
+        "currencyCode": "",
+        "deliveryProvider": "",
+        "items": null,
+        "languageSelected": "",
+        "menuCategoryNumber": "",
+        "offerVoucherId": "",
+        "orderPickup": "",
+        "productQuantity": "",
+        "shopArea": "",
+        "shopCategoryList": "",
+        "shopDeliveryFee": "",
+        "shopDeliveryTime": "",
+        "shopId": "",
+        "shopListType": "",
+        "shopMainCuisine": "",
+        "shopName": "",
+        "shopOfferType": "",
+        "shopStatus": "",
+        "shopType": "",
+        "shopWithImages": "",
+        "shopWithOffer": "",
+        "shopPaymentMethods": "",
+        "surchargeValue": "",
+        "userLoggedIn": "",
+        "offerCampaignFreeItemId": "",
+        "offerCampaignId": "",
+        "chainShops": "",
+        "closingTime": "",
+        "isClosingBannerShown": "",
+        "discounts": null,
+        "userId": "",
+        "perseusClientId": "",
+        "totalAmount": 0,
+        "totalDiscount": 0,
+        "checkout_option": "",
+        "checkoutStep": "",
+        "featureFlag": "",
+        "floodActive": "",
+        "floodMessage": "",
+        "floodType": "",
+        "floodValue": "",
+        "orderPreorder": "",
+        "listingPageType": "",
+        "orderInProgress": "",
+        "orderDeliveryStatus": "",
+        "prereleaseVersion": "",
+        "subscribedUser": "",
+        "subscriptionEndDate": "",
+        "subscriptionStartDate": "",
+        "subscriptionType": "",
+        "userPreferences": "",
+        "userTotalOrders": "",
+        "value": "",
+        "riderTipInfoSheet": "",
+        "riderTipValue": "",
+        "riderTipMaxValue": "",
+        "riderTipMinValue": "",
+        "customerCode": "",
+        "cashOrderFee": "",
+        "deliveryOption": null,
+        "additionalDeliveryFee": null,
+        "promisedDeliveryTime": null,
+        "priorityDeliveryTimeLowerBound": null,
+        "priorityDeliveryTimeUpperBound": null,
+        "combinedDeliveryFee": null,
+        "actualDeliveryOption": null
+    }
+}

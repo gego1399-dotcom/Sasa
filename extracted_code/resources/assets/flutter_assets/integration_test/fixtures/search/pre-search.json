@@ -1,0 +1,149 @@
+{
+  "cuisineSwimlane": {
+    "cuisines": [
+      {
+        "id": 102,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/healthy.png",
+        "name": "Healthy",
+        "slug": "healthy",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 351,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/arabic.png",
+        "name": "Arabic",
+        "slug": "arabic",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 1096,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/shawarma.png",
+        "name": "Shawarma",
+        "slug": "shawarma",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 101,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/grills.png",
+        "name": "Grills",
+        "slug": "grills",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 104,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/indian.png",
+        "name": "Indian",
+        "slug": "indian",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 89,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/american.png",
+        "name": "American",
+        "slug": "american",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 763,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fried-chicken.png",
+        "name": "Fried Chicken",
+        "slug": "fried-chicken",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 1116,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/coffee.png",
+        "name": "Coffee",
+        "slug": "coffee",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 112,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pizza.png",
+        "name": "Pizza",
+        "slug": "pizza",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 93,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/burgers.png",
+        "name": "Burgers",
+        "slug": "burgers",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 115,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sandwiches.png",
+        "name": "Sandwiches",
+        "slug": "sandwiches",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 91,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/breakfast.png",
+        "name": "Breakfast",
+        "slug": "breakfast",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 109,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/lebanese.png",
+        "name": "Lebanese",
+        "slug": "lebanese",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 97,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/desserts.png",
+        "name": "Desserts",
+        "slug": "desserts",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      },
+      {
+        "id": 99,
+        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fast-food.png",
+        "name": "Fast Food",
+        "slug": "fast-food",
+        "style": {
+          "backgroundColor": "eae0d3"
+        }
+      }
+    ],
+    "position": 1,
+    "slug": "Cuisine",
+    "strategy": {
+      "recommendation_strategy": "b8e0b495-94ea-4fe3-8527-4f5de654b572",
+      "request_id": "a75f0b76-0a2f-4fd7-89a7-b2acd2e0f5a8"
+    },
+    "title": "What are you craving today?",
+    "type": "default"
+  }
+}

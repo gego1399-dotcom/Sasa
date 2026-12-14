@@ -1,0 +1,1299 @@
+{
+    "baseUrl": "https://images.deliveryhero.io/image/talabat/",
+    "result": {
+        "choiceForItem": [
+            {
+                "itemId": "2295224946",
+                "choiceSections": [
+                    {
+                        "id": 1245194867,
+                        "iid": 2295224946,
+                        "nm": "Size",
+                        "mnq": 1,
+                        "mxq": 1,
+                        "ct": "default",
+                        "awm": false,
+                        "sortOrder": 0,
+                        "st": "Choose 1",
+                        "ich": [
+                            {
+                                "id": 3010239839,
+                                "nm": "Grande",
+                                "pr": 0,
+                                "opr": -1,
+                                "ids": false,
+                                "ds": false,
+                                "hsc": true,
+                                "tag": null,
+                                "subCategories": [
+                                    {
+                                        "id": 1245195491,
+                                        "iid": 3010239839,
+                                        "nm": "Add Espresso Shot",
+                                        "mnq": 0,
+                                        "mxq": 12,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 0,
+                                        "st": "Choose up to 12 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249284,
+                                                "nm": "Add Espresso Shot",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195492,
+                                        "iid": 3010239839,
+                                        "nm": "Choose your Coffee Type",
+                                        "mnq": 0,
+                                        "mxq": 1,
+                                        "ct": "default",
+                                        "awm": false,
+                                        "sortOrder": 1,
+                                        "st": "Choose up to 1 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249288,
+                                                "nm": "Signature Espresso",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249295,
+                                                "nm": "Decaf Espresso (Dark Roast)",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249300,
+                                                "nm": "Starbucks Blonde®",
+                                                "pr": 4,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195493,
+                                        "iid": 3010239839,
+                                        "nm": "Milk \u0026 Dairy Alternatives",
+                                        "mnq": 0,
+                                        "mxq": 1,
+                                        "ct": "default",
+                                        "awm": false,
+                                        "sortOrder": 2,
+                                        "st": "Choose up to 1 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249305,
+                                                "nm": "Whole Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249309,
+                                                "nm": "Skimmed Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Skimmed%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249313,
+                                                "nm": "Soy Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Soy%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249318,
+                                                "nm": "Coconut Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Coconut%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249322,
+                                                "nm": "Almond Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Almond%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249325,
+                                                "nm": "Oat Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Oat%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249329,
+                                                "nm": "Lactose Free Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195494,
+                                        "iid": 3010239839,
+                                        "nm": "Milk Served",
+                                        "mnq": 0,
+                                        "mxq": 1,
+                                        "ct": "default",
+                                        "awm": false,
+                                        "sortOrder": 3,
+                                        "st": "Choose up to 1 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249333,
+                                                "nm": "Hot Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249339,
+                                                "nm": "Cold Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195495,
+                                        "iid": 3010239839,
+                                        "nm": "Additional Drizzle",
+                                        "mnq": 0,
+                                        "mxq": 2,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 4,
+                                        "st": "Choose up to 2 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249342,
+                                                "nm": "Caramel Drizzle - Up",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249347,
+                                                "nm": "Caramel Drizzle - Down",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249351,
+                                                "nm": "Caramel Drizzle - Up \u0026 Down",
+                                                "pr": 12,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249354,
+                                                "nm": "Mocha Drizzle",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/mocha_drizzle_1_gen.png"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195496,
+                                        "iid": 3010239839,
+                                        "nm": "Additional Sauces",
+                                        "mnq": 0,
+                                        "mxq": 12,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 5,
+                                        "st": "Choose up to 12 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249357,
+                                                "nm": "White Chocolate Mocha Sauce",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/white_chocolate_mocha_sauce_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249361,
+                                                "nm": "Mocha Sauce",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/mocha_sauce_3_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195497,
+                                        "iid": 3010239839,
+                                        "nm": "Additional Syrup",
+                                        "mnq": 0,
+                                        "mxq": 12,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 6,
+                                        "st": "Choose up to 12 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249365,
+                                                "nm": "Caramel Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_syrup_3_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249369,
+                                                "nm": "Hazelnut Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/hazelnuts_1_gen.png?authuser=0"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249373,
+                                                "nm": "Vanilla Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/vanilla_2_gen.jpg?webp=0"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249377,
+                                                "nm": "Sugarcane Syrup",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/sugar_cane_syrup_1_gen.png?authuser=0"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249382,
+                                                "nm": "Wildmint Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/wildmint_syrup_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249386,
+                                                "nm": "Sugar Free Vanilla Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/sugar_free%20vanilla_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195498,
+                                        "iid": 3010239839,
+                                        "nm": "Sugars \u0026 Sweeteners",
+                                        "mnq": 0,
+                                        "mxq": 3,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 7,
+                                        "st": "Choose up to 3 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249392,
+                                                "nm": "White Sugar Sachet",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249396,
+                                                "nm": "Brown Sugar Sachet",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249399,
+                                                "nm": "Sweetner Sachet",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    }
+                                ]
+                            },
+                            {
+                                "id": 3010239841,
+                                "nm": "Venti",
+                                "pr": 3,
+                                "opr": -1,
+                                "ids": false,
+                                "ds": false,
+                                "hsc": true,
+                                "tag": null,
+                                "subCategories": [
+                                    {
+                                        "id": 1245195499,
+                                        "iid": 3010239841,
+                                        "nm": "Add Espresso Shot",
+                                        "mnq": 0,
+                                        "mxq": 12,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 0,
+                                        "st": "Choose up to 12 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249403,
+                                                "nm": "Add Espresso Shot",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195500,
+                                        "iid": 3010239841,
+                                        "nm": "Choose your Coffee Type",
+                                        "mnq": 0,
+                                        "mxq": 1,
+                                        "ct": "default",
+                                        "awm": false,
+                                        "sortOrder": 1,
+                                        "st": "Choose up to 1 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249406,
+                                                "nm": "Signature Espresso",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249411,
+                                                "nm": "Decaf Espresso (Dark Roast)",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249415,
+                                                "nm": "Starbucks Blonde®",
+                                                "pr": 4,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195501,
+                                        "iid": 3010239841,
+                                        "nm": "Milk \u0026 Dairy Alternatives",
+                                        "mnq": 0,
+                                        "mxq": 1,
+                                        "ct": "default",
+                                        "awm": false,
+                                        "sortOrder": 2,
+                                        "st": "Choose up to 1 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249419,
+                                                "nm": "Whole Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249423,
+                                                "nm": "Skimmed Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Skimmed%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249428,
+                                                "nm": "Soy Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Soy%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249433,
+                                                "nm": "Coconut Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Coconut%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249437,
+                                                "nm": "Almond Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Almond%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249441,
+                                                "nm": "Oat Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Oat%20milk.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249446,
+                                                "nm": "Lactose Free Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195502,
+                                        "iid": 3010239841,
+                                        "nm": "Milk Served",
+                                        "mnq": 0,
+                                        "mxq": 1,
+                                        "ct": "default",
+                                        "awm": false,
+                                        "sortOrder": 3,
+                                        "st": "Choose up to 1 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249453,
+                                                "nm": "Hot Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249456,
+                                                "nm": "Cold Milk",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195503,
+                                        "iid": 3010239841,
+                                        "nm": "Additional Drizzle",
+                                        "mnq": 0,
+                                        "mxq": 2,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 4,
+                                        "st": "Choose up to 2 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249461,
+                                                "nm": "Caramel Drizzle - Up",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249467,
+                                                "nm": "Caramel Drizzle - Down",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249472,
+                                                "nm": "Caramel Drizzle - Up \u0026 Down",
+                                                "pr": 12,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249478,
+                                                "nm": "Mocha Drizzle",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/mocha_drizzle_1_gen.png"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195504,
+                                        "iid": 3010239841,
+                                        "nm": "Additional Sauces",
+                                        "mnq": 0,
+                                        "mxq": 12,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 5,
+                                        "st": "Choose up to 12 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249484,
+                                                "nm": "White Chocolate Mocha Sauce",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/white_chocolate_mocha_sauce_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249488,
+                                                "nm": "Mocha Sauce",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/mocha_sauce_3_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195505,
+                                        "iid": 3010239841,
+                                        "nm": "Additional Syrup",
+                                        "mnq": 0,
+                                        "mxq": 12,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 6,
+                                        "st": "Choose up to 12 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249494,
+                                                "nm": "Caramel Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_syrup_3_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249499,
+                                                "nm": "Hazelnut Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/hazelnuts_1_gen.png?authuser=0"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249505,
+                                                "nm": "Vanilla Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/vanilla_2_gen.jpg?webp=0"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249511,
+                                                "nm": "Sugarcane Syrup",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/sugar_cane_syrup_1_gen.png?authuser=0"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249519,
+                                                "nm": "Wildmint Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/wildmint_syrup_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249525,
+                                                "nm": "Sugar Free Vanilla Syrup",
+                                                "pr": 6,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "icon": {
+                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/sugar_free%20vanilla_2_gen.jpg"
+                                                },
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    },
+                                    {
+                                        "id": 1245195506,
+                                        "iid": 3010239841,
+                                        "nm": "Sugars \u0026 Sweeteners",
+                                        "mnq": 0,
+                                        "mxq": 3,
+                                        "ct": "default",
+                                        "awm": true,
+                                        "sortOrder": 7,
+                                        "st": "Choose up to 3 items",
+                                        "ich": [
+                                            {
+                                                "id": 3010249531,
+                                                "nm": "White Sugar Sachet",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249538,
+                                                "nm": "Brown Sugar Sachet",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            },
+                                            {
+                                                "id": 3010249546,
+                                                "nm": "Sweetner Sachet",
+                                                "pr": 0,
+                                                "opr": -1,
+                                                "ids": false,
+                                                "ds": false,
+                                                "hsc": false,
+                                                "tag": null,
+                                                "subCategories": []
+                                            }
+                                        ],
+                                        "vt": ""
+                                    }
+                                ]
+                            }
+                        ],
+                        "vt": ""
+                    }
+                ]
+            }
+        ],
+        "crossSellSection": {
+            "name": "Often ordered with",
+            "description": "People usually order these items as well",
+            "items": [
+                {
+                    "br": "",
+                    "csc": [],
+                    "dc": false,
+                    "dsc": "Nadec Chocolate Milk 185ml",
+                    "exG": false,
+                    "ht": true,
+                    "icc": false,
+                    "id": 2820068658,
+                    "idc": false,
+                    "im": "",
+                    "img": "9289448096151A19F00B6A00179A8C8A",
+                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/9289448096151A19F00B6A00179A8C8A",
+                    "ipm": false,
+                    "ipr": false,
+                    "isf": false,
+                    "isi": false,
+                    "msi": 20323770,
+                    "nm": "Nadec Chocolate Milk 125ml",
+                    "opr": -1,
+                    "oldPriceMoney": null,
+                    "pr": 4,
+                    "priceMoney": {
+                        "amount": 400,
+                        "currency": "AED"
+                    },
+                    "productCodeBarCode": null,
+                    "rt": 0,
+                    "tagIds": null,
+                    "priceInfo_v3": {
+                        "price": "4.00",
+                        "currency": "AED",
+                        "size": "medium"
+                    }
+                },
+                {
+                    "br": "",
+                    "csc": [],
+                    "dc": false,
+                    "dsc": "Salted peanuts. Allergens- Peanuts",
+                    "exG": false,
+                    "ht": true,
+                    "icc": false,
+                    "id": 2295225854,
+                    "idc": false,
+                    "im": "",
+                    "img": "3E20D3F43C0BB68EF1F308E68AA02FEC",
+                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/3E20D3F43C0BB68EF1F308E68AA02FEC",
+                    "ipm": false,
+                    "ipr": false,
+                    "isf": false,
+                    "isi": false,
+                    "msi": 20230639,
+                    "nm": "Starbucks® Peanuts",
+                    "opr": -1,
+                    "oldPriceMoney": null,
+                    "pr": 7,
+                    "priceMoney": {
+                        "amount": 700,
+                        "currency": "AED"
+                    },
+                    "productCodeBarCode": null,
+                    "rt": 0,
+                    "tagIds": null,
+                    "priceInfo_v3": {
+                        "price": "7.00",
+                        "currency": "AED",
+                        "size": "medium"
+                    }
+                },
+                {
+                    "br": "",
+                    "csc": [],
+                    "dc": false,
+                    "dsc": "Highland spring mineral water 500ml. Allergens- NA",
+                    "exG": false,
+                    "ht": true,
+                    "icc": false,
+                    "id": 2295226073,
+                    "idc": false,
+                    "im": "",
+                    "img": "F75B541687AE344B5CD320570C656B2C",
+                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/F75B541687AE344B5CD320570C656B2C",
+                    "ipm": false,
+                    "ipr": false,
+                    "isf": false,
+                    "isi": false,
+                    "msi": 20479108,
+                    "nm": "Mineral Water",
+                    "opr": -1,
+                    "oldPriceMoney": null,
+                    "pr": 7,
+                    "priceMoney": {
+                        "amount": 700,
+                        "currency": "AED"
+                    },
+                    "productCodeBarCode": null,
+                    "rt": 0,
+                    "tagIds": null,
+                    "priceInfo_v3": {
+                        "price": "7.00",
+                        "currency": "AED",
+                        "size": "medium"
+                    }
+                },
+                {
+                    "br": "",
+                    "csc": [],
+                    "dc": false,
+                    "dsc": "Mellys Dark Chocolate Bar 40g. Allergens- Milk, Soy, Wheat",
+                    "exG": false,
+                    "ht": true,
+                    "icc": false,
+                    "id": 2295225891,
+                    "idc": false,
+                    "im": "",
+                    "img": "C8927FA1FC0E4F623A0FF477B271D6D3",
+                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/C8927FA1FC0E4F623A0FF477B271D6D3",
+                    "ipm": false,
+                    "ipr": false,
+                    "isf": false,
+                    "isi": false,
+                    "msi": 20230639,
+                    "nm": "Mellys Dark Chocolate Bar 40g",
+                    "opr": -1,
+                    "oldPriceMoney": null,
+                    "pr": 8,
+                    "priceMoney": {
+                        "amount": 800,
+                        "currency": "AED"
+                    },
+                    "productCodeBarCode": null,
+                    "rt": 0,
+                    "tagIds": null,
+                    "priceInfo_v3": {
+                        "price": "8.00",
+                        "currency": "AED",
+                        "size": "medium"
+                    }
+                },
+                {
+                    "br": "",
+                    "csc": [],
+                    "dc": false,
+                    "dsc": "Starbucks® Chips Salted: Classic Crispy Goodness!",
+                    "exG": false,
+                    "ht": true,
+                    "icc": false,
+                    "id": 2295225859,
+                    "idc": false,
+                    "im": "",
+                    "img": "7AE1C3BAC280501BF46DD135CCBE99F8",
+                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/7AE1C3BAC280501BF46DD135CCBE99F8",
+                    "ipm": false,
+                    "ipr": false,
+                    "isf": false,
+                    "isi": false,
+                    "msi": 20230639,
+                    "nm": "Starbucks® Chips Salted: Classic Crispy Goodness!",
+                    "opr": -1,
+                    "oldPriceMoney": null,
+                    "pr": 10,
+                    "priceMoney": {
+                        "amount": 1000,
+                        "currency": "AED"
+                    },
+                    "productCodeBarCode": null,
+                    "rt": 0,
+                    "tagIds": null,
+                    "priceInfo_v3": {
+                        "price": "10.00",
+                        "currency": "AED",
+                        "size": "medium"
+                    }
+                },
+                {
+                    "br": "",
+                    "csc": [],
+                    "dc": false,
+                    "dsc": "Starbucks® Chips Salt and Vinegar: Tangy Salt \u0026 Vinegar Twist!- Allergens- NA",
+                    "exG": false,
+                    "ht": true,
+                    "icc": false,
+                    "id": 2295225863,
+                    "idc": false,
+                    "im": "",
+                    "img": "60CADD14873292F5D3A831F05EC942D9",
+                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/60CADD14873292F5D3A831F05EC942D9",
+                    "ipm": false,
+                    "ipr": false,
+                    "isf": false,
+                    "isi": false,
+                    "msi": 20230639,
+                    "nm": "Starbucks® Chips Salt and Vinegar: Tangy Salt \u0026 Vinegar Twist!",
+                    "opr": -1,
+                    "oldPriceMoney": null,
+                    "pr": 10,
+                    "priceMoney": {
+                        "amount": 1000,
+                        "currency": "AED"
+                    },
+                    "productCodeBarCode": null,
+                    "rt": 0,
+                    "tagIds": null,
+                    "priceInfo_v3": {
+                        "price": "10.00",
+                        "currency": "AED",
+                        "size": "medium"
+                    }
+                },
+                {
+                    "br": "",
+                    "csc": [],
+                    "dc": false,
+                    "dsc": "Chocolate cake pop coated with milk chocolate and chocolate sprinkles. Allergens- Gluten, Egg, Milk, Soya, Sulphite",
+                    "exG": false,
+                    "ht": true,
+                    "icc": false,
+                    "id": 2295225815,
+                    "idc": false,
+                    "im": "",
+                    "img": "6DEC74374390DA5E2E0DB81BE44FF80E",
+                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/6DEC74374390DA5E2E0DB81BE44FF80E",
+                    "ipm": false,
+                    "ipr": false,
+                    "isf": false,
+                    "isi": false,
+                    "msi": 20461104,
+                    "nm": "Chocolate Cake Pop",
+                    "opr": -1,
+                    "oldPriceMoney": null,
+                    "pr": 10,
+                    "priceMoney": {
+                        "amount": 1000,
+                        "currency": "AED"
+                    },
+                    "productCodeBarCode": null,
+                    "rt": 0,
+                    "tagIds": null,
+                    "priceInfo_v3": {
+                        "price": "10.00",
+                        "currency": "AED",
+                        "size": "medium"
+                    }
+                },
+                {
+                    "br": "",
+                    "csc": [],
+                    "dc": false,
+                    "dsc": "Beet Apple Shot",
+                    "exG": false,
+                    "ht": true,
+                    "icc": false,
+                    "id": 2634185355,
+                    "idc": false,
+                    "im": "",
+                    "img": "D5FAB7365D438AFA950B3A36EC0A834C",
+                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/D5FAB7365D438AFA950B3A36EC0A834C",
+                    "ipm": false,
+                    "ipr": false,
+                    "isf": false,
+                    "isi": false,
+                    "msi": 20479108,
+                    "nm": "Beet Apple Shot",
+                    "opr": -1,
+                    "oldPriceMoney": null,
+                    "pr": 10,
+                    "priceMoney": {
+                        "amount": 1000,
+                        "currency": "AED"
+                    },
+                    "productCodeBarCode": null,
+                    "rt": 0,
+                    "tagIds": null,
+                    "priceInfo_v3": {
+                        "price": "10.00",
+                        "currency": "AED",
+                        "size": "medium"
+                    }
+                }
+            ],
+            "capacity": {
+                "minimum": 2,
+                "maximum": 5
+            }
+        },
+        "popularChoices": {
+            "id": "popular_choices",
+            "title": "Popular Choices 👍",
+            "subtitle": "",
+            "height": 0,
+            "backgroundColor": "",
+            "choices": null
+        },
+        "presetsChoices": {
+            "id": "previous_and_popular_choices",
+            "title": "Try these quick choices",
+            "subtitle": "You can edit your choices from the list",
+            "height": 132,
+            "backgroundColor": "primary4",
+            "choices": null
+        },
+        "viewType": "list"
+    }
+}

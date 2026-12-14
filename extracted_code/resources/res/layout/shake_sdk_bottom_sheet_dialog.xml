@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.shakebugs.shake.internal.ui.base.view.ShakePrimaryCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:theme="@style/shake_sdk_BottomSheetDialog"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>

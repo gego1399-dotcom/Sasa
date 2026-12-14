@@ -1,0 +1,2828 @@
+{
+    "product": {
+        "age_limit": 0,
+        "attributes": [],
+        "brand": {
+            "id": "nescafe",
+            "name": "Nescafe"
+        },
+        "category_id": "7e9bb813-f8d0-4d5b-8486-f90199b99355",
+        "chain_id": "",
+        "characteristics": {
+            "ageLimit": "0",
+            "available": "true",
+            "baseContentValue": "1",
+            "baseUnit": "kg",
+            "brand": "",
+            "chainProductId": "76676",
+            "contentsUnit": "g",
+            "contentsValue": "190.00",
+            "dosage_information_health_warning": "",
+            "freshnessGuaranteeInDays": "0",
+            "heightInCm": "18.60",
+            "isPackagedFood": "false",
+            "legalInfo": "Non-Returnable",
+            "lengthInCm": "8.40",
+            "manufacturer_safety_information": "",
+            "masterCode": "62d800c73b1c17fdeb4e3cbc",
+            "maximumSalesQuantity": "0",
+            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+            "numberOfUnits": "1",
+            "originalPrice": "51.800000",
+            "pharmacyPrescription": "NONE",
+            "pieceBarcodes": "08445290145215",
+            "pricePerBaseUnit": "272.6316",
+            "restricted_substance_warning": "",
+            "salesBuffer": "0",
+            "shelfLifeInDays": "365",
+            "sku": "906098",
+            "sold_by_weight": "false",
+            "vatRate": "5.00",
+            "vendor_pos_integrated": "false",
+            "weightUnit": "g",
+            "weightValue": "600.00",
+            "widthInCm": "8.60"
+        },
+        "description": "Discover Nescafe Gold Origins and Immerse Your Senses in A Uniquely Rich Flavour Experience. Stir Your Senses with the Balanced Blend of Fruity, Spicy Overtones and Mild Earthy Notes in Nescafe Gold Origins Uganda-Kenya. This Deliciously Premium Instant Coffee Combines Arabica Coffee Beans From Kenya and Bold Robusta Coffee Beans From Uganda To Make A Beautifully Balanced Blend. \n\nEnjoy the Balanced Blend of Spicy and Earthy Notes in Nescafe Gold Origins Uganda-Kenya. This Premium Instant Coffee is Crafted From A Blend of Arabica and Robusta Coffee Beans.\n\nIngredients: Pure Soluble Coffee\n\nStorage: Ambient-Food\nDietary Information: Vegetarian",
+        "display_tags": [],
+        "estimated_available_timestamp": "",
+        "extended_info": {
+            "content_unit": {
+                "text": "190 g",
+                "title": "Pack size"
+            },
+            "country": {
+                "code": "gb",
+                "title": "Country"
+            },
+            "net_contents_description": {
+                "text": "190 g"
+            },
+            "nutrition_info": {
+                "cta_text": "Ingredients",
+                "ingredients": {
+                    "title": "Ingredients",
+                    "value": "Ingredients:\nPure soluble coffee"
+                },
+                "title": "Ingredients"
+            },
+            "shelf_life": {
+                "text": "Fresh for 365 days from packed date"
+            },
+            "stored_at": {
+                "description": "This product is stored at the ideal temperature to keep it fresh",
+                "text": "20° - 25°",
+                "title": "Stored at"
+            },
+            "tags": [
+                {
+                    "background_color": {
+                        "hex": "#EBF4E5",
+                        "marshmallow_token": "green10"
+                    },
+                    "color": "",
+                    "icon": "",
+                    "text": "Vegetarian",
+                    "text_color": {
+                        "hex": "#036F26",
+                        "marshmallow_token": "green70"
+                    }
+                }
+            ]
+        },
+        "id": "5206967d-1e55-40c1-88f1-9cb453505170",
+        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6926e51858e2d71dfde628f2.png",
+        "image_urls": [
+            {
+                "url": "https://talabat.dhmedia.io/image/product-information-management/6926e51858e2d71dfde628f2.png"
+            },
+            {
+                "url": "https://talabat.dhmedia.io/image/product-information-management/678920b38f6a5e197868016e.jpg"
+            },
+            {
+                "url": "https://talabat.dhmedia.io/image/product-information-management/678920b38f6a5e197868016f.jpg"
+            },
+            {
+                "url": "https://talabat.dhmedia.io/image/product-information-management/678920b3c5a5701b66cd37ae.jpg"
+            },
+            {
+                "url": "https://talabat.dhmedia.io/image/product-information-management/678920b3c5a5701b66cd37ad.jpg"
+            }
+        ],
+        "is_sponsored": false,
+        "name": "Nescafe Gold Dark Roast Instant Soluble Coffee Jar, 190g",
+        "original_price": 51.8,
+        "parent_id": "5206967d-1e55-40c1-88f1-9cb453505170",
+        "parent_name": "Nescafe Gold Dark Roast Instant Soluble Coffee Jar, 190g",
+        "price": 51.8,
+        "pricing_details": {
+            "highlight_style": "default",
+            "original_price": 51.8,
+            "price": 51.8
+        },
+        "sku": "906098",
+        "stock_amount": 6,
+        "tags": [
+            "deepgro",
+            "nesty",
+            "media",
+            "eidsbest",
+            "nestle"
+        ],
+        "tracking": {
+            "nmr_ad_id": "",
+            "query_id": ""
+        },
+        "variants": {
+            "group_id": "67f0e3284672082251dc05c5",
+            "variants_group": {
+                "id": "variation_food_beverages",
+                "name": "Preference",
+                "options": [
+                    {
+                        "id": "espresso_ground",
+                        "layout_type": "small",
+                        "name": "Espresso Ground",
+                        "variants_group": {
+                            "id": "dimensions_variant",
+                            "name": "Size",
+                            "options": [
+                                {
+                                    "id": "100_g",
+                                    "layout_type": "large",
+                                    "name": "100g",
+                                    "product_attributes": {
+                                        "display_tags": [],
+                                        "id": "14febb2e-fc89-4975-be8e-4ec00d306296",
+                                        "original_price": 35.04,
+                                        "price": 35.04,
+                                        "pricing_details": {
+                                            "highlight_style": "default",
+                                            "original_price": 35.04,
+                                            "price": 35.04
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "regular",
+                        "layout_type": "small",
+                        "name": "Regular",
+                        "variants_group": {
+                            "id": "dimensions_variant",
+                            "name": "Size",
+                            "options": [
+                                {
+                                    "description": "AED 288.42/kg",
+                                    "id": "95_g",
+                                    "layout_type": "large",
+                                    "name": "95g",
+                                    "product_attributes": {
+                                        "display_tags": [],
+                                        "id": "5586d782-de32-4bcf-bc08-9c58ba84ce1d",
+                                        "original_price": 27.4,
+                                        "price": 27.4,
+                                        "pricing_details": {
+                                            "highlight_style": "default",
+                                            "original_price": 27.4,
+                                            "price": 27.4
+                                        }
+                                    }
+                                },
+                                {
+                                    "description": "AED 272.63/kg",
+                                    "id": "190_g",
+                                    "layout_type": "large",
+                                    "name": "190g",
+                                    "product_attributes": {
+                                        "display_tags": [],
+                                        "id": "5206967d-1e55-40c1-88f1-9cb453505170",
+                                        "original_price": 51.8,
+                                        "price": 51.8,
+                                        "pricing_details": {
+                                            "highlight_style": "default",
+                                            "original_price": 51.8,
+                                            "price": 51.8
+                                        }
+                                    },
+                                    "sticker_tag": "Best value"
+                                },
+                                {
+                                    "description": "AED 344.21/kg",
+                                    "id": "47_5_g",
+                                    "layout_type": "large",
+                                    "name": "47.5g",
+                                    "product_attributes": {
+                                        "display_tags": [],
+                                        "id": "6fd06a62-4327-4cdb-896b-68e71acc56a6",
+                                        "original_price": 16.35,
+                                        "price": 16.35,
+                                        "pricing_details": {
+                                            "highlight_style": "default",
+                                            "original_price": 16.35,
+                                            "price": 16.35
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "decaf",
+                        "layout_type": "small",
+                        "name": "Decaf",
+                        "variants_group": {
+                            "id": "dimensions_variant",
+                            "name": "Size",
+                            "options": [
+                                {
+                                    "id": "95_g",
+                                    "layout_type": "large",
+                                    "name": "95g",
+                                    "product_attributes": {
+                                        "display_tags": [],
+                                        "id": "fe8341fa-83cb-4ce7-aed3-8e3d350d7336",
+                                        "original_price": 35.21,
+                                        "price": 35.21,
+                                        "pricing_details": {
+                                            "highlight_style": "default",
+                                            "original_price": 35.21,
+                                            "price": 35.21
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+    },
+    "swimlanes": {
+        "items": [
+            {
+                "id": "4b7a84a3-ef7a-4525-a93b-fe368e147215.9f473bb9-d7cc-4918-b8e8-d00c13d6de05.1af2932c-1a32-4132-85ff-9ba036be100e",
+                "name": "Frequently bought together",
+                "products": [
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "2548",
+                            "contentsUnit": "g",
+                            "contentsValue": "450.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "21.40",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "9.20",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KW11AAE3",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "24.250000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08850124080202",
+                            "pricePerBaseUnit": "53.8889",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "365",
+                            "sku": "901603",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "420.00",
+                            "widthInCm": "9.00"
+                        },
+                        "description": "NESTLe COFFEE-MATE Light is a non-dairy creamer that was made just for coffee. Enjoy a rich, smooth, creamy coffee cup with only 27 calories and less than 1 gram of fat in each serving size (2 teaspoons or 6g). Perfect anytime you want!",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "4abc2f11-feb1-478b-b506-fa3b6df4e4c4",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "4abc2f11-feb1-478b-b506-fa3b6df4e4c4",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124080202.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124080202.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124080202v1.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124080202v2.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124080202v3.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124080202v4.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Coffee-mate lite jar 450g",
+                        "original_price": 24.25,
+                        "packaging_charge": 0,
+                        "price": 24.25,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 24.25,
+                            "packaging_charge": 0,
+                            "price": 24.25
+                        },
+                        "sku": "901603",
+                        "stock_amount": 1,
+                        "tags": [
+                            "deepgro",
+                            "pippi",
+                            "media"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "2521",
+                            "contentsUnit": "g",
+                            "contentsValue": "400.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "19.20",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "8.20",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KW11AAE6",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "17.450000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08850124020000",
+                            "pricePerBaseUnit": "43.6250",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "365",
+                            "sku": "901602",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "400.00",
+                            "widthInCm": "8.40"
+                        },
+                        "description": "The original smooth and delicious non-dairy coffee creamer. Enjoy a delicious, rich, creamy coffee cup with only 33 calories (single serving size - 2 teaspoons or 6g). Perfect anytime you want!",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "de43fb91-e7d1-49cf-a307-6cd90fc88e32",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "de43fb91-e7d1-49cf-a307-6cd90fc88e32",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124020000.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124020000.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124020000v1.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124020000v2.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124020000v3.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124020000v4.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124020000v5.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Coffeemate jar 400g",
+                        "original_price": 17.45,
+                        "packaging_charge": 0,
+                        "price": 17.45,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 17.45,
+                            "packaging_charge": 0,
+                            "price": 17.45
+                        },
+                        "sku": "901602",
+                        "stock_amount": 9,
+                        "tags": [
+                            "deepgro",
+                            "pippi",
+                            "media"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "48",
+                            "contentsUnit": "g",
+                            "contentsValue": "170.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "14.00",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "6.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KW11AAE5",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "9.950000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08850124019967",
+                            "pricePerBaseUnit": "58.5294",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "365",
+                            "sku": "900048",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "170.00",
+                            "widthInCm": "6.00"
+                        },
+                        "description": "The original smooth and delicious non-dairy coffee creamer. Enjoy a delicious, rich, creamy coffee cup with only 33 calories (single serving size - 2 teaspoons or 6g). Perfect anytime you want!",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "07691813-64dd-4e11-8849-cf80796a6641",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "07691813-64dd-4e11-8849-cf80796a6641",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124019967.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124019967.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124019967v1.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124019967v2.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124019967v3.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124019967v4.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8850124019967v5.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Nestle Coffee Mate 170 g",
+                        "original_price": 9.95,
+                        "packaging_charge": 0,
+                        "price": 9.95,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 9.95,
+                            "packaging_charge": 0,
+                            "price": 9.95
+                        },
+                        "sku": "900048",
+                        "stock_amount": 35,
+                        "tags": [
+                            "deepgro",
+                            "pippi",
+                            "media"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "3849527",
+                            "contentsUnit": "g",
+                            "contentsValue": "95.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "15.60",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "6.80",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "62cd3345ca25c6f68c10e789",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "35.210000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08445290145062",
+                            "pricePerBaseUnit": "370.6316",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "365",
+                            "sku": "915974",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "340.00",
+                            "widthInCm": "6.80"
+                        },
+                        "description": "Savour the smooth, well rounded taste of our recipe. A quality instant coffee for all coffeedrinking occasions. Enjoy memorable coffee moments with NESCAFE GOLD. NESCAFE GOLD is a premium instant coffee with a smooth, distinctive flavour and rich aroma. Our recipe contains mountain grown Arabica beans ground 10 times finer, to unlock the soul of the bean. So prepare a cup, sit back and savour the moment with this quality blend.\n\n",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "fe8341fa-83cb-4ce7-aed3-8e3d350d7336",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "fe8341fa-83cb-4ce7-aed3-8e3d350d7336",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_01.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_01.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_02.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_03.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_04.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_05.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_06.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_07.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Nescafe Gold Decaf Rich Aroma \u0026 Smooth Instant Coffee, 95g",
+                        "original_price": 35.21,
+                        "packaging_charge": 0,
+                        "price": 35.21,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 35.21,
+                            "packaging_charge": 0,
+                            "price": 35.21
+                        },
+                        "sku": "915974",
+                        "stock_amount": 7,
+                        "tags": [
+                            "deepgro",
+                            "nesty",
+                            "media",
+                            "nestle"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "3661463",
+                            "contentsUnit": "g",
+                            "contentsValue": "190.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "20.40",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "10.60",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "62dc67c6973180216e878914",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "41.400000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08445290249203",
+                            "pricePerBaseUnit": "217.8947",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "365",
+                            "sku": "509115",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "540.00",
+                            "widthInCm": "8.80"
+                        },
+                        "description": "Description:\n•PACK CONTENT: This pack contains 1 Jar of NESCAFE Classic Instant Coffee Powder \n•100% PURE COFFEE: We carefully combine high quality Robusta beans and slow-roast them to a rich medium-dark perfection, ensuring that every cup of NESCAFE Classic delivers the delightful experience you love!\n•QUICK \u0026 EASY PREPARATION: With its quick-dissolving formula, you can make a delicious cup of coffee in seconds. Be your own coffee artist \u0026 enjoy a delightful coffee experience at home with this instant coffee\n•RICH AROMA \u0026 FLAVOUR: Experience a full-bodied coffee experience with the rich aroma of NESCAFE Classic, awakening your senses with every cup.\n•RICH HERITAGE: With over 75 years of experience, we work with coffee farmers to grow sustainable coffee and deliver the best in class coffee through careful selection, roasting, and blending methods.\n\nIngredients:\nCoffee Beans\n\nStorage Instructions:\n‎Store in a cool, dark, and airtight container.",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "1f3cef3b-9249-4ed2-aa2f-9f9d0121a3d2",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "1f3cef3b-9249-4ed2-aa2f-9f9d0121a3d2",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/691dbd93def2be9b7f0ad78d.png",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/691dbd93def2be9b7f0ad78d.png"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6895a5ff3c1c85c131600eb0.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6895a5ffacb1dc2ab30b8856.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6895a5ffacb1dc2ab30b8857.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6895a5ffacb1dc2ab30b8855.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Nescafe Red Mug Instant Coffee, 190g",
+                        "original_price": 41.4,
+                        "packaging_charge": 0,
+                        "price": 41.4,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 41.4,
+                            "packaging_charge": 0,
+                            "price": 41.4
+                        },
+                        "sku": "509115",
+                        "stock_amount": 7,
+                        "tags": [],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "l",
+                            "brand": "",
+                            "chainProductId": "11073",
+                            "contentsUnit": "l",
+                            "contentsValue": "2.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "24.60",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Returnable",
+                            "lengthInCm": "9.40",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KWHXDSRO",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "12.100000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "06281007120401",
+                            "pricePerBaseUnit": "6.0500",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "5",
+                            "sku": "904709",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "2080.00",
+                            "widthInCm": "14.00"
+                        },
+                        "description": "Product Descriptions:\nRelish your early-morning breakfast cereal with a healthier alternative of Almarai Fresh Milk Full Fat. This 100% pure cow's milk offers a full fat and delicious version of dairy foods. Plus, the milk has zero water, milk powder, and additives, ensuring safe consumption. By including this milk in the regular diet, you pave a clear path towards healthy living. Enclosed in a practical bottle with an easy-grip handle, the fresh cow's milk enables effortless dispensing and consumption.\n\nIngredients: \nFresh Cow's Milk, Vitamin A, Vitamin D3. Min 3.0% Fat, Min 8.5% Non Fat Solids, Standardized And Pasteurised,. 100% Pure Fresh Cow'S Milk. Keep Refrigerated (5℃ Or Below).\n\nStorage Condition:\nKeep it refrigerated",
+                        "discount": 50,
+                        "discount_percentage": 50,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "d6bef7f6-f2bf-4c1f-af23-e36bd615ccd0",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 50%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "c0b39be8-d43c-418a-ad0e-7e5799922dfa",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "c0b39be8-d43c-418a-ad0e-7e5799922dfa",
+                        "image_url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images_2024/Almarai/6281007120401.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images_2024/Almarai/6281007120401.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Almarai Fresh Full Fat Milk, 2L",
+                        "offer_text": "Save 50%",
+                        "original_price": 12.1,
+                        "packaging_charge": 0,
+                        "price": 6.05,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 12.1,
+                            "packaging_charge": 0,
+                            "price": 6.05
+                        },
+                        "sku": "904709",
+                        "stock_amount": 13,
+                        "tags": [
+                            "deepgro",
+                            "skwlfresh",
+                            "full",
+                            "tweek",
+                            "media",
+                            "almarai",
+                            "style",
+                            "newgro",
+                            "campaign-d6bef7f6-f2bf-4c1f-af23-e36bd615ccd0"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "7156674",
+                            "contentsUnit": "g",
+                            "contentsValue": "289.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "7.00",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "17.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KW00ZOA0",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "33.500000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "00050000388257",
+                            "pricePerBaseUnit": "115.9170",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "924312",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "330.00",
+                            "widthInCm": "7.00"
+                        },
+                        "description": "Coffee mate Sugar Free French Vanilla flavor coffee creamer is the classic way to create a delicious cup of creamy vanilla perfection – without the sugar! The perfect way to transform your everyday cup, the creamy, rich taste of Coffeemate will give you a flavorful lift that gets you going. Stir in the amazing goodness for a sensational sip that’s lactose-free and cholesterol free. Whether you’re sharing with a friend or taking a moment to recharge, the rich, creamy taste of Coffeemate Sugar Free French Vanilla is a great way to wake up your cup.",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "39a0cad1-d01a-41e2-ba99-f3a9f4aff65b",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "39a0cad1-d01a-41e2-ba99-f3a9f4aff65b",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products/KW_906495.jpeg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products/KW_906495.jpeg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-qatar/Products/QR_912971.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Nestle Coffeemate Sugar Free French Vanilla Coffee Mate Bottle, 452.2g",
+                        "original_price": 33.5,
+                        "packaging_charge": 0,
+                        "price": 33.5,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 33.5,
+                            "packaging_charge": 0,
+                            "price": 33.5
+                        },
+                        "sku": "924312",
+                        "stock_amount": 7,
+                        "tags": [
+                            "west",
+                            "teams",
+                            "eidshopcoffeetea"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "462688",
+                            "contentsUnit": "g",
+                            "contentsValue": "250.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "21.00",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Returnable",
+                            "lengthInCm": "13.80",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KW4J35XL",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "100",
+                            "originalPrice": "36.200000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "05285000910220",
+                            "pricePerBaseUnit": "1.4480",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "730",
+                            "sku": "907099",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "250.00",
+                            "widthInCm": "7.60"
+                        },
+                        "description": "Indulge in the naturally sweet taste of Steviana Sweetener. Perfectly packaged in 100 individual sachets and amounting to 250 g, this calorie-free sweetener is made from high-grade, 100% natural Stevia extract - an ideal choice for those aiming for a healthier lifestyle! It has a delicious sweet flavor without the bitterness commonly associated with artificial sweeteners. Steviana is conveniently portable and portion-controlled, ensuring the right sweetness for your daily cup of coffee, tea, or any beverage of choice. Moreover, it's gluten-free, vegan-friendly, and safe for diabetics, making it a wholesome addition to your daily diet.\n\nHow to Use:\n- Open the packet of Steviana Sweetener.\n- Pour the desired quantity of sweetener into your drinks or dishes. One sachet typically sweetens one cup of beverage.\n- Stir well until the sweetener is fully dissolved.\n- Adjust the quantity to taste, should you prefer a less or more sweetened result.",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "957111bb-e686-4a3b-944f-fd07c994f798",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "957111bb-e686-4a3b-944f-fd07c994f798",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6926e50d58e2d71dfde621ab.png",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6926e50d58e2d71dfde621ab.png"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/Lulu_Web_Scrapped/5285000910220.0_1.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Steviana Sweetener 2.5 g x 100 Pcs",
+                        "original_price": 36.2,
+                        "packaging_charge": 0,
+                        "price": 36.2,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 36.2,
+                            "packaging_charge": 0,
+                            "price": 36.2
+                        },
+                        "sku": "907099",
+                        "stock_amount": 32,
+                        "tags": [
+                            "media",
+                            "eidsbest",
+                            "esf"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "1361503",
+                            "contentsUnit": "g",
+                            "contentsValue": "289.10",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "23.20",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "5.20",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KWS82SCV",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "33.500000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "00050000349340",
+                            "pricePerBaseUnit": "115.8769",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "503677",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "300.01",
+                            "widthInCm": "4.60"
+                        },
+                        "description": "Coffee mate Sugar Free Hazelnut flavour coffee creamer is the perfect addition to create a delicious cup of nutty flavour without the sugar. Rich and creamy, this Hazelnut creamer is a smooth sip that pleases every palette. Stir in the nutty flavour of Hazelnut anytime for a classic cup that's lactose-free and cholesterol free. With Coffee-mate non-dairy creamer, you create your perfect cup every time by adding just the right amount of flavour morning, noon or night. Whether you're sharing with a friend or taking a moment to recharge, the rich, creamy taste of Coffee-mate Sugar Free Hazelnut is the a great way to wake up your cup of coffee!",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "b6e677b1-f81b-4a04-8c53-23bd4f5e1586",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "b6e677b1-f81b-4a04-8c53-23bd4f5e1586",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6810b55f9c8b4d71cf5fe863.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6810b55f9c8b4d71cf5fe863.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/684fbccf810598b63f67a8ae.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/684fbcd0810598b63f67a8af.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/684fbcd0810598b63f67a8b0.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/684fbcd1810598b63f67a8b1.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/684fbcd1810598b63f67a8b2.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/684fbcd2810598b63f67a8b3.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Nestle Coffeemate Sugar Free Hazelnut Coffee Creamer 10.2 oz",
+                        "original_price": 33.5,
+                        "packaging_charge": 0,
+                        "price": 33.5,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 33.5,
+                            "packaging_charge": 0,
+                            "price": 33.5
+                        },
+                        "sku": "503677",
+                        "stock_amount": 4,
+                        "tags": [
+                            "west",
+                            "teams",
+                            "eidshopcoffeetea"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "1358479",
+                            "contentsUnit": "g",
+                            "contentsValue": "20.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "21.40",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "11.20",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KW7L7J04",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "30",
+                            "originalPrice": "45.000000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08850124085917,06294017129265",
+                            "pricePerBaseUnit": "75.0000",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "503635",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "640.00",
+                            "widthInCm": "21.00"
+                        },
+                        "description": "Enjoy A Rich Cup of Coffee, Perfectly Sweetened with the Right Balance of Creamer To Suit All Coffee Lovers' Taste.\n\nIngredients: Sugar, Coffee Creamer: [Glucose Syrup, Hydrogenated Palm Kernel Oil, Sodium Caseinate (Milk Protein), Acidity Regulators (E340Ii, E331Iii), Stabilizers From Synthetic Origin (E452I, E451I), Emulsifiers of Plant Origin (E471, E472E), Anticaking Agent (E551), Salt,Natural Identical Dairy Flavors] Instant Coffee Powder, Natural Identical Flavors (Brown Sugar and Coffee).\n\nStorage: Ambient-Food\nDietary Information: Vegetarian",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "b08cf60f-7103-4b23-91f3-0e2c89c37855",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "b08cf60f-7103-4b23-91f3-0e2c89c37855",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6ebb6d33327cffdff58ec.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/67b6ebb6d33327cffdff58ec.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/66586dc4484edf64ce6819bf.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/66586dccebcc5f783ebf05d7.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/66586dd4ebcc5f783ebf05d8.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/66586ddd0ce5ce1afd1492b3.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/66586de90ce5ce1afd1492b4.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/66586df3484edf64ce6819c0.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/66586dfe484edf64ce6819c1.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Nescafe 3In1 Classic Coffee Mix 20 g X 30 pcs",
+                        "original_price": 45,
+                        "packaging_charge": 0,
+                        "price": 45,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 45,
+                            "packaging_charge": 0,
+                            "price": 45
+                        },
+                        "sku": "503635",
+                        "stock_amount": 2,
+                        "tags": [
+                            "deepgro",
+                            "nesty",
+                            "media",
+                            "nestle"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "1358493",
+                            "contentsUnit": "g",
+                            "contentsValue": "425.20",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "15.99",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "15.99",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "EG9L8DKY",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "33.500000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "02200002766531,00050000314744",
+                            "pricePerBaseUnit": "78.7865",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "501501",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "808.80",
+                            "widthInCm": "15.99"
+                        },
+                        "description": "Coffee-Mate Hazelnut flavour coffee creamer is a delicious way to create a delicious cup of nutty goodness. Rich and creamy Hazelnut is lactose-free and gives you a sweet sip to create your perfect cup of velvety goodness morning, noon or night. Whether starting your day or taking a moment to recharge, the rich, creamy taste of Coffee Mate Hazelnut is the perfect way to wake up your cup.",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "1c9e1df6-6108-4eaf-948c-a661d83d85d8",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "1c9e1df6-6108-4eaf-948c-a661d83d85d8",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores-jo/Item%20Images/JO-50000314744.PNG",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-jo/Item%20Images/JO-50000314744.PNG"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6811d5eeccf8140c804dbcf6.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6811d5eeccf8140c804dbcf7.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6811d5efccf8140c804dbcf8.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6811d5efccf8140c804dbcf9.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6811d5efccf8140c804dbcfa.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Coffee Mate Hazelnut 425 G",
+                        "original_price": 33.5,
+                        "packaging_charge": 0,
+                        "price": 33.5,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 33.5,
+                            "packaging_charge": 0,
+                            "price": 33.5
+                        },
+                        "sku": "501501",
+                        "stock_amount": 4,
+                        "tags": [
+                            "west",
+                            "teams",
+                            "eidshopcoffeetea"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "bag",
+                            "brand": "",
+                            "chainProductId": "5275982",
+                            "contentsUnit": "bags",
+                            "contentsValue": "100.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "17.00",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "19.40",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "640eebd6f7cec722fe336b80",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "34.350000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "06281006701205,08720608614011",
+                            "pricePerBaseUnit": "0.3435",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "514169",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "300.00",
+                            "widthInCm": "7.40"
+                        },
+                        "description": "Lipton Yellow Label Black Tea has real tea leaves specially blended to enjoy hot or iced. Take a sip and let our tea brighten your day, uplift your mood and awaken you to what really matters. Lipton Yellow Label Black Tea Bags has real tea leaves specially blended to enjoy hot or iced. Our Master Blenders have crafted a delicious blend that includes carefully selected and fresh-pressed tea leaves from the best tea gardens in the world. Lipton Yellow Label Black Tea is made with real tea leaves that have been specially blended to enjoy as a cup of hot tea or iced tea. To enjoy iced, simply brew 4 tea bags of Lipton black tea with 1 quart boiling water, brew 3 minutes, sweeten, and add 3 quarts of fresh cold water and ice. Then sip and let great-tasting Lipton black tea brighten your day! Best stored in a cool and dry place. Thomas Lipton was a man on a mission – to share his passion for tea around the world. He believed that everyone deserved high quality, great tasting tea. And over 120 years later, that belief is still what drives us – inspiring more flavors, more varieties and more love than ever before. All our tea bags are 100% sustainably sourced, which translates into ensuring decent wages for tea farmers around the world together with access to quality housing, education and medical care. Your tea is their brighter future",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "48846662-778a-48d3-a7e0-3d712586d981",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "48846662-778a-48d3-a7e0-3d712586d981",
+                        "image_url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/UAE/tMart/8720608614011.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/UAE/tMart/8720608614011.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/6659adc90b396d48142da0ed.gif"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/UAE/tMart/8720608614011_1.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/UAE/tMart/8720608614011_2.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/UAE/tMart/8720608614011_3.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/UAE/tMart/8720608614011_4.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/UAE/tMart/8720608614011_5.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/UAE/tMart/8720608614011_6.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Lipton Yellow Label Tea Bags, 2g, 100 Bags",
+                        "original_price": 34.35,
+                        "packaging_charge": 0,
+                        "price": 34.35,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 34.35,
+                            "packaging_charge": 0,
+                            "price": 34.35
+                        },
+                        "sku": "514169",
+                        "stock_amount": 22,
+                        "tags": [
+                            "teams",
+                            "nov25tpro",
+                            "lipton",
+                            "purplefriday",
+                            "purplefri",
+                            "ikeaz",
+                            "sadran",
+                            "chezny"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "l",
+                            "brand": "",
+                            "chainProductId": "865513",
+                            "contentsUnit": "l",
+                            "contentsValue": "1.50",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "30.80",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "25.80",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KW0KU8O3",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "6",
+                            "originalPrice": "11.500000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "06297000611013",
+                            "pricePerBaseUnit": "0.7711",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "364",
+                            "sku": "909915",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "9200.00",
+                            "widthInCm": "17.20"
+                        },
+                        "description": "• Bottled drinking water to quench your thirst on the go\n• Enriched with minerals that offer multiple health benefits\n• Compact and lightweight bottle to add value to your handbag or backpack\n• Contains pure and fresh water to keep you hydrated all day long\n• Features a tight-fitting lid to prevent spillage\n• Tactfully designed to enable convenient handling\n• Hygienically packed to ensure only safe and clean water reaches you\n• Easy on-the-go hydration makes it perfect for taking to work, long travels, or school",
+                        "discount": 50,
+                        "discount_percentage": 50,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "d6bef7f6-f2bf-4c1f-af23-e36bd615ccd0",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 50%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "26296540-180a-404b-a5ee-55c06b34fe26",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "26296540-180a-404b-a5ee-55c06b34fe26",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4618a51393f1428ceb.png",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4618a51393f1428ceb.png"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4718a51393f1428cec.gif"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Mai Dubai Drinking Water 1.5 ltr x 6 Pcs",
+                        "offer_text": "Save 50%",
+                        "original_price": 11.5,
+                        "packaging_charge": 0,
+                        "price": 5.75,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 11.5,
+                            "packaging_charge": 0,
+                            "price": 5.75
+                        },
+                        "sku": "909915",
+                        "stock_amount": 109,
+                        "tags": [
+                            "deepgro",
+                            "maishop",
+                            "mai",
+                            "tweek",
+                            "maidubai",
+                            "campaign-d972c941-0c65-47d8-98d6-59bc8f87f889",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-trigger",
+                            "campaign-d6bef7f6-f2bf-4c1f-af23-e36bd615ccd0"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "7156665",
+                            "contentsUnit": "g",
+                            "contentsValue": "425.20",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "15.99",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "15.99",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "EG5827L3",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "33.500000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "00050000207084",
+                            "pricePerBaseUnit": "78.7865",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "924310",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "809.18",
+                            "widthInCm": "15.99"
+                        },
+                        "description": "Coffeemate with French Vanilla flavour is the perfect way to create a delicious cup of creamy, vanilla perfection. Stir in Coffeemate for a delicious sip that’s both lactose and cholesterol-free. With Coffeemate powdered non-dairy creamer, you create your perfect cup every time by adding just the right amount of flavour. Whether you’re starting your day or taking a moment to recharge, the rich taste of Coffeemate French Vanilla has the exceptional flavour to wake up your cup!",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "3e8a7d18-2e0a-4dfb-8584-6f344a8ab7e7",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "3e8a7d18-2e0a-4dfb-8584-6f344a8ab7e7",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores-qatar/Products/QR_919813.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-qatar/Products/QR_919813.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Coffeemate French Vanilla Creamer Jar, 425.2g",
+                        "original_price": 33.5,
+                        "packaging_charge": 0,
+                        "price": 33.5,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 33.5,
+                            "packaging_charge": 0,
+                            "price": 33.5
+                        },
+                        "sku": "924310",
+                        "stock_amount": 3,
+                        "tags": [
+                            "west",
+                            "teams",
+                            "eidshopcoffeetea"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "6618320",
+                            "contentsUnit": "g",
+                            "contentsValue": "190.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "18.80",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "8.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "6329ccdd0f90fde4b5482661",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "28.170000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "07891000361917",
+                            "pricePerBaseUnit": "148.2632",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "365",
+                            "sku": "922093",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "620.00",
+                            "widthInCm": "9.40"
+                        },
+                        "description": "Description :\n• Nescafé Classic Coffee is a popular instant coffee brand that has been enjoyed by coffee lovers worldwide for decades. \n• With its rich aroma and smooth taste, Nescafé Classic has become a go-to choice for those seeking a convenient and delicious coffee experience.\n\nIngredients : • Coffee Beans.\n\nHow to use : \n• Boil water and let it cool for a moment.\n•  Add 1 or 2 teaspoons of Nescafé Classic Coffee into a cup.\n• Pour hot water over the coffee and stir well.\n• Add sugar and milk according to your taste preferences.\n• Enjoy your cup of Nescafé Classic Coffee!\n\nStorage Instructions  : Store in a cool and dry place.",
+                        "discount": 0,
+                        "discount_percentage": 0,
+                        "discount_text": "",
+                        "display_tags": [],
+                        "global_catalog_id": "e76cc53d-d6b6-408d-8c60-a973bf0d12fe",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "e76cc53d-d6b6-408d-8c60-a973bf0d12fe",
+                        "image_url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images_2024/UAE_Tmart/UAE_7891000361917_01%20(1).png",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images_2024/UAE_Tmart/UAE_7891000361917_01%20(1).png"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images_2024/UAE_Tmart/UAE_7891000361917_01%20(2).png"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Nescafe Classic Coffee Jar, 190g",
+                        "original_price": 28.17,
+                        "packaging_charge": 0,
+                        "price": 28.17,
+                        "pricing_details": {
+                            "highlight_style": "default",
+                            "original_price": 28.17,
+                            "packaging_charge": 0,
+                            "price": 28.17
+                        },
+                        "sku": "922093",
+                        "stock_amount": 7,
+                        "tags": [],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "l",
+                            "brand": "",
+                            "chainProductId": "4015",
+                            "contentsUnit": "l",
+                            "contentsValue": "1.50",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "25.20",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "17.80",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KWYW7IJC",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "6",
+                            "originalPrice": "9.250000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "06291100850211,06291105812955",
+                            "pricePerBaseUnit": "0.7722",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "363",
+                            "sku": "903037",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "9260.16",
+                            "widthInCm": "26.20"
+                        },
+                        "description": "Product Descriptions: \nQuench your thirst with the Al Ain Bottled Drinking Water that helps you beat the heat in hot summer days. The water is harvested from the pure water bodies that give it a crisp and refreshing taste. This Al Ain bottled water is naturally filtered and is enriched with the goodness of calcium, magnesium, potassium, and various minerals that keeps you energized and hydrated for a prolonged period. The pleasant taste of this water gives you pure joy and satisfaction of being hydrated. The low sodium content in this water makes it a perfect choice for people with blood pressure issues.\n\nAdded Minerals:\nThis Al Ain bottled water is infused with various minerals that keep you hydrated for an extended period. The distinctive taste of the water comes naturally, thanks to the pure resources.\n\nSafe Packaging:\nThis Al Ain drinking water comes in a bottled pack that is made from food-grade materials, making it safe to use. The bottle is uniquely designed to give you a comfortable grip while drinking. The compact form makes it convenient to store and carry.",
+                        "discount": 50,
+                        "discount_percentage": 50,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "d6bef7f6-f2bf-4c1f-af23-e36bd615ccd0",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 50%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "c1d5d1d1-1a3d-48b6-b9a6-adf74467ab5f",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "c1d5d1d1-1a3d-48b6-b9a6-adf74467ab5f",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b32fa8e02a2c0ee6d55fb7.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/67b32fa8e02a2c0ee6d55fb7.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/67b32fa9e02a2c0ee6d55fb8.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/67b32faae02a2c0ee6d55fb9.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/67b32fabe02a2c0ee6d55fba.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/67b32fabe02a2c0ee6d55fbb.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Al Ain Bottled Drinking Water, 6x1.5L",
+                        "offer_text": "Save 50%",
+                        "original_price": 9.25,
+                        "packaging_charge": 0,
+                        "price": 4.62,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 9.25,
+                            "packaging_charge": 0,
+                            "price": 4.62
+                        },
+                        "sku": "903037",
+                        "stock_amount": 57,
+                        "tags": [
+                            "alainwatr",
+                            "alainw",
+                            "ainwater",
+                            "tweek",
+                            "ainwatr",
+                            "campaign-53621b0f-fb0c-4ddd-b6aa-79ca032f0075",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-trigger",
+                            "campaign-d6bef7f6-f2bf-4c1f-af23-e36bd615ccd0"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "l",
+                            "brand": "",
+                            "chainProductId": "865515",
+                            "contentsUnit": "ml",
+                            "contentsValue": "500.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "22.80",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "27.60",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KW8G7B9V",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "12",
+                            "originalPrice": "10.500000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "06297000611044",
+                            "pricePerBaseUnit": "1.1417",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "364",
+                            "sku": "909916",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "6000.00",
+                            "widthInCm": "20.20"
+                        },
+                        "description": "Keep yourself hydrated and rejuvenated by consuming the Mai Dubai Drinking Water. This water is bottled at the source, and it undergoes the highest standards of quality processing to offer a balanced taste in every sip. It comes in sturdy bottle packaging for durability. Packed with low sodium levels, this crisp-tasting water is formulated to ensure healthy consumption. It offers the perfect balance of minerals to boost your immune system. Moreover, this drinking water is free of caffeine and any added flavours to ensure quality consumption always. It comes in a travel-friendly size to keep you hydrated during casual outings, picnics, and outdoor travels. Did you know? Nearly 97% of the world's water is salty or otherwise undrinkable!\n\nBenefits:\nThe Mai Dubai Drinking Water contains calcium, magnesium, sodium, potassium, bicarbonates, sulphate, and nitrate chloride to offer multiple health benefits. Additionally, regular consumption of water keeps you healthy and active.\n\nStorage:\nStore it in a cool and dry place to ensure extended use. Avoid exposure to extreme heat and sunlight to enjoy consumption in its best form.",
+                        "discount": 34,
+                        "discount_percentage": 34,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "d972c941-0c65-47d8-98d6-59bc8f87f889",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 35%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "335be5e2-1f8f-42bb-bf91-d9e88045fbe5",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "335be5e2-1f8f-42bb-bf91-d9e88045fbe5",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4218a51393f1428cdf.png",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4218a51393f1428cdf.png"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/690b7f4318a51393f1428ce0.gif"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Mai Dubai Drinking Water 500 ml x 12 Pcs",
+                        "offer_text": "Save 35%",
+                        "original_price": 10.5,
+                        "packaging_charge": 0,
+                        "price": 6.85,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 10.5,
+                            "packaging_charge": 0,
+                            "price": 6.85,
+                            "teaser": {
+                                "price": 6.75,
+                                "type": "tpro"
+                            }
+                        },
+                        "sku": "909916",
+                        "stock_amount": 103,
+                        "tags": [
+                            "oct25tpro",
+                            "nov25tpro",
+                            "mai",
+                            "tweek",
+                            "sep25tpro",
+                            "maidubai",
+                            "dec25tpro",
+                            "campaign-d972c941-0c65-47d8-98d6-59bc8f87f889",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-trigger",
+                            "campaign-7942b540-b774-497c-adc2-6442b3069c39",
+                            "campaign-8d316735-7cf6-48d8-ae0e-84ad12c62c51"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    }
+                ],
+                "tracking": {
+                    "tracking_id": "9f473bb9-d7cc-4918-b8e8-d00c13d6de05.1af2932c-1a32-4132-85ff-9ba036be100e"
+                }
+            },
+            {
+                "id": "4b7a84a3-ef7a-4525-a93b-fe368e147215.1c4ae3f9-0aac-4d3a-b0c3-27673fa9c07c.1af2932c-1a32-4132-85ff-9ba036be100e",
+                "name": "Shop more for less",
+                "products": [
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "false",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "12519923",
+                            "contentsUnit": "kg",
+                            "contentsValue": "1.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "20.60",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "11.80",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KWS1G427",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "35.000000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08850124074553",
+                            "pricePerBaseUnit": "35.0000",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "934076",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "1000.00",
+                            "widthInCm": "18.60"
+                        },
+                        "description": "Indulge in the smooth and creamy taste of Coffee Mate Creamer. This 1kg pack is perfect for coffee lovers who appreciate a rich, velvety finish to their brew. Made from high-quality ingredients, it's a delightful way to enhance your coffee experience. Easy to use and store, it's perfect for both home and office use. Just a spoonful can transform your cup of joe into a coffeehouse-style treat. Enjoy the luxury of a creamy, delicious coffee every day with Coffee Mate Creamer.",
+                        "discount": 45,
+                        "discount_percentage": 45,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "10285f3f-cce6-4467-977e-d2c6c79ef006",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 45%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "04420a9f-5fb6-45fe-ad96-484bf528c28d",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "04420a9f-5fb6-45fe-ad96-484bf528c28d",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/62fc855c0c0603355641b497.png",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/62fc855c0c0603355641b497.png"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores-qatar/Products/QR_912462.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Coffee Mate Creamer 1 kg",
+                        "offer_text": "Save 45%",
+                        "original_price": 35,
+                        "packaging_charge": 0,
+                        "price": 19.25,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 35,
+                            "packaging_charge": 0,
+                            "price": 19.25
+                        },
+                        "sku": "934076",
+                        "stock_amount": 6,
+                        "tags": [
+                            "purplefriday",
+                            "purplefri",
+                            "ikeaz"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "370924",
+                            "contentsUnit": "g",
+                            "contentsValue": "16.50",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "6.20",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Returnable",
+                            "lengthInCm": "24.20",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KWVXMBNF",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "30",
+                            "originalPrice": "25.300000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "09555021512571",
+                            "pricePerBaseUnit": "46.0000",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "545",
+                            "sku": "906553",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "580.00",
+                            "widthInCm": "21.00"
+                        },
+                        "description": "Description:\n• Premium Blend: Enjoy the rich and robust flavor of Alicafe French Roast Instant Coffee, crafted from a blend of premium Arabica and Robusta beans for a satisfying cup every time.\n• Convenient Sachets: Each sachet contains 18.5g of coffee powder, allowing for quick and easy preparation of your favorite brew, whether at home, in the office, or on the go.\n• Artisanal Roasting: Immerse yourself in the expertise of Alicafe's artisanal roasting process, meticulously developed to extract the best characteristics from each coffee bean, ensuring a well-balanced and full-flavored coffee experience.\n• French Roast Profile: Indulge in the deep, full-bodied flavor profile of Alicafe French Roast, featuring notes of dark chocolate and a hint of smokiness, reminiscent of a traditional French roast coffee.\n• Made in Malaysia: Experience the quality and authenticity of Malaysian coffee culture with Alicafe French Roast Instant Coffee, a blend that caters to the discerning palate of coffee enthusiasts worldwide.",
+                        "discount": 10,
+                        "discount_percentage": 10,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "1698fb5c-4989-4148-a6c4-96a116fcd783",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 10%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "06858804-0715-4b04-b50b-df4efbf1b252",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "06858804-0715-4b04-b50b-df4efbf1b252",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_9555021512571.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_9555021512571.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/Regional_Images/Lulu_Web_Scrapped/9555021512571.0_1.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Alicafe Italian Roast 16.5 g x 30 Pcs",
+                        "offer_text": "Save 10%",
+                        "original_price": 25.3,
+                        "packaging_charge": 0,
+                        "price": 22.77,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 25.3,
+                            "packaging_charge": 0,
+                            "price": 22.77,
+                            "teaser": {
+                                "price": 22.26,
+                                "type": "tpro"
+                            }
+                        },
+                        "sku": "906553",
+                        "stock_amount": 13,
+                        "tags": [
+                            "deepgro",
+                            "media",
+                            "dec25tpro",
+                            "campaign-7942b540-b774-497c-adc2-6442b3069c39",
+                            "campaign-8d316735-7cf6-48d8-ae0e-84ad12c62c51",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-trigger",
+                            "campaign-1698fb5c-4989-4148-a6c4-96a116fcd783"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "brand": "",
+                            "chainProductId": "5546192",
+                            "contentsUnit": "",
+                            "contentsValue": "0.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "0.00",
+                            "isPackagedFood": "false",
+                            "lengthInCm": "0.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "aeA5Z59Z",
+                            "maximumSalesQuantity": "0",
+                            "numberOfUnits": "1",
+                            "originalPrice": "21.000000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "1",
+                            "shelfLifeInDays": "0",
+                            "sku": "U5T49J",
+                            "sold_by_weight": "false",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "",
+                            "weightValue": "0.00",
+                            "widthInCm": "0.00"
+                        },
+                        "description": "Lipton Cardamom Black x 25 Tea Bags Pack of 2\n",
+                        "discount": 20,
+                        "discount_percentage": 20,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "71d7c620-a6d8-4f5a-84ca-63694f46ebd0",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 20%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "0c767938-bf8d-4afd-9c15-09cac16790d0",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "0c767938-bf8d-4afd-9c15-09cac16790d0",
+                        "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/90e0e6f9-824f-4c4e-a357-01c5294dc089.png",
+                        "image_urls": [
+                            {
+                                "url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/90e0e6f9-824f-4c4e-a357-01c5294dc089.png"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Lipton Cardamom Black x 25 Tea Bags Pack of 2",
+                        "offer_text": "Save 20%",
+                        "original_price": 21,
+                        "packaging_charge": 0,
+                        "price": 16.8,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 21,
+                            "packaging_charge": 0,
+                            "price": 16.8
+                        },
+                        "sku": "U5T49J",
+                        "stock_amount": 12,
+                        "tags": [
+                            "deepgro",
+                            "teams",
+                            "liptonsb",
+                            "combo"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "4990",
+                            "contentsUnit": "g",
+                            "contentsValue": "52.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "17.80",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "9.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "KWMR53B1",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "26.650000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08711000357934",
+                            "pricePerBaseUnit": "410.0000",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "334",
+                            "sku": "903904",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "52.00",
+                            "widthInCm": "4.20"
+                        },
+                        "description": "L'Or Espresso Forza Intensity 9 Is An Aluminium Coffee Capsules 1 Pack Of 10 Capsules (10 Drinks) And Nespresso Compatible. L'Or Has Created A New Generation Of Aluminium Capsules, Specifically Designed To Be Used With Nespresso Coffee Machines. Let Yourself Be Captivated By Intense And Aromatic Espressos, With An Indulgent Creamy Layer. L'Or - Why Pursue Anything Else Than Gold?",
+                        "discount": 20,
+                        "discount_percentage": 20,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "85bd9465-34e4-417e-9a5b-55fd0bec7cc8",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 20%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "113a6135-a8d7-41e5-9822-f661d1aae160",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "113a6135-a8d7-41e5-9822-f661d1aae160",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8711000357934.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8711000357934.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8711000357934v1.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8711000357934v2.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8711000357934v3.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8711000357934v5.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8711000357934v6.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "L'Or Espresso Coffee Capsules Forza 52 g x 10 pcs",
+                        "offer_text": "Save 20%",
+                        "original_price": 26.65,
+                        "packaging_charge": 0,
+                        "price": 21.32,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 26.65,
+                            "packaging_charge": 0,
+                            "price": 21.32
+                        },
+                        "sku": "903904",
+                        "stock_amount": 3,
+                        "tags": [
+                            "deepgro",
+                            "teams",
+                            "lorr",
+                            "eidshopcoffeetea",
+                            "media",
+                            "eidsbest",
+                            "campaign-85bd9465-34e4-417e-9a5b-55fd0bec7cc8",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-trigger"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "false",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "13107658",
+                            "contentsUnit": "g",
+                            "contentsValue": "54.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "0.00",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "0.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "691c56e981bdd957ebfcff4d",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "77.300000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "00680275058298",
+                            "pricePerBaseUnit": "1145.1852",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "1",
+                            "shelfLifeInDays": "572",
+                            "sku": "934762",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "",
+                            "weightValue": "0.00",
+                            "widthInCm": "0.00"
+                        },
+                        "description": "This beautiful organic tea red premium holiday collection gift tin is a delightful way to enjoy the festive season. There's 36 tea bag sachets per tin.",
+                        "discount": 20,
+                        "discount_percentage": 20,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "eaff1127-f7b8-496d-97b1-9e1871c11860",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 20%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "12cff116-494c-45dd-978c-a847b9cd63ff",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "12cff116-494c-45dd-978c-a847b9cd63ff",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/691c56e21b7a6e7591efdba5.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/691c56e21b7a6e7591efdba5.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "English Tea Shop Organic Premium Holiday Collection Snowflake Red Gift Tin, 54g",
+                        "offer_text": "Save 20%",
+                        "original_price": 77.3,
+                        "packaging_charge": 0,
+                        "price": 61.84,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 77.3,
+                            "packaging_charge": 0,
+                            "price": 61.84,
+                            "teaser": {
+                                "price": 54.11,
+                                "type": "tpro"
+                            }
+                        },
+                        "sku": "934762",
+                        "stock_amount": 5,
+                        "tags": [
+                            "campaign-20b84fbd-a56a-461d-bf7e-a60e75fb864f",
+                            "campaign-trigger",
+                            "campaign-eaff1127-f7b8-496d-97b1-9e1871c11860",
+                            "campaign-b0cee126-a152-48ec-8a43-1ddc544e3820",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-80881d1d-4152-4ecd-8abe-165fba74b9ef",
+                            "campaign-211604e9-5f97-4270-bde9-7b4f3a780ee4"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "brand": "",
+                            "chainProductId": "3938115",
+                            "contentsUnit": "",
+                            "contentsValue": "0.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "0.00",
+                            "isPackagedFood": "false",
+                            "lengthInCm": "0.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "ae5JYO3K",
+                            "maximumSalesQuantity": "0",
+                            "numberOfUnits": "1",
+                            "originalPrice": "60.000000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "K3H7WN",
+                            "sold_by_weight": "false",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "",
+                            "weightValue": "0.00",
+                            "widthInCm": "0.00"
+                        },
+                        "description": "",
+                        "discount": 5,
+                        "discount_percentage": 5,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "71d7c620-a6d8-4f5a-84ca-63694f46ebd0",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 5%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "1566b766-b04d-4af3-a145-035e2a4d24eb",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "1566b766-b04d-4af3-a145-035e2a4d24eb",
+                        "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/99bf60ba-c819-4c39-a9f0-042afb3e1ff4.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/99bf60ba-c819-4c39-a9f0-042afb3e1ff4.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Davidoff Rich Instant Coffee 100 g + Davidoff Rich Instant Coffee 100 g",
+                        "offer_text": "Save 5%",
+                        "original_price": 60,
+                        "packaging_charge": 0,
+                        "price": 57,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 60,
+                            "packaging_charge": 0,
+                            "price": 57
+                        },
+                        "sku": "K3H7WN",
+                        "stock_amount": 2,
+                        "tags": [
+                            "deepgro",
+                            "davidoff",
+                            "combo",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-71d7c620-a6d8-4f5a-84ca-63694f46ebd0",
+                            "campaign-11d1c327-38da-4fa0-9dbd-a001ffc24ea3",
+                            "campaign-trigger"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "piece",
+                            "brand": "",
+                            "chainProductId": "8733291",
+                            "contentsUnit": "pieces",
+                            "contentsValue": "1.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "5.60",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "10.80",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "61a5e0f45cc70f5be0b8f897",
+                            "maximumSalesQuantity": "0",
+                            "numberOfUnits": "1",
+                            "originalPrice": "20.500000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "05060169982130",
+                            "pricePerBaseUnit": "16.4000",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "540",
+                            "sku": "927788",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "60.00",
+                            "widthInCm": "6.60"
+                        },
+                        "description": "Spice up your life! All the nostalgic flavours of a gingerbread biscuit with an extra subtle kick of sweet ginger. If you want to take your coffee break to the next level, grab yourself a gingerbread biccie to dunk! Low Calories, Sugar Free, Gluten, Wheat \u0026 Dairy Free. Suitable for Vegans",
+                        "discount": 20,
+                        "discount_percentage": 20,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "eaff1127-f7b8-496d-97b1-9e1871c11860",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 20%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "19c31c34-448b-4d61-ad02-e0b28cd669a2",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "19c31c34-448b-4d61-ad02-e0b28cd669a2",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68837ee18b4d17c9361acee8.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/68837ee18b4d17c9361acee8.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/talabat-nv/UAE/Grocery/5060169982130.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Beanies Ginger Bread Flavour Instant Coffee (Coffee \u0026 Tea)",
+                        "offer_text": "Save 20%",
+                        "original_price": 20.5,
+                        "packaging_charge": 0,
+                        "price": 16.4,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 20.5,
+                            "packaging_charge": 0,
+                            "price": 16.4,
+                            "teaser": {
+                                "price": 14.35,
+                                "type": "tpro"
+                            }
+                        },
+                        "sku": "927788",
+                        "stock_amount": 5,
+                        "tags": [
+                            "greet",
+                            "europe",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-trigger",
+                            "campaign-211604e9-5f97-4270-bde9-7b4f3a780ee4",
+                            "campaign-eaff1127-f7b8-496d-97b1-9e1871c11860",
+                            "campaign-b0cee126-a152-48ec-8a43-1ddc544e3820",
+                            "campaign-20b84fbd-a56a-461d-bf7e-a60e75fb864f"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "4857787",
+                            "contentsUnit": "g",
+                            "contentsValue": "12.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "10.20",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Returnable",
+                            "lengthInCm": "10.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "623d5b8e34c616af085e3728",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "6.400000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08901037010586",
+                            "pricePerBaseUnit": "453.3333",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "730",
+                            "sku": "917303",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "40.00",
+                            "widthInCm": "6.40"
+                        },
+                        "description": "GIRNAR - About us - A yearning to promote and offer world-class teas to our customers, with a passion for excellence was the prime ethos with which Girnar’s foundation was laid. It was the belief and conviction of our Founders that started our adventure and romance with Tea in the year 1978. Production and R \u0026 D. Our R \u0026 D team with food technologists shoulders the responsibility of constant reinvention and strict monitoring of product quality in each output cycle. With the R \u0026 D unit set within our Corporate Head Office, the management partakes in the nuances of what blooms from this core of creative science. While there is a free-hand of innovative ideation, there is also streamlining via scientific fact-checking.",
+                        "discount": 15,
+                        "discount_percentage": 15,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "f52ffe69-878b-4799-8573-025eb4eff00c",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 15%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "1b124961-f905-484f-ad5b-cde01c579bad",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "1b124961-f905-484f-ad5b-cde01c579bad",
+                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8901037010586.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_8901037010586.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Girnar Green Tea Mint (10 Teabags) 12 g",
+                        "offer_text": "Save 15%",
+                        "original_price": 6.4,
+                        "packaging_charge": 0,
+                        "price": 5.44,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 6.4,
+                            "packaging_charge": 0,
+                            "price": 5.44
+                        },
+                        "sku": "917303",
+                        "stock_amount": 10,
+                        "tags": [
+                            "teams",
+                            "bagason",
+                            "eidshopcoffeetea",
+                            "desi",
+                            "eidsbest",
+                            "campaign-f52ffe69-878b-4799-8573-025eb4eff00c",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-trigger"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "baseContentValue": "1",
+                            "baseUnit": "kg",
+                            "brand": "",
+                            "chainProductId": "6519865",
+                            "contentsUnit": "g",
+                            "contentsValue": "95.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "6.00",
+                            "isPackagedFood": "false",
+                            "legalInfo": "Non-Returnable",
+                            "lengthInCm": "15.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "6134ac7955ccebcaa4b8c1f4",
+                            "maximumSalesQuantity": "0",
+                            "net_contents_description": "{\"ar\":\"\",\"en\":\"\",\"ku\":\"\"}",
+                            "numberOfUnits": "1",
+                            "originalPrice": "28.150000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "08714599312940",
+                            "pricePerBaseUnit": "237.0526",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "730",
+                            "sku": "527243",
+                            "sold_by_weight": "false",
+                            "vatRate": "5.00",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "g",
+                            "weightValue": "260.00",
+                            "widthInCm": "7.20"
+                        },
+                        "description": "Description:\n•100% pure instant coffee\n•Prepared from carefully roasted coffee beans for a great taste\n•Rich flavour and aroma fill your senses\n•Perfect ingredient for your cookies, cakes, and more\n•Tightly sealed jar maintains the freshness for long\n\nIngredients:\nCoffee• Preservatives\n\nStorage Instructions:\nStore in a cool and dry place, away from the sunlight",
+                        "discount": 20,
+                        "discount_percentage": 20,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "85bd9465-34e4-417e-9a5b-55fd0bec7cc8",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 20%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "2568352a-387c-4a93-88f1-23db657357a6",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "2568352a-387c-4a93-88f1-23db657357a6",
+                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/670d6f1a088d2ba7e05f0ebf.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/670d6f1a088d2ba7e05f0ebf.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/670d6f1a088d2ba7e05f0ec0.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/670d6f1b088d2ba7e05f0ec1.jpg"
+                            },
+                            {
+                                "url": "https://talabat.dhmedia.io/image/product-information-management/670d6f1b088d2ba7e05f0ec2.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Maxwell House Intense Blend Coffee, 95g",
+                        "offer_text": "Save 20%",
+                        "original_price": 28.15,
+                        "packaging_charge": 0,
+                        "price": 22.52,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 28.15,
+                            "packaging_charge": 0,
+                            "price": 22.52
+                        },
+                        "sku": "527243",
+                        "stock_amount": 3,
+                        "tags": [
+                            "nov25tpro",
+                            "campaign-85bd9465-34e4-417e-9a5b-55fd0bec7cc8",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-trigger"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    },
+                    {
+                        "age_limit": 0,
+                        "attributes": [],
+                        "category_id": "",
+                        "characteristics": {
+                            "ageLimit": "0",
+                            "available": "true",
+                            "brand": "",
+                            "chainProductId": "7615466",
+                            "contentsUnit": "",
+                            "contentsValue": "0.00",
+                            "dosage_information_health_warning": "",
+                            "freshnessGuaranteeInDays": "0",
+                            "heightInCm": "0.00",
+                            "isPackagedFood": "false",
+                            "lengthInCm": "0.00",
+                            "manufacturer_safety_information": "",
+                            "masterCode": "aeHZSD85",
+                            "maximumSalesQuantity": "0",
+                            "numberOfUnits": "1",
+                            "originalPrice": "90.000000",
+                            "pharmacyPrescription": "NONE",
+                            "pieceBarcodes": "",
+                            "restricted_substance_warning": "",
+                            "salesBuffer": "0",
+                            "shelfLifeInDays": "0",
+                            "sku": "9KN1V5",
+                            "sold_by_weight": "false",
+                            "vendor_pos_integrated": "false",
+                            "weightUnit": "",
+                            "weightValue": "0.00",
+                            "widthInCm": "0.00"
+                        },
+                        "description": "",
+                        "discount": 5,
+                        "discount_percentage": 5,
+                        "discount_text": "",
+                        "display_tags": [
+                            {
+                                "campaign_id": "71d7c620-a6d8-4f5a-84ca-63694f46ebd0",
+                                "campaign_type": "Strikethrough",
+                                "style": "default",
+                                "text": "Save 5%",
+                                "type": "campaign"
+                            }
+                        ],
+                        "global_catalog_id": "261a7b86-07d5-4ef5-8d8e-a2a87c8be4ed",
+                        "global_catalog_vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e",
+                        "id": "261a7b86-07d5-4ef5-8d8e-a2a87c8be4ed",
+                        "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/860bdebf-69ce-4c00-ac76-9dbc24f1965a.jpg",
+                        "image_urls": [
+                            {
+                                "url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/860bdebf-69ce-4c00-ac76-9dbc24f1965a.jpg"
+                            },
+                            {
+                                "url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/7ad3eea6-cf21-4ac4-95ae-e2685c80b2ba.jpg"
+                            }
+                        ],
+                        "is_available": true,
+                        "is_sponsored": false,
+                        "name": "Nescafe 3In1 Classic Coffee Mix (20 g X 30 pcs)pack of 2",
+                        "offer_text": "Save 5%",
+                        "original_price": 90,
+                        "packaging_charge": 0,
+                        "price": 85.5,
+                        "pricing_details": {
+                            "highlight_style": "strikethrough",
+                            "original_price": 90,
+                            "packaging_charge": 0,
+                            "price": 85.5
+                        },
+                        "sku": "9KN1V5",
+                        "stock_amount": 1,
+                        "tags": [
+                            "deepgro",
+                            "combo",
+                            "campaign-offer",
+                            "campaign-benefit",
+                            "campaign-71d7c620-a6d8-4f5a-84ca-63694f46ebd0",
+                            "campaign-11d1c327-38da-4fa0-9dbd-a001ffc24ea3",
+                            "campaign-trigger"
+                        ],
+                        "tracking": {
+                            "nmr_ad_id": "",
+                            "query_id": ""
+                        },
+                        "tracking_code": "",
+                        "vendor_id": "0d99e654-e7e8-467c-b401-883105d4873e"
+                    }
+                ],
+                "tracking": {
+                    "tracking_id": "1c4ae3f9-0aac-4d3a-b0c3-27673fa9c07c.1af2932c-1a32-4132-85ff-9ba036be100e"
+                }
+            }
+        ],
+        "page_info": {
+            "last": true,
+            "page_number": 0
+        },
+        "request_id": "1af2932c-1a32-4132-85ff-9ba036be100e"
+    }
+}

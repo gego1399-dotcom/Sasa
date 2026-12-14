@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/shake_sdk_ic_filter"
+        android:id="@+id/shake_sdk_action_filter"
+        android:title="@string/shake_sdk_activity_history_toolbar_filter"
+        app:showAsAction="never"/>
+    <item
+        android:icon="@drawable/shake_sdk_ic_share"
+        android:id="@+id/shake_sdk_action_share"
+        android:title="@string/shake_sdk_activity_history_toolbar_share"
+        app:showAsAction="never"/>
+    <item
+        android:icon="0x7f08022c"
+        android:id="@+id/shake_sdk_action_close"
+        android:title="@string/shake_sdk_toolbar_close"
+        app:showAsAction="always"/>
+</menu>

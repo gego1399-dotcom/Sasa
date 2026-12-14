@@ -1,0 +1,5176 @@
+{
+  "categories": [
+    {
+      "count": 152,
+      "id": "all",
+      "image_url": "https://images.dhmedia.io/image/darkstores/dev-test/search-categories/groceriesVerticalIcon.png",
+      "name": "All"
+    },
+    {
+      "count": 25,
+      "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_instant.png",
+      "name": "Instant"
+    },
+    {
+      "count": 24,
+      "id": "2c3794cc-9e0b-4bfc-9cdd-69a6be60fa54",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_groundcoffee.png",
+      "name": "Ground Coffee"
+    },
+    {
+      "count": 31,
+      "id": "181d98ae-2f7a-462f-b7fe-e0c9b4b7262f",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Categories_Images/URL89.png",
+      "name": "Sachet"
+    },
+    {
+      "count": 2,
+      "id": "fb3051df-41f0-4e71-b015-9f61fe8be078",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/8841ee67-9c07-427a-ac67-41daa8187b47.png",
+      "name": "Toothpaste"
+    },
+    {
+      "count": 22,
+      "id": "9d6f213e-64d7-48be-a9d9-b0bb447e8b9f",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_capsules.png",
+      "name": "Capsules"
+    },
+    {
+      "count": 9,
+      "id": "e22c75b3-6771-405d-ab40-612ca5a05ff8",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Categories_Images/URL93.png",
+      "name": "Turkish & Arabic"
+    },
+    {
+      "count": 5,
+      "id": "f6a84f68-cc7c-4b3f-9406-9037dc1f0b6c",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Categories_Images/URL99.png",
+      "name": "Powdered Cream"
+    },
+    {
+      "count": 3,
+      "id": "eb310990-7301-4163-b480-bc82df56afea",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Category_New_Images/Coffee%20Beans_Coffee%20&%20tea.png",
+      "name": "Coffee Beans"
+    },
+    {
+      "count": 1,
+      "id": "eebcd71a-1c53-47bd-a84e-89bfa4fbbf49",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Category_New_Images/Coffee-accessories.png",
+      "name": "Coffee Accessories"
+    },
+    {
+      "count": 1,
+      "id": "1b450590-8f10-4738-9f6e-514467d7fef4",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Categories_Images/URL94.png",
+      "name": "Black Tea"
+    },
+    {
+      "count": 1,
+      "id": "c9032da9-bcb2-4635-9de9-389860dff87e",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Categories_Images/URL96.png",
+      "name": "Herbal Infusions"
+    },
+    {
+      "count": 1,
+      "id": "7c584cb6-38f4-4bea-876f-b8076ee30663",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Categories_Images/URL95.png",
+      "name": "Green Tea"
+    },
+    {
+      "count": 1,
+      "id": "8dee923b-e2d0-4252-9035-cc2202dfbd70",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/cef6ba12-c954-4310-898c-3bd1d8d60d91.png",
+      "name": "Face Wash"
+    },
+    {
+      "count": 1,
+      "id": "14bc468b-cb62-468c-ab38-9fd56c83099e",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/9fe579f8-22c5-46d9-95f9-4b19d01bcb33.png",
+      "name": "Body Lotion & Creams"
+    },
+    {
+      "count": 17,
+      "id": "5ea8accb-6b7e-4f58-8d27-30c321a5709f",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_icedcoffee.png",
+      "name": "Iced Coffee"
+    },
+    {
+      "count": 3,
+      "id": "ff51f058-6567-4923-b5c8-d338cd9d706b",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_kitchenware.png",
+      "name": "Kitchenware"
+    },
+    {
+      "count": 2,
+      "id": "643d5ba0-2da9-4afa-8151-ea5e280d4a37",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/8ddd2b04-ab19-4fc5-905d-fa825c973a06.png",
+      "name": "Chocolate Bars"
+    },
+    {
+      "count": 1,
+      "id": "cf83321f-2610-48e0-9304-44d57bd75498",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_plainbiscuits.png",
+      "name": "Plain Biscuits"
+    },
+    {
+      "count": 1,
+      "id": "87b581f7-7a63-467b-8436-0f519841d954",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_cups&straws.png",
+      "name": "Cups & Straws"
+    },
+    {
+      "count": 1,
+      "id": "3c7337b4-2f4e-4fb3-8efe-216242c16825",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Images/Categories_Images/URL191.png",
+      "name": "Drinks"
+    }
+  ],
+  "facets": [
+    {
+      "icon": null,
+      "key": "brand",
+      "options": [
+        {
+          "id": " Starbucks Nespresso",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": " Starbucks Nespresso"
+        },
+        {
+          "id": "Al Ameed",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Al Ameed"
+        },
+        {
+          "id": "Alicafe",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Alicafe"
+        },
+        {
+          "id": "ALMARAI",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "ALMARAI"
+        },
+        {
+          "id": "Bangs",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Bangs"
+        },
+        {
+          "id": "Boncafe",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Boncafe"
+        },
+        {
+          "id": "Cafe Najjar",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Cafe Najjar"
+        },
+        {
+          "id": "Coffee Joy",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Coffee Joy"
+        },
+        {
+          "id": "Coffee Mate",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Coffee Mate"
+        },
+        {
+          "id": "Coffee Planet",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Coffee Planet"
+        },
+        {
+          "id": "COLGATE",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "COLGATE"
+        },
+        {
+          "id": "Davidoff",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Davidoff"
+        },
+        {
+          "id": "Illy",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Illy"
+        },
+        {
+          "id": "KitKat",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "KitKat"
+        },
+        {
+          "id": "KOPIKO",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "KOPIKO"
+        },
+        {
+          "id": "LAVAZZA",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "LAVAZZA"
+        },
+        {
+          "id": "Lord Caffe",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Lord Caffe"
+        },
+        {
+          "id": "Maatouk",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Maatouk"
+        },
+        {
+          "id": "Mara",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Mara"
+        },
+        {
+          "id": "Nescafe",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Nescafe"
+        },
+        {
+          "id": "Nescafe Dolce Gusto",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Nescafe Dolce Gusto"
+        },
+        {
+          "id": "Royalford",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Royalford"
+        },
+        {
+          "id": "St. Ives",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "St. Ives"
+        },
+        {
+          "id": "Starbucks",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Starbucks"
+        },
+        {
+          "id": "Starbucks RTD",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Starbucks RTD"
+        },
+        {
+          "id": "Unbranded",
+          "isAvailable": true,
+          "isSelected": false,
+          "title": "Unbranded"
+        }
+      ],
+      "selectionType": "Multiselect",
+      "title": "Brand"
+    }
+  ],
+  "filters": {
+    "categories": [
+      {
+        "count": 0,
+        "id": "all",
+        "image_url": null,
+        "name": "All"
+      },
+      {
+        "count": 121,
+        "id": "a6be4182-eff0-420a-b9e2-1341100bfa4f",
+        "image_url": null,
+        "name": "Coffee & Tea "
+      },
+      {
+        "count": 17,
+        "id": "f70d80d0-1542-47bb-b6a2-c23ee2b5c98e",
+        "image_url": null,
+        "name": "Beverages "
+      },
+      {
+        "count": 4,
+        "id": "edafd431-4f14-43f5-b295-e69731098018",
+        "image_url": null,
+        "name": "Personal Care "
+      },
+      {
+        "count": 3,
+        "id": "28a702d5-dec8-428e-9138-7e77a3d315c7",
+        "image_url": null,
+        "name": "Household Essentials "
+      },
+      {
+        "count": 3,
+        "id": "f0e22285-bafb-454c-83e1-9c87a069ea38",
+        "image_url": null,
+        "name": "Snacks & Chocolate "
+      }
+    ]
+  },
+  "item_counts": {
+    "returned": 20,
+    "total": 151,
+    "total_high_precision_count": 27
+  },
+  "metadata": {
+    "rc_qcommerce_search_config": {
+      "abTest": false,
+      "explanation": {
+        "kind": "RULE"
+      },
+      "holdoutsEvaluations": null,
+      "relevantContext": "experimentVariant",
+      "trackInfo": {
+        "flagEnabled": true,
+        "flagType": "multivariate",
+        "variationName": "Control"
+      },
+      "variation": {
+        "searchConfiguration": "Control"
+      }
+    }
+  },
+  "products": [
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "legalInfo",
+          "name": "Non-Returnable",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "340.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "6.80",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "6.80",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "15.60",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "47.50",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "08445290212863",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "8445290212863",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "62fa3a85637fada9dc8e0b58",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "4911487",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "30.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "642.1053",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2165881173305809",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Discover NESCAFE GOLD Origins and immerse your senses in a uniquely rich flavour experience. Stir your senses with the balanced blend of fruity, spicy overtones and mild earthy notes in NESCAFE GOLD Origins Uganda-Kenya. This deliciously premium instant coffee combines Arabica coffee beans from Kenya and bold Robusta coffee beans from Uganda to make a beautifully balanced blend. \n\nEnjoy the balanced blend of spicy and earthy notes in NESCAFE GOLD Origins Uganda-Kenya. This premium instant coffee is crafted from a blend of Arabica and Robusta coffee beans.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "7cccd79e-1453-48f3-93e2-a5332675de7b",
+      "global_catalog_vendor_id": null,
+      "id": "7cccd79e-1453-48f3-93e2-a5332675de7b",
+      "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba7d33327cffdff57bf.jpg",
+      "image_urls": [
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba7d33327cffdff57bf.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/67863ca30501a48a75fcc93b.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/67863ca30501a48a75fcc93c.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": null,
+      "name": "Nescafe Roasted Gold Instant Coffee, 47.5g",
+      "net_contents_description": "47.5 g",
+      "original_price": 30.5,
+      "precision": "HIGH",
+      "price": 30.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 30.5,
+        "packaging_charge": 0,
+        "price": 30.5,
+        "teaser": null
+      },
+      "sku": "8445290212863",
+      "stock_amount": 255,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "67f0e3284672082251dc05c5",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba7d33327cffdff57bf.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba4d33327cffdff57b9.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_01.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "220.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "5.80",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "5.80",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "31.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "50.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "07613031794560",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "7613031794560",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "KWNL0CZ0",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "1453371",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "23.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "470.0000",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2027713448136885",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "NescafÃ© brings you the premium choice for your special cup of coffee every day, rising above all to the highest standards set by coffee connoisseurs. \nThis premium imported roast is artfully crafted to achieve a quality coffee experience that will awaken your senses. \nNescafÃ© Gold is a sophisticated aromatic coffee with a rich, well-rounded taste that creates delicious moments instantly. \nIt brings out the best from NestlÃ©'s high-quality Arabica and Robusta beans to create a rich and smooth soluble coffee powder. \nNescafÃ©'s commitment to quality goes well beyond the product. They help coffee farmers and minimize environmental impact at every step.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "37ad1563-4d51-49ae-b7ff-c03dddd76668",
+      "global_catalog_vendor_id": null,
+      "id": "37ad1563-4d51-49ae-b7ff-c03dddd76668",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7613031794560_1.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7613031794560_1.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7613031794560_2.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7613031794560_3.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7613031794560_4.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7613031794560_5.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Gold Coffee, 50g",
+      "net_contents_description": "50 g",
+      "original_price": 23.5,
+      "precision": "HIGH",
+      "price": 23.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 23.5,
+        "packaging_charge": 0,
+        "price": 23.5,
+        "teaser": null
+      },
+      "sku": "7613031794560",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "66f6e65d96cc157773b43d56",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7613031794560_1.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "200.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "907K6Q",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "AERE10WS",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "8226777",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "64.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "322.5000",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2025441922237214",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "- Made from carefully selected coffee beans for a premium and exquisite taste.\n- Specially designed packaging for freshness and aromatic flavor.\n- Instantly dissolvable granules offer convenience and quick preparation.\n- Provides 200 grams of Nescafé Gold, ideal for both individual and family use.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "e7ea1f8b-1f7a-4e73-a825-5dfb9436cbbf",
+      "global_catalog_vendor_id": null,
+      "id": "e7ea1f8b-1f7a-4e73-a825-5dfb9436cbbf",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/SSC_PIM_1/AERE10WS.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/SSC_PIM_1/AERE10WS.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": null,
+      "name": "Nescafe Gold 200gm",
+      "net_contents_description": "200 g",
+      "original_price": 64.5,
+      "precision": "HIGH",
+      "price": 64.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 64.5,
+        "packaging_charge": 0,
+        "price": 64.5,
+        "teaser": null
+      },
+      "sku": "907K6Q",
+      "stock_amount": 255,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "legalInfo",
+          "name": "Non-Returnable",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "600.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "8.40",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "8.60",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "18.60",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "190.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "08445290145215",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "8445290145215",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "62d800c73b1c17fdeb4e3cbc",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "4911220",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "59.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "313.1579",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "2c3794cc-9e0b-4bfc-9cdd-69a6be60fa54",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20954859294628272",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Discover Nescafe Gold Origins and Immerse Your Senses in A Uniquely Rich Flavour Experience. Stir Your Senses with the Balanced Blend of Fruity, Spicy Overtones and Mild Earthy Notes in Nescafe Gold Origins Uganda-Kenya. This Deliciously Premium Instant Coffee Combines Arabica Coffee Beans From Kenya and Bold Robusta Coffee Beans From Uganda To Make A Beautifully Balanced Blend. \n\nEnjoy the Balanced Blend of Spicy and Earthy Notes in Nescafe Gold Origins Uganda-Kenya. This Premium Instant Coffee is Crafted From A Blend of Arabica and Robusta Coffee Beans.\n\nIngredients: Pure Soluble Coffee\n\nStorage: Ambient-Food\nDietary Information: Vegetarian",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "9904764e-dcc8-4151-b0d4-a3ac0ec68dcb",
+      "global_catalog_vendor_id": null,
+      "id": "9904764e-dcc8-4151-b0d4-a3ac0ec68dcb",
+      "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba4d33327cffdff57b9.jpg",
+      "image_urls": [
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba4d33327cffdff57b9.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/678920b38f6a5e197868016e.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/678920b38f6a5e197868016f.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/678920b3c5a5701b66cd37ae.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/678920b3c5a5701b66cd37ad.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Gold Dark Roast Instant Soluble Coffee Jar, 190g",
+      "net_contents_description": "190 g",
+      "original_price": 59.5,
+      "precision": "HIGH",
+      "price": 59.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 59.5,
+        "packaging_charge": 0,
+        "price": 59.5,
+        "teaser": null
+      },
+      "sku": "8445290145215",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "67f0e3284672082251dc05c5",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba4d33327cffdff57b9.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba7d33327cffdff57bf.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_01.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "95.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "08445290720344",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "7616100030583",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "6631465c96a6547d267e5dd4",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "1453398",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "40.000000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "400.0000",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2025441922237214",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "- Nescafe Gold Blend Instant Coffee is made from carefully selected coffee beans, offering you premium quality in every cup.\n- This 95g pack comes in a glass jar that seals in the aroma while ensuring long-lasting freshness.\n- The blend is rich, smooth and well-balanced, delivering an exquisite coffee experience. \n- Perfect for those quick coffee breaks, simply add hot water and enjoy without the hassle of brewing.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "0aa5a90a-7df3-42b2-9c8b-8091b558d5e6",
+      "global_catalog_vendor_id": null,
+      "id": "0aa5a90a-7df3-42b2-9c8b-8091b558d5e6",
+      "image_url": "https://images.deliveryhero.io/image/darkstores-iq/Iraq%20Items/IRQ-8445290720344.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/darkstores-iq/Iraq%20Items/IRQ-8445290720344.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/684fcded810598b63f68fe73.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Gold Blend Instant Coffee, 95g",
+      "net_contents_description": "95 g",
+      "original_price": 40,
+      "precision": "HIGH",
+      "price": 40,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 40,
+        "packaging_charge": 0,
+        "price": 40,
+        "teaser": null
+      },
+      "sku": "7616100030583",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "673dbb58bcda538c10c27434",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/darkstores-iq/Iraq%20Items/IRQ-8445290720344.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "640.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "8.40",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "8.40",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "18.60",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "200.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "07616100776207",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "7616100776207",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "KW3W5O2O",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "1453403",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "65.000000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "325.0000",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20264385206752403",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Discover NESCAFE GOLD Origins and immerse your senses in a uniquely rich flavour experience. Stir your senses with the balanced blend of fruity, spicy overtones and mild earthy notes in NESCAFE GOLD Origins Uganda-Kenya. This deliciously premium instant coffee combines Arabica coffee beans from Kenya and bold Robusta coffee beans from Uganda to make a beautifully balanced blend. \n\nEnjoy the balanced blend of spicy and earthy notes in NESCAFE GOLD Origins Uganda-Kenya. This premium instant coffee is crafted from a blend of Arabica and Robusta coffee beans.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "9120558b-fc5c-4e17-bf37-0e78c846cec2",
+      "global_catalog_vendor_id": null,
+      "id": "9120558b-fc5c-4e17-bf37-0e78c846cec2",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7616100776207_1.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7616100776207_1.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7616100776207_2.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7616100776207_3.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7616100776207_4.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7616100776207_5.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Gold Rich & Smooth Coffee, 200g",
+      "net_contents_description": "200 g",
+      "original_price": 65,
+      "precision": "HIGH",
+      "price": 65,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 65,
+        "packaging_charge": 0,
+        "price": 65,
+        "teaser": null
+      },
+      "sku": "7616100776207",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "673dbbb5bcda538c10c29d3c",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Tmart_Nestle/7616100776207_1.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "legalInfo",
+          "name": "Non-Returnable",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "219.71",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "5.12",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "6.61",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "1.50",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "15.50",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "06294017106020",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "6294017106020",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "KW841Q3X",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "1454927",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "7.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "483.8710",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "181d98ae-2f7a-462f-b7fe-e0c9b4b7262f",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2030949608794689",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Description:\n•Discover Nescafes Cappuccino, premium instant coffee sachets with high quality ingredients such as fresh British milk and carefully roasted coffee beans. \n•Take a break with a Nescafes GOLD Cappuccino, and enjoy our creamy coffee shop-style cappuccino at home. Each cup has a velvety froth and a delicious taste that will take your coffee break to the next level. \n•No matter where you are, it's easy to take some time out and savour the aroma of your favourite coffee. Simply add hot water to a cup with your cappuccino sachet, stir, and relax. \n•Nescafes is the world's favourite coffee brand, enjoyed in over 180 countries worldwide. \n•With over 80 years of experience in selecting, roasting and blending the very best coffee, it's no surprise that over 5,500 cups of Nescafes coffee are drunk every second!. \n•Instant Coffee Beverage. Instant cappuccino made with natural coffee and delicious fresh milk. Crafted using high quality Arabica coffee beans. Milky and smooth premium instant coffee with a velvety froth. \n•Savour each moment with 8 coffee shop-style cappuccino sachets. Enjoy a classic coffee shop-style cappuccino at home. Nescafes .\n\nIngredients:\nSugar, Skimmed Milk Powder (20%), Glucose Syrup, Coffee (12%) (Instant Coffee (11%), Roast and Ground Coffee), Coconut Oil, Lactose (Milk), Acidity Regulators (Sodium Bicarbonate, Citric Acid), Salt, Natural Flavouring",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "3a09d4cc-439b-4efd-a8cd-67bb4ef1dde8",
+      "global_catalog_vendor_id": null,
+      "id": "3a09d4cc-439b-4efd-a8cd-67bb4ef1dde8",
+      "image_url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_01.jpg",
+      "image_urls": [
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_01.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_02.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_03.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_04.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_05.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_06.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_07.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_08.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafé Gold Low Fat Cappuccino Instant Coffee Sachet, 15.5g",
+      "net_contents_description": "15.5 g",
+      "original_price": 7.5,
+      "precision": "HIGH",
+      "price": 7.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 7.5,
+        "packaging_charge": 0,
+        "price": 7.5,
+        "teaser": null
+      },
+      "sku": "6294017106020",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "6650d0fca9ce170cd44b7ed2",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-6294017106020_01.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "bags",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "150.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "18.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "12.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "12.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "06294017102978",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "6294003591281",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "618147bcaa594f98695d64a8",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "1453229",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "7.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "384.6154",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "181d98ae-2f7a-462f-b7fe-e0c9b4b7262f",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20255779267806623",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "12 Bags",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "62cad25c-437d-4b6b-8770-dcd00134fbd6",
+      "global_catalog_vendor_id": null,
+      "id": "62cad25c-437d-4b6b-8770-dcd00134fbd6",
+      "image_url": "https://images.deliveryhero.io/image/product-information-management/6835a152519f6746cc26b8f4.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/6835a152519f6746cc26b8f4.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nestle Nescafe Gold Cappuccino Instant Coffee Bags, 12 Bags",
+      "net_contents_description": "12 bags",
+      "original_price": 7.5,
+      "precision": "HIGH",
+      "price": 7.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 7.5,
+        "packaging_charge": 0,
+        "price": 7.5,
+        "teaser": null
+      },
+      "sku": "6294003591281",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "67dab5706433100c60b273ac",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/product-information-management/6835a152519f6746cc26b8f4.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "200.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "7.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "12.20",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "16.60",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "10",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "15.50",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "06294017106037",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "6294017106037",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "61e54196967e49da5545fe96",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "4912403",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "60.000000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "387.0968",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "181d98ae-2f7a-462f-b7fe-e0c9b4b7262f",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20273379035674324",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "This Cappuccino is the Perfect Balance of Hand-Picked Arabica Coffee Beans, Skimmed Milk Powder and Sugar. the Generous Milky Froth On Top Creates A Delicious Coffee Experience, Instantly! It Contains 60 Calories Only and is Low in Fat. Prepared in Just A Few Seconds.\n\nIngredients: Coffee Creamer (Glucose Syrup, Skimmed Cow's Milk, Non-Hydrogenated Coconut Oil, Lactose, Acidity Regulators (E500Ii, E330), Cow's Milk Fat), Sugar, Coffee (Soluble Coffee, Roast and Ground Coffee), Salt, Natural Sweet Flavour. Contains Milk.\n\nStorage: Ambient-Food\nDietary Information: Vegetarian",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "7c5ab898-d2e0-4079-92f6-1f5cdc1cb280",
+      "global_catalog_vendor_id": null,
+      "id": "7c5ab898-d2e0-4079-92f6-1f5cdc1cb280",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_1.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_1.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_2.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_3.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_4.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_5.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_6.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_7.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_8.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_9.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_10.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_11.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_12.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 1,
+      "name": "Nescafe Gold Cappuccino Coffee Mix Box, 10x15.5g",
+      "net_contents_description": "15.5 g x 10",
+      "original_price": 60,
+      "precision": "HIGH",
+      "price": 60,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 60,
+        "packaging_charge": 0,
+        "price": 60,
+        "teaser": null
+      },
+      "sku": "6294017106037",
+      "stock_amount": 1,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "6651c296ee848e63a9cbced0",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294017106037_1.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "36.99",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "5.24",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "5.24",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "5.24",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "14.20",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "06294003591199",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "6294003591199",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "KWT3EBV7",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "1453227",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "7.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "528.1690",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "181d98ae-2f7a-462f-b7fe-e0c9b4b7262f",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2026454820597755",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Cappucino 14.2 g",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "3a624027-7e1d-47c9-9eb6-964bdaea7318",
+      "global_catalog_vendor_id": null,
+      "id": "3a624027-7e1d-47c9-9eb6-964bdaea7318",
+      "image_url": "https://images.deliveryhero.io/image/product-information-management/65f237b360d824a27a10dcba.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/65f237b360d824a27a10dcba.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/65f237b460d824a27a10dcbb.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/65f237b460d824a27a10dcbc.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/65f237b460d824a27a10dcbd.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/65f237b560d824a27a10dcbe.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/65f237b560d824a27a10dcbf.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/65f237b660d824a27a10dcc0.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/65f237b660d824a27a10dcc1.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Gold Cappucino Unsweetened Coffee 14.2 g",
+      "net_contents_description": "14.2 g",
+      "original_price": 7.5,
+      "precision": "HIGH",
+      "price": 7.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 7.5,
+        "packaging_charge": 0,
+        "price": 7.5,
+        "teaser": null
+      },
+      "sku": "6294003591199",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "67d4185c416f3f99b88d1c18",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/product-information-management/65f237b360d824a27a10dcba.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/groceries-catalog/products/7613036238168.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "200.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "5.20",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "6.40",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "10.20",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "47.50",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "07891000361252",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "7891000361252",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "6329ccdd0f90fde4b548263e",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "7470789",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "18.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "389.4737",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2040805009713573",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Make Yourself A Hot, Flavorful Cup of Coffee with the Nescafe Classic Jar. the Unmistakable Taste and Signature Aroma of Nescafe Come To You, Sealed In A Jar, Ensuring Complete Preservation of the Flavors. This Nescafe Jar Contains Medium-Dark Roasted Robusta Coffee Beans, Enhancing the Richness In Every Mug. You Can Quickly Prepare A Mugful of Your Favorite Beverage Before Heading Off To Work Every Morning So That You Can Have A Highly Productive and Energetic Day.\n\n\n• A Blend of Dark Roast Beans That Bring Out the Rich Coffee Taste for A Pleasurable Experience\n• Easy To Prepare!",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "37fe241c-17e1-4cec-9a0e-e93eea1fb3e0",
+      "global_catalog_vendor_id": null,
+      "id": "37fe241c-17e1-4cec-9a0e-e93eea1fb3e0",
+      "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb98d33327cffdff5767.jpg",
+      "image_urls": [
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb98d33327cffdff5767.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/670d6ec1088d2ba7e05f0a08.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Classic Coffee Jar, 47.5g",
+      "net_contents_description": "47.5 g",
+      "original_price": 18.5,
+      "precision": "HIGH",
+      "price": 18.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 18.5,
+        "packaging_charge": 0,
+        "price": 18.5,
+        "teaser": null
+      },
+      "sku": "7891000361252",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "66503dc034be6150ce15b003",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb98d33327cffdff5767.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb99d33327cffdff576a.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb9bd33327cffdff576f.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "legalInfo",
+          "name": "Non-Returnable",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "620.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "8.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "9.40",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "18.80",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "190.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "07891000361917",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "7891000361917",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "6329ccdd0f90fde4b5482661",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "4911377",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "35.000000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "184.2105",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.21973024545017095",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Description :\n• Nescafé Classic Coffee is a popular instant coffee brand that has been enjoyed by coffee lovers worldwide for decades. \n• With its rich aroma and smooth taste, Nescafé Classic has become a go-to choice for those seeking a convenient and delicious coffee experience.\n\nIngredients : • Coffee Beans.\n\nHow to use : \n• Boil water and let it cool for a moment.\n•  Add 1 or 2 teaspoons of Nescafé Classic Coffee into a cup.\n• Pour hot water over the coffee and stir well.\n• Add sugar and milk according to your taste preferences.\n• Enjoy your cup of Nescafé Classic Coffee!\n\nStorage Instructions  : Store in a cool and dry place.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "9a8af8ac-a25c-4266-8572-30bd48715d34",
+      "global_catalog_vendor_id": null,
+      "id": "9a8af8ac-a25c-4266-8572-30bd48715d34",
+      "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb9bd33327cffdff576f.jpg",
+      "image_urls": [
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb9bd33327cffdff576f.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/670d6ec3088d2ba7e05f0a0c.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/670d6ec3088d2ba7e05f0a0d.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/670d6ec3088d2ba7e05f0a0e.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/670d6ec4088d2ba7e05f0a0f.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/670d6ec4088d2ba7e05f0a10.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/670d6ec5088d2ba7e05f0a11.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Classic Coffee Jar, 190g",
+      "net_contents_description": "190 g",
+      "original_price": 35,
+      "precision": "HIGH",
+      "price": 35,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 35,
+        "packaging_charge": 0,
+        "price": 35,
+        "teaser": null
+      },
+      "sku": "7891000361917",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "66503dc034be6150ce15b003",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb9bd33327cffdff576f.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb99d33327cffdff576a.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb98d33327cffdff5767.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "60.77",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "6.19",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "6.19",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "6.19",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "23.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "06294003591250",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "6294003591250",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "61ec1d386fb419c9660411fd",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "1453228",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "6.000000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "260.8696",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "181d98ae-2f7a-462f-b7fe-e0c9b4b7262f",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20257362146410546",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Description:\n•A delicious blend of naturally sourced ingredients with a combination of Arabica and Robusta coffee complemented with exquisite cocoa\n•The generous milk froth o top creates an indulgent chocolate sensation with a hint of coffee\n•Low fat\n•No artificial flavours\n\nStorage Instructions:\nStore in a cool and dry place, away from the sunlight",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "1f252c54-15a9-4457-9604-2186806d62f6",
+      "global_catalog_vendor_id": null,
+      "id": "1f252c54-15a9-4457-9604-2186806d62f6",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_1.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_1.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_2.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_3.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_4.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_5.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_6.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_7.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Nestle/6294003591250_8.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Gold Dbl Choco Mocha 23 g",
+      "net_contents_description": "23 g",
+      "original_price": 6,
+      "precision": "HIGH",
+      "price": 6,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 6,
+        "packaging_charge": 0,
+        "price": 6,
+        "teaser": null
+      },
+      "sku": "6294003591250",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "legalInfo",
+          "name": "Non-Returnable",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "400.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "4.17",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "2.05",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "2.28",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "47.50",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "08445290249302",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "8445290249302",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "6304b9ddbbaadaaa054a5a91",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "4911801",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "19.800000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "416.8421",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.22015049736205147",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Description:\n•Kick start your morning with a rich cup of coffee.\n•Finest blend of Robusta & Arabica coffee beans.\n•Carefully selected coffee beans, expertly roasted to give you our signature full flavoured taste and rich aroma that you love.\n•Rich in antioxidants\n•Easy to prepare and enjoy a delicious cup of coffee.\n\nIngredients:\n100% Soluble Robusta And Arabic Coffee\n\nHow to use:\nTake 1-2 tablespoons coffee in cup. Add 180 ml hot water and then stir well.\n\nStorage Instructions:\nStore in a cool dry place",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "40d80330-f90e-4983-be09-5448d0407544",
+      "global_catalog_vendor_id": null,
+      "id": "40d80330-f90e-4983-be09-5448d0407544",
+      "image_url": "https://talabat.dhmedia.io/image/product-information-management/6895a63e3c1c85c131600eb3.jpg",
+      "image_urls": [
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/6895a63e3c1c85c131600eb3.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/6895a63eacb1dc2ab30b888f.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/6895a63e3c1c85c131600eb2.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/6895a63e3c1c85c131600eb1.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/6895a63eacb1dc2ab30b888e.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Red Mug Instant Coffee, 47.5g",
+      "net_contents_description": "47.5 g",
+      "original_price": 19.8,
+      "precision": "HIGH",
+      "price": 19.8,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 19.8,
+        "packaging_charge": 0,
+        "price": 19.8,
+        "teaser": null
+      },
+      "sku": "8445290249302",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "665056bb34be6150ce16064b",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/6895a63e3c1c85c131600eb3.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "10",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "17.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "07613036238168",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "QRJ4PO",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "KW78M84Z",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "8226780",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "66.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "391.1765",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "181d98ae-2f7a-462f-b7fe-e0c9b4b7262f",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20255074794372505",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Enjoy a moment of indulgence with Nescafe Gold Cappuccino Unsweetened. This 10-pack box contains 170g sachets, each carefully crafted to bring you a delightful coffee experience. Made from a blend of high-quality Arabica and Robusta coffee beans, this cappuccino offers a rich, full-bodied taste with a smooth and creamy froth. Its unsweetened, allowing you to appreciate the natural flavours of the coffee. Easy to prepare, just add hot water and stir for a perfect cappuccino anytime. Ideal for coffee lovers who prefer their cup without the sweetness.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "629e7610-5bff-491e-9f49-9b74429ab11e",
+      "global_catalog_vendor_id": null,
+      "id": "629e7610-5bff-491e-9f49-9b74429ab11e",
+      "image_url": "https://images.deliveryhero.io/image/darkstores/groceries-catalog/products/7613036238168.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/darkstores/groceries-catalog/products/7613036238168.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/684fd5ef810598b63f69a0c9.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/684fd5f0810598b63f69a0ca.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/684fd5f0810598b63f69a0cb.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/product-information-management/684fd5f1810598b63f69a0cc.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": null,
+      "name": "Nescafe Gold Cappuccino Unsweetened, 10x170g",
+      "net_contents_description": "17 g x 10",
+      "original_price": 66.5,
+      "precision": "HIGH",
+      "price": 66.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 66.5,
+        "packaging_charge": 0,
+        "price": 66.5,
+        "teaser": null
+      },
+      "sku": "QRJ4PO",
+      "stock_amount": 255,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "67d4185c416f3f99b88d1c18",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/groceries-catalog/products/7613036238168.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://images.deliveryhero.io/image/product-information-management/65f237b360d824a27a10dcba.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "legalInfo",
+          "name": "Non-Returnable",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "360.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "7.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "9.20",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "16.40",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "95.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "07891000361290",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "7891000361290",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "64775b3390c94c66021417bb",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "5700855",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "25.000000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "236.8421",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2222287307763826",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Description :\n• Nescafé Classic Coffee is a popular instant coffee brand that has been enjoyed by coffee lovers worldwide for decades. \n• With its rich aroma and smooth taste, Nescafé Classic has become a go-to choice for those seeking a convenient and delicious coffee experience.\n\nIngredients : • Coffee Beans.\n\nHow to use : \n• Boil water and let it cool for a moment.\n•  Add 1 or 2 teaspoons of Nescafé Classic Coffee into a cup.\n• Pour hot water over the coffee and stir well.\n• Add sugar and milk according to your taste preferences.\n• Enjoy your cup of Nescafé Classic Coffee!\n\nStorage Instructions  : Store in a cool and dry place.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "2abed036-4faf-466e-86cc-a749b37ae690",
+      "global_catalog_vendor_id": null,
+      "id": "2abed036-4faf-466e-86cc-a749b37ae690",
+      "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb99d33327cffdff576a.jpg",
+      "image_urls": [
+        {
+          "url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb99d33327cffdff576a.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-7891000361290_2.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-7891000361290_3.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-7891000361290_4.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Classic Coffee Jar, 95g",
+      "net_contents_description": "95 g",
+      "original_price": 25,
+      "precision": "HIGH",
+      "price": 25,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 25,
+        "packaging_charge": 0,
+        "price": 25,
+        "teaser": null
+      },
+      "sku": "7891000361290",
+      "stock_amount": 20,
+      "tags": [
+        "campaign-offer",
+        "campaign-368c968d-d04d-43e4-a29e-b1bd3859e48f",
+        "campaign-benefit",
+        "campaign-trigger"
+      ],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "66503dc034be6150ce15b003",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb99d33327cffdff576a.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb9bd33327cffdff576f.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eb98d33327cffdff5767.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "5.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "365",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "legalInfo",
+          "name": "Non-Returnable",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "340.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "6.80",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "6.80",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "15.60",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "95.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "08445290145062",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "8445290145062",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "62cd3345ca25c6f68c10e789",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "3936591",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "48.000000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "505.2632",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20627940462468283",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Description:•Nescafé Gold Blend Decaff is a premium soluble coffee that offers the same rich and aromatic taste as regular coffee but without the caffeine content.\n•It is made from a blend of carefully selected Arabica and Robusta coffee beans, ensuring a well-balanced and flavorful cup of decaffeinated coffee.\n•Nescafé Gold Blend Decaff goes through a meticulous process to remove the caffeine while preserving the natural coffee flavors, resulting in a smooth and satisfying beverage.\n•The decaffeinated coffee retains the enticing aroma and deep, full-bodied taste that coffee enthusiasts crave, making it a great choice for those who prefer to limit their caffeine intake.\n•Nescafé Gold Blend Decaff is suitable for various occasions, whether it's a morning pick-me-up, a soothing evening drink, or a refreshing coffee break throughout the day.\n\nIngrediants:Decaffeinated Freeze-Dried Soluble Coffee\n\nHow to use:1 tsp (1.8 g) + 200 ml Hot water = 1 Mug Coffee",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "2d139183-26a7-4b3b-850b-c886bf3e3c9c",
+      "global_catalog_vendor_id": null,
+      "id": "2d139183-26a7-4b3b-850b-c886bf3e3c9c",
+      "image_url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_01.jpg",
+      "image_urls": [
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_01.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_02.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_03.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_04.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_05.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_06.jpg"
+        },
+        {
+          "url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_07.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": null,
+      "name": "Nescafe Gold Decaf Rich Aroma & Smooth Instant Coffee, 95g",
+      "net_contents_description": "95 g",
+      "original_price": 48,
+      "precision": "HIGH",
+      "price": 48,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 48,
+        "packaging_charge": 0,
+        "price": 48,
+        "teaser": null
+      },
+      "sku": "8445290145062",
+      "stock_amount": 255,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "variants": {
+        "group_id": "67f0e3284672082251dc05c5",
+        "products": [
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/darkstores-jo/Jordan%20Items/JOR-8445290145062_01.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba7d33327cffdff57bf.jpg"
+          },
+          {
+            "country_code": "",
+            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67b6eba4d33327cffdff57b9.jpg"
+          }
+        ]
+      },
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "200.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "07891000064023",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "HYVP1C",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "62682a3e32f79a4abda46816",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "8226776",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "54.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "272.5000",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.2025441922237214",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "8cd59a29-4f20-46de-ad03-03767700d205",
+      "global_catalog_vendor_id": null,
+      "id": "8cd59a29-4f20-46de-ad03-03767700d205",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/SSC_PIM_1/7891000064023.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/SSC_PIM_1/7891000064023.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": null,
+      "name": "Nescafe Red Mug Jar, 200g",
+      "net_contents_description": "200 g",
+      "original_price": 54.5,
+      "precision": "HIGH",
+      "price": 54.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 54.5,
+        "packaging_charge": 0,
+        "price": 54.5,
+        "teaser": null
+      },
+      "sku": "HYVP1C",
+      "stock_amount": 255,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "net_contents_description",
+          "name": {
+            "ar": "",
+            "en": "",
+            "ku": ""
+          },
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "50.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "07891000312704",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "7891024123492",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "20",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "KW961658",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "1453469",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "32.000000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "426.6667",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "l",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "fb3051df-41f0-4e71-b015-9f61fe8be078",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20262410226980912",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "Experience the rich, full-bodied flavor of Nescafe Classic Double Filtered Coffee. This 50g jar of instant coffee is made from carefully selected coffee beans, double filtered to ensure a smooth and invigorating taste. Perfect for starting your morning or for a mid-day pick-me-up, Nescafe Classic offers a satisfying coffee experience with every spoonful. Simply add hot water and enjoy the robust, aromatic flavor that Nescafe is known for.",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "6b340957-1043-40c6-ab7d-bc78ae24d0a1",
+      "global_catalog_vendor_id": null,
+      "id": "6b340957-1043-40c6-ab7d-bc78ae24d0a1",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/Kuwait/7891000312704.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Kuwait/7891000312704.jpg"
+        },
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/Netscribe%20Images%28don%27t%20touch%29/Other%201/7891000312704_1.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": 20,
+      "name": "Nescafe Classic Double Filtered Coffee, 50g",
+      "net_contents_description": "50 g",
+      "original_price": 32,
+      "precision": "HIGH",
+      "price": 32,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 32,
+        "packaging_charge": 0,
+        "price": 32,
+        "teaser": null
+      },
+      "sku": "7891024123492",
+      "stock_amount": 20,
+      "tags": [],
+      "tracking": null,
+      "tracking_code": "",
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    },
+    {
+      "age_limit": 0,
+      "attributes": [
+        {
+          "id": "isPackagedFood",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "vatRate",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "restricted_substance_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "pharmacyPrescription",
+          "name": "NONE",
+          "type": "characteristic"
+        },
+        {
+          "id": "manufacturer_safety_information",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "ageLimit",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "dosage_information_health_warning",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsUnit",
+          "name": "g",
+          "type": "characteristic"
+        },
+        {
+          "id": "numberOfUnits",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "contentsValue",
+          "name": "100.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "pieceBarcodes",
+          "name": "06294003523305,07891000352977",
+          "type": "characteristic"
+        },
+        {
+          "id": "sold_by_weight",
+          "name": "false",
+          "type": "characteristic"
+        },
+        {
+          "id": "freshnessGuaranteeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightUnit",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "heightInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "lengthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "widthInCm",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "weightValue",
+          "name": "0.00",
+          "type": "characteristic"
+        },
+        {
+          "id": "shelfLifeInDays",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "sku",
+          "name": "7891000352977",
+          "type": "characteristic"
+        },
+        {
+          "id": "maximumSalesQuantity",
+          "name": "0",
+          "type": "characteristic"
+        },
+        {
+          "id": "masterCode",
+          "name": "6335cb64fbd4c21981f90003",
+          "type": "characteristic"
+        },
+        {
+          "id": "chainProductId",
+          "name": "7351655",
+          "type": "characteristic"
+        },
+        {
+          "id": "originalPrice",
+          "name": "33.500000",
+          "type": "characteristic"
+        },
+        {
+          "id": "available",
+          "name": "true",
+          "type": "characteristic"
+        },
+        {
+          "id": "salesBuffer",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "pricePerBaseUnit",
+          "name": "301.5000",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseUnit",
+          "name": "kg",
+          "type": "characteristic"
+        },
+        {
+          "id": "baseContentValue",
+          "name": "1",
+          "type": "characteristic"
+        },
+        {
+          "id": "bca65be6-0817-4ce2-ad05-bb34afbb8228",
+          "name": "Category",
+          "type": "category"
+        },
+        {
+          "id": "productAPIPopularityRankingScore",
+          "name": "0.20256092235844367",
+          "type": "custom"
+        },
+        {
+          "id": "brand",
+          "name": "",
+          "type": "characteristic"
+        },
+        {
+          "id": "vendor_pos_integrated",
+          "name": "false",
+          "type": "characteristic"
+        }
+      ],
+      "category_id": null,
+      "characteristics": null,
+      "description": "",
+      "discount": 0,
+      "discount_percentage": 0,
+      "discount_text": null,
+      "display_tags": [],
+      "favorite": false,
+      "global_catalog_id": "1939819f-6eb9-4ab7-87c7-a0932e81185f",
+      "global_catalog_vendor_id": null,
+      "id": "1939819f-6eb9-4ab7-87c7-a0932e81185f",
+      "image_url": "https://images.deliveryhero.io/image/talabat-nv/SSC_PIM_1/6335cb64fbd4c21981f90003.jpg",
+      "image_urls": [
+        {
+          "url": "https://images.deliveryhero.io/image/talabat-nv/SSC_PIM_1/6335cb64fbd4c21981f90003.jpg"
+        }
+      ],
+      "is_available": null,
+      "is_sponsored": false,
+      "max_sales_quantity": null,
+      "name": "Nescafe Red Mug Coffee, 100g",
+      "net_contents_description": "100 g",
+      "original_price": 33.5,
+      "precision": "HIGH",
+      "price": 33.5,
+      "pricing_details": {
+        "highlight_style": "default",
+        "original_price": 33.5,
+        "packaging_charge": 0,
+        "price": 33.5,
+        "teaser": null
+      },
+      "sku": "7891000352977",
+      "stock_amount": 255,
+      "tags": [
+        "campaign-offer",
+        "campaign-368c968d-d04d-43e4-a29e-b1bd3859e48f",
+        "campaign-benefit",
+        "campaign-trigger"
+      ],
+      "tracking": null,
+      "tracking_code": "",
+      "vendor_id": "206c8167-8f68-4126-bcf4-9a5226562aca",
+      "volume_score": 0,
+      "weightable_unit": ""
+    }
+  ],
+  "request_id": "95dcdc8b-703d-4b9a-83bc-fdd341e3a6da"
+}

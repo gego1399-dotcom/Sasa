@@ -1,0 +1,21 @@
+{
+  "result": {
+    "abTest": false,
+    "explanation": {
+      "evalAttrs": [
+        "appVersion"
+      ],
+      "from": "FWF_LOCAL_CACHE",
+      "holdoutsEvaluations": {},
+      "kind": "RULE"
+    },
+    "metadata": {
+      "featureKind": "abntest",
+      "featureVersion": 24,
+      "flagEnabled": true
+    },
+    "relevantContext": "",
+    "variation": "Control",
+    "variationName": "non-participants"
+  }
+}

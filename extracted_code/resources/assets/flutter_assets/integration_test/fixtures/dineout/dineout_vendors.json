@@ -1,0 +1,3180 @@
+{
+    "base_image_url": "https://images.deliveryhero.io/image/talabat/",
+    "filters": {
+        "area": [
+            {
+                "areas": "",
+                "category": "area_filter",
+                "display": true,
+                "id": "1c3b76fd-0d83-4912-8f1b-3f4df6582d9e",
+                "name": "Dubai mall"
+            },
+            {
+                "areas": "",
+                "category": "area_filter",
+                "display": true,
+                "id": "90d7fb8a-916e-4415-9c8a-0a6f8762872e",
+                "name": "Business Bay"
+            },
+            {
+                "areas": ",,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "67f784e8-c25f-4966-b356-8fc773ef28a0",
+                "name": "Jumeirah"
+            },
+            {
+                "areas": ",,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "22e9762b-3a04-49e7-9709-25b0f41b300c",
+                "name": "Al Barsha"
+            },
+            {
+                "areas": ",,",
+                "category": "area_filter",
+                "display": true,
+                "id": "015f3c93-854e-41b1-9f3c-56fc2a93d98d",
+                "name": "Al Wasl"
+            },
+            {
+                "areas": ",,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "939f7579-8dd3-4340-a64e-52c9f148f3e6",
+                "name": "JVC"
+            },
+            {
+                "areas": ",,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "ae3038e9-ae0a-4353-816f-fd4f72164617",
+                "name": "JLT and Jumeirah park"
+            },
+            {
+                "areas": ",",
+                "category": "area_filter",
+                "display": true,
+                "id": "7965d908-1f64-4982-b343-04ecc8f0db52",
+                "name": "Dubai Marina"
+            },
+            {
+                "areas": ",,,,,,,,,,,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "d92fd49a-ee3b-434e-a849-7d8401723e26",
+                "name": "Al Karama"
+            },
+            {
+                "areas": ",",
+                "category": "area_filter",
+                "display": true,
+                "id": "2c61e32a-219d-4436-8381-812c8273b00c",
+                "name": "Mirdif"
+            },
+            {
+                "areas": ",,,,,,,,,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "9b402294-13ae-484a-a411-b7e33e57f80b",
+                "name": "Deira"
+            },
+            {
+                "areas": ",,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "e92fb3f8-5a5d-43ac-9579-c67719c670a6",
+                "name": "Dubai Silicon Oasis"
+            },
+            {
+                "areas": ",,",
+                "category": "area_filter",
+                "display": true,
+                "id": "b76be196-8437-483d-bc8d-66d31e8188a5",
+                "name": "Palm Jumeirah"
+            },
+            {
+                "areas": ",,,,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "36eb1b71-683f-437b-9f15-73cff16b5e64",
+                "name": "Jebel Ali"
+            },
+            {
+                "areas": ",",
+                "category": "area_filter",
+                "display": true,
+                "id": "3b42e44c-e591-44a4-95a6-3979bb973ebb",
+                "name": "Al Rigga"
+            },
+            {
+                "areas": ",,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "dbb8eb78-c5ba-4446-aa31-b3a640123a86",
+                "name": "Al Warqa"
+            },
+            {
+                "areas": ",,,,,,,,,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "2e8e852d-31e0-4135-9d7e-6e7f2f9e3149",
+                "name": "Al Nahda"
+            },
+            {
+                "areas": ",,,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "6f29c1a4-97e0-48a7-bac1-361e70393f4d",
+                "name": "Al Mizhar"
+            },
+            {
+                "areas": ",,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "8e7b339e-75d1-4eac-9249-57a152863d22",
+                "name": "Festival City"
+            },
+            {
+                "areas": ",,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "a90aa0c1-a392-4b5b-9ce3-9e0f5f5d6a04",
+                "name": "Al Quoz"
+            },
+            {
+                "areas": ",,",
+                "category": "area_filter",
+                "display": true,
+                "id": "b219bb0f-12a3-40e8-a855-31bf29e3f4e8",
+                "name": "DIFC"
+            },
+            {
+                "areas": ",",
+                "category": "area_filter",
+                "display": true,
+                "id": "c831050e-88f0-4771-8c3e-da11b88a34ac",
+                "name": "Al Safa"
+            },
+            {
+                "areas": "",
+                "category": "area_filter",
+                "display": true,
+                "id": "0d3dab60-e55f-4343-8692-ff06f1850dfd",
+                "name": "Al Satwa"
+            },
+            {
+                "areas": ",,,,,,,,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "1ea68a0c-0396-42cd-bc02-1aea9b470523",
+                "name": "Arabian Ranches"
+            },
+            {
+                "areas": "",
+                "category": "area_filter",
+                "display": true,
+                "id": "43afbabd-3be8-4bf0-a290-56ae52c607a7",
+                "name": "Arjan"
+            },
+            {
+                "areas": "",
+                "category": "area_filter",
+                "display": true,
+                "id": "ffe660c3-e18c-4d0f-86da-f8f968265f0e",
+                "name": "Dubai Design district"
+            },
+            {
+                "areas": "",
+                "category": "area_filter",
+                "display": true,
+                "id": "0d2c451a-fcce-4744-8f57-b875783e7e7a",
+                "name": "Dubai Hills"
+            },
+            {
+                "areas": ",,",
+                "category": "area_filter",
+                "display": true,
+                "id": "9ff458c8-0a59-402f-85d0-017283578726",
+                "name": "Dubai Internet City"
+            },
+            {
+                "areas": "",
+                "category": "area_filter",
+                "display": true,
+                "id": "c5cc48f7-1252-40c7-9f23-0e04d5326577",
+                "name": "Dubai Media City"
+            },
+            {
+                "areas": ",,",
+                "category": "area_filter",
+                "display": true,
+                "id": "b5565bdc-097c-4632-bf19-74bec2ea3959",
+                "name": "Dubai Outlet Mall"
+            },
+            {
+                "areas": ",",
+                "category": "area_filter",
+                "display": true,
+                "id": "9456d5f4-13ae-4d83-99c0-a489ac6161d4",
+                "name": "Ibn Batuta mall"
+            },
+            {
+                "areas": ",,,,,,,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "73fc7d8a-6814-40ca-816f-03fdea3aad93",
+                "name": "Nad Al Sheba"
+            },
+            {
+                "areas": ",,,",
+                "category": "area_filter",
+                "display": true,
+                "id": "ccd740e0-77d2-4a17-9d3a-ab57ea06af8b",
+                "name": "Umm Suqeim"
+            },
+            {
+                "areas": ",",
+                "category": "area_filter",
+                "display": true,
+                "id": "193bc62f-60b2-42d6-a7f7-4a5f89d2f82d",
+                "name": "Discovery Gardens"
+            },
+            {
+                "areas": "",
+                "category": "area_filter",
+                "display": true,
+                "id": "867b3c47-e7b9-4d96-a254-aad6a2a0cf13",
+                "name": "Dubai Studio City"
+            },
+            {
+                "areas": ",",
+                "category": "area_filter",
+                "display": true,
+                "id": "468276ed-8cfa-421e-9d40-52852b633416",
+                "name": "Zaabeel"
+            }
+        ],
+        "categories": [
+            {
+                "category": "categories",
+                "display": true,
+                "id": "944e0801-6c33-4aa4-9672-96516289ded2",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/CategoryFilters/fine-dining.png",
+                "name": "Fine dining"
+            },
+            {
+                "category": "categories",
+                "display": true,
+                "id": "70d069c4-0630-4acd-847d-8d58447b63f3",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/CategoryFilters/casual-dining.png",
+                "name": "Casual dining"
+            },
+            {
+                "category": "categories",
+                "display": true,
+                "id": "bffc1cc1-d9b7-4de9-876c-c1ae24539a5c",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/CategoryFilters/cafes.png",
+                "name": "Cafes"
+            },
+            {
+                "category": "categories",
+                "display": true,
+                "id": "6e1d4abe-3ced-4a50-af1e-f34cc76d83eb",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/CategoryFilters/quick-bites.png",
+                "name": "Quick bites"
+            },
+            {
+                "category": "categories",
+                "display": true,
+                "id": "26c23d7c-e50e-4845-b6b0-aa65b1ac8f05",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/CategoryFilters/family-dining.png",
+                "name": "Family dining"
+            },
+            {
+                "category": "categories",
+                "display": true,
+                "id": "5640a824-1a63-41f7-ad0a-8270fbff9eed",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/CategoryFilters/pubs-and-bars.png",
+                "name": "Pubs & bars"
+            },
+            {
+                "category": "categories",
+                "display": true,
+                "id": "1f67d55b-1bbe-419e-b34c-8dd41e2f5380",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/CategoryFilters/pool-and-beach.png",
+                "name": "Pool & beach"
+            }
+        ],
+        "collections": [
+            {
+                "base_image_url": null,
+                "category": "collections",
+                "collection_category": "Todaysdeals",
+                "description": "Limited-time savings of up to 50%, selected for you",
+                "display": true,
+                "id": "34374a32-464a-4de1-ab58-a51842f3301d",
+                "image_url": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/Collections%202026/January/Final%20-%20Today's%20deals%20.jpg",
+                "name": "Today\u2019s Deals",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": "https://prod-mobile-cdn.talabat.com/videos/dineout/collections/finalTodaysDeals.mp4"
+            },
+            {
+                "base_image_url": null,
+                "category": "collections",
+                "collection_category": "Newondineout",
+                "description": "Fresh additions to DineOut, newly available restaurants worth checking out",
+                "display": true,
+                "id": "0aba22f1-2192-4677-a318-66ab48bd5676",
+                "image_url": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/Collections%202026/January/Final-NewonDineout.jpg",
+                "name": "New on DineOut",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": "https://prod-mobile-cdn.talabat.com/videos/dineout/collections/finalNewOnDineout.mp4"
+            },
+            {
+                "base_image_url": null,
+                "category": "collections",
+                "collection_category": "Alloveryourfeed",
+                "description": "We\u2019ve curated the places everyone\u2019s talking about, saving, and booking right now.",
+                "display": true,
+                "id": "a449c56c-245d-49a5-91ab-21fb3c3d93c3",
+                "image_url": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/Collections%202026/January/All%20over%20your%20Feed%20-%20Updated%20screenshot.jpg",
+                "name": "All Over your Feed",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": "https://prod-mobile-cdn.talabat.com/videos/dineout/collections/all_over_ur_feed.mp4"
+            },
+            {
+                "base_image_url": null,
+                "category": "collections",
+                "collection_category": "Forthisweather",
+                "description": "Outdoor and open-air dining spots that are best enjoyed this time of year.",
+                "display": true,
+                "id": "0bc01762-69e0-41fd-b884-3621b95f73a2",
+                "image_url": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/Collections%202026/January/1-forthisweather.jpg",
+                "name": "For this weather",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": "https://prod-mobile-cdn.talabat.com/videos/dineout/collections/forThisWeather.mp4"
+            },
+            {
+                "base_image_url": null,
+                "category": "collections",
+                "collection_category": "PlateAwards2025",
+                "description": "Nominated restaurants, loved and revisited.",
+                "display": true,
+                "id": "6051c832-1ce0-4b96-8657-687ef279286c",
+                "image_url": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/Collections%202026/January/Plate%20Awards%202025%20screenshot%202.mp4.jpg",
+                "name": "Most Loved",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": "https://prod-mobile-cdn.talabat.com/videos/dineout/collections/plate5Mins.mp4"
+            },
+            {
+                "base_image_url": null,
+                "category": "collections",
+                "collection_category": "Dubaiafterdark",
+                "description": "We\u2019ve picked late-night dining spots that keep Dubai buzzing all night long.",
+                "display": true,
+                "id": "ec11403f-3e8c-4931-8a8d-a32f188f15b7",
+                "image_url": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/Collections%202026/January/Final-Dubaiafterdark.jpg",
+                "name": "Nights in Dubai",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": "https://prod-mobile-cdn.talabat.com/videos/dineout/collections/dubaiAfterDark.mp4"
+            },
+            {
+                "base_image_url": null,
+                "category": "collections",
+                "collection_category": "B1G1Packages",
+                "description": "What\u2019s better than one? Two! Enjoy B1G1 offers across top restaurants.",
+                "display": true,
+                "id": "de5c3f5a-e1e0-4c6b-bda3-0f475363f234",
+                "image_url": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/Collections%202026/January/Final%20-%20B1G1.jpg",
+                "name": "B1G1",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": "https://prod-mobile-cdn.talabat.com/videos/dineout/collections/b1g1.mp4"
+            },
+            {
+                "base_image_url": null,
+                "category": "collections",
+                "collection_category": "Michelinguides",
+                "description": "We\u2019ve curated a selection of restaurants recognised by the Michelin Guide.",
+                "display": true,
+                "id": "f181a418-ac29-41b6-9d7c-0425d4f1f57f",
+                "image_url": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/Collections%202026/January/1-Michelin.jpg",
+                "name": "Michelin Guides",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": "https://prod-mobile-cdn.talabat.com/videos/dineout/collections/michelin.mp4"
+            }
+        ],
+        "cuisine_category": [
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "e2c5e25d-0414-47db-876e-cd0caf947b35",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/breakfast.png",
+                "name": "Breakfast",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "7b3b3cdb-c22a-4750-baa2-1d153b3752e8",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/desserts.png",
+                "name": "Desserts",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "c90ce81d-15b0-46fe-8f5e-a9db2ba6968f",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/coffee.png",
+                "name": "Coffee",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "b06e9a4c-6d7f-46f0-87fd-e2cb1fbfd035",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/cafe.png",
+                "name": "Cafe",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "92fca5cc-a968-496b-879a-f38a0c9b94ab",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/international.png",
+                "name": "International",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "355eeddd-ee75-4a6d-8161-887e9d24cfb0",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sandwiches.png",
+                "name": "Sandwiches",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "5fa0a8e0-4a80-456f-8e25-cf7bbb539d0c",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/asian.png",
+                "name": "Asian",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "3266ddf1-8524-4165-a0de-cde3700f8494",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/grills.png",
+                "name": "Grills",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "4909c7ce-0a0c-4958-8f31-ac5d1a7d2dae",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/healthy.png",
+                "name": "Healthy",
+                "nested_cuisines": null
+            },
+            {
+                "category": "cuisines",
+                "cuisines": "",
+                "display": true,
+                "id": "756297a8-32d6-4507-a325-a63bfbee4e45",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/arabic.png",
+                "name": "Arabic",
+                "nested_cuisines": null
+            },
+            {
+                "category": "CUISINES",
+                "cuisines": "",
+                "display": true,
+                "id": "b42f7eff-6db8-4f8e-c89e-bcfe17ffcd84",
+                "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/all_cuisine.png",
+                "name": "View All",
+                "nested_cuisines": [
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "fda6fa3e-3e39-4c29-814d-8efc42c44654",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/afghani.png",
+                        "name": "Afghani",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "a4129f06-faf0-49e8-b1d6-7d744d13543d",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/american.png",
+                        "name": "American",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "756297a8-32d6-4507-a325-a63bfbee4e45",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/arabic.png",
+                        "name": "Arabic",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "5fa0a8e0-4a80-456f-8e25-cf7bbb539d0c",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/asian.png",
+                        "name": "Asian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "a9e2e15c-c33c-4fc0-b793-991fac0848bc",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bakery.png",
+                        "name": "Bakery",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "346efe02-1c1d-42a5-aa1c-5a8b6aeb5446",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bbq.png",
+                        "name": "BBQ",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "4b709a8c-c557-45a0-ba42-e56315afd7f8",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/beverages.png",
+                        "name": "Beverages",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "85861aab-bbfd-4e73-9e15-e4be20665ed8",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/biryani.png",
+                        "name": "Biryani",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "e2c5e25d-0414-47db-876e-cd0caf947b35",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/breakfast.png",
+                        "name": "Breakfast",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "2e2a9a1c-4672-4969-9c0a-58ee2e53abb7",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/british.png",
+                        "name": "British",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "3b4bc4c9-66c9-4e30-8582-e745d3222506",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bubble-tea.png",
+                        "name": "Bubble tea",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "826cf14f-cca3-455a-98a0-5dee25142fe0",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/burgers.png",
+                        "name": "Burgers",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "b06e9a4c-6d7f-46f0-87fd-e2cb1fbfd035",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/cafe.png",
+                        "name": "Cafe",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "e292e418-3926-4117-9001-a0f7d210d0f0",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/cakes.png",
+                        "name": "Cakes",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "273811f4-b8e6-4ceb-87a8-7e0169c86fa3",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/chicken.png",
+                        "name": "Chicken",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "b972ab41-c4c2-4b46-9307-8e955408e750",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/chinese.png",
+                        "name": "Chinese",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "c90ce81d-15b0-46fe-8f5e-a9db2ba6968f",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/coffee.png",
+                        "name": "Coffee",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "8bbb6f44-034e-4320-be74-236a814bb1e8",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/continental.png",
+                        "name": "Continental",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "7b3b3cdb-c22a-4750-baa2-1d153b3752e8",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/desserts.png",
+                        "name": "Desserts",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "e9924095-e455-4509-a1b0-2a968a28f0b2",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/dim-sum.png",
+                        "name": "Dim sum",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "5417bdcb-fe87-43cd-9cc6-bdf717b61555",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/doner.png",
+                        "name": "Doner",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "b8708085-d6f9-47ad-96f2-d3ffcd90edba",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/egyptian.png",
+                        "name": "Egyptian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "e29a3054-7677-4ca3-8c5d-5f0aa8ac8d35",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/emirati.png",
+                        "name": "Emirati",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "35c15d2a-4fa9-4358-9970-ed980e7bc7d5",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/european.png",
+                        "name": "European",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "719ebc78-9c6a-49ca-8ec2-ae1c1ee354b9",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fast-food.png",
+                        "name": "Fast Food",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "a25b65c8-c9b4-4d6d-8aa7-04016bcfc214",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/filipino.png",
+                        "name": "Filipino",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "198f3b81-66ed-457c-b32b-7a73033224bf",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/french.png",
+                        "name": "French",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "15294c56-1177-4a3f-8cf9-799434eee605",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fried-chicken.png",
+                        "name": "Fried Chicken",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "0c0b7d17-509d-43a8-a63f-1acfeacc2de7",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/frozen-yogurt.png",
+                        "name": "Frozen Yogurt",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "6a372c63-200a-43e8-bec8-88422ff2c1e6",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/gelato.png",
+                        "name": "Gelato",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "de5b5717-f203-4180-a8e6-c8eba929b21e",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/greek.png",
+                        "name": "Greek",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "3266ddf1-8524-4165-a0de-cde3700f8494",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/grills.png",
+                        "name": "Grills",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "4909c7ce-0a0c-4958-8f31-ac5d1a7d2dae",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/healthy.png",
+                        "name": "Healthy",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "f016539d-af0c-4916-bcd2-1c3badb623da",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/hot-dogs.png",
+                        "name": "Hot Dogs",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "aef1cf32-042e-4313-b54d-eee0afdf9b96",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/ice-cream.png",
+                        "name": "Ice Cream",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "b3da30cb-aa4f-4995-b643-b83b0d95cdf8",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/indian.png",
+                        "name": "Indian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "5c0be4e8-3eec-4a4f-b245-c89d98b8c558",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/indonesian.png",
+                        "name": "Indonesian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "92fca5cc-a968-496b-879a-f38a0c9b94ab",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/international.png",
+                        "name": "International",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "995498a2-618b-45e1-b987-1db485327a76",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/iranian.png",
+                        "name": "Iranian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "0806c4f3-7029-40f8-9b45-fba7113ab820",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/italian.png",
+                        "name": "Italian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "5089ff2e-fbc7-4212-b3b0-da8ec52d8b63",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/japanese.png",
+                        "name": "Japanese",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "dd46275a-42ab-4f06-b1c3-4c5a2ed6d66d",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/kebab.png",
+                        "name": "Kebab",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "c77dd836-25ec-4904-afe3-0f9c71aed1fb",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/kerala.png",
+                        "name": "Kerala",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "6efada06-3da0-407e-a598-4cb2a289f282",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/korean.png",
+                        "name": "Korean",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "93b02af6-89a7-4e58-a9a2-3e71b63772f0",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/latin-american.png",
+                        "name": "Latin american",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "a52f0aff-770a-48a8-ade2-c4f78253ef1d",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/lebanese.png",
+                        "name": "Lebanese",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "d993fa39-f436-4147-acef-90d5b82b2455",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/manaqeesh.png",
+                        "name": "Manaqeesh",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "ff466f6c-15e1-4ca7-b40e-9f1b484b2a08",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mandi.png",
+                        "name": "Mandi",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "1bbee865-ffa0-47f0-ae77-921c24780d7b",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mediterranean.png",
+                        "name": "Mediterranean",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "1b4a62e4-07b2-4f29-bdb9-ec6163f84a38",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mexican.png",
+                        "name": "Mexican",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "e67d0650-d7c4-48eb-985a-6cd49cb8ff39",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mezze.png",
+                        "name": "Mezze",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "ccd22b37-c1dc-4422-b90a-e4e2b537328b",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/middle-eastern.png",
+                        "name": "Middle eastern",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "83d47879-0775-4a37-a16c-8e67016e4a06",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/north-indian.png",
+                        "name": "North indian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "c5aef44d-3920-471c-88fa-49589014fc8c",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pakistani.png",
+                        "name": "Pakistani",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "7eb3e008-fa2c-44f5-a6c0-59b657eb8506",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pastries.png",
+                        "name": "Pastries",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "67b65255-4a77-4889-9b6d-86d8e9fa5a69",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/peruvian.png",
+                        "name": "Peruvian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "e9674491-1e18-4eb1-b6d7-b2a85dcad44d",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pizza.png",
+                        "name": "Pizza",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "199e50f1-8ca6-4ae6-a8a0-823c1de91b83",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/portuguese.png",
+                        "name": "Portuguese",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "91f3fceb-e4b8-4aa3-b112-785b0a6c4c23",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/russian.png",
+                        "name": "Russian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "355eeddd-ee75-4a6d-8161-887e9d24cfb0",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sandwiches.png",
+                        "name": "Sandwiches",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "5800381e-c360-469d-a0fe-0551732092f0",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/seafood.png",
+                        "name": "Seafood",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "489b91cd-b4be-4e54-a8a6-44850577385e",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/shawarma.png",
+                        "name": "Shawarma",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "e3191749-eecd-4603-9315-5a79c0053093",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/south-indian.png",
+                        "name": "South indian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "5fa5900e-66d6-4b33-848a-a4d21c2cb7c0",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/street-food.png",
+                        "name": "Street food",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "bc3aad56-5038-4487-8bd7-ef91988bda84",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sushi.png",
+                        "name": "Sushi",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "6e0c13ef-e106-4d69-ab14-17dca4ec11f3",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/tea.png",
+                        "name": "Tea",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "f5dea1e6-86a1-4d93-b4b0-025ff8968ef3",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/thai.png",
+                        "name": "Thai",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "6cb9398c-1ad1-43f2-9953-788d182b9c82",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/turkish.png",
+                        "name": "Turkish",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "3eb67cc5-d991-4f7f-a474-9db57e30aa1b",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/ukrainian.png",
+                        "name": "Ukrainian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "b9fdfbfb-1472-4222-88d3-bfd7da6e7255",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/veg-only.png",
+                        "name": "Veg only",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "7b418ad4-9c35-48cd-903b-ef45a9ca9d7b",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/vegan.png",
+                        "name": "Vegan",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "8c5a2308-556c-4318-b24a-555e850c6697",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/vegetarian.png",
+                        "name": "Vegetarian",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "91198f08-27a6-4ca7-b568-5198943b1acf",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/vietnamese.png",
+                        "name": "Vietnamese",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "c3c0c49a-4c99-45bc-b680-d90c69132d8a",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/wings.png",
+                        "name": "Wings",
+                        "nested_cuisines": null
+                    },
+                    {
+                        "category": "cuisines",
+                        "cuisines": "",
+                        "display": true,
+                        "id": "80a620c2-3531-4fbe-a1bb-d7b0a4e6339d",
+                        "image_url": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/yemeni.png",
+                        "name": "Yemeni",
+                        "nested_cuisines": null
+                    }
+                ]
+            }
+        ],
+        "discoverability": [
+            {
+                "category": "discoverability",
+                "display": true,
+                "id": "1f35bcf8-6a55-4f35-8aad-49c33d3622a6",
+                "name": "talabat Pro"
+            },
+            {
+                "category": "discoverability",
+                "display": true,
+                "id": "581a7917-8c40-4fbc-89a9-0e124ae0abf0",
+                "name": "Top discounts"
+            },
+            {
+                "category": "discoverability",
+                "display": true,
+                "id": "e3e636a4-7702-4fa5-b300-77896f32072a",
+                "name": "Rating 4.0+"
+            },
+            {
+                "category": "discoverability",
+                "display": true,
+                "id": "9055a82b-673e-488c-a197-abe02e20d389",
+                "name": "Buy 1 Get 1"
+            },
+            {
+                "category": "discoverability",
+                "display": true,
+                "id": "5a065712-07ec-4122-b647-c75bfbbd794d",
+                "name": "Featured"
+            },
+            {
+                "category": "discoverability",
+                "display": true,
+                "id": "343a02ea-0541-470d-b222-04cc35dcfd4c",
+                "name": "Newly added"
+            }
+        ],
+        "location_hubs": [
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "City Walk/Al Wasl",
+                "description": "46 deals",
+                "display": true,
+                "id": "ba29b1e3-c118-4c51-9759-9b7d28a456e0",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/cw.png",
+                "name": "City Walk/Al Wasl",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "DIFC",
+                "description": "19 deals",
+                "display": true,
+                "id": "1a17d5aa-4a7e-4f95-9260-c146c5a0bf71",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/difc.png",
+                "name": "DIFC",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Dubai mall",
+                "description": "48 deals",
+                "display": true,
+                "id": "899c0c17-7a29-430a-a3ea-fef127ab2bb9",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/dubaimall.png",
+                "name": "Dubai mall",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Jumeirah",
+                "description": "31 deals",
+                "display": true,
+                "id": "8243e96b-328c-4e29-bc0c-20c1aad50ec6",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/jumeirah.png",
+                "name": "Jumeirah",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Dubai Festival City",
+                "description": "28 deals",
+                "display": true,
+                "id": "ce8387a4-85d8-461c-bcde-ba4482e05ba0",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/dfc.png",
+                "name": "Dubai Festival City",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Mall of the Emirates",
+                "description": "13 deals",
+                "display": true,
+                "id": "5fc3be63-142e-48c8-8ad0-674b0dec2319",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/moe.png",
+                "name": "Mall of the Emirates",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Dubai Hills Mall",
+                "description": "24 deals",
+                "display": true,
+                "id": "2c99e7c1-395b-4be5-b1d1-fa5505eeedf7",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/dubaihills.png",
+                "name": "Dubai Hills Mall",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Barsha",
+                "description": "78 deals",
+                "display": true,
+                "id": "bc3fb62a-6d18-4f12-b86c-8cfe97f31d4c",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/barsha.png",
+                "name": "Barsha",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Silicon Oasis",
+                "description": "44 deals",
+                "display": true,
+                "id": "832b1b31-2b12-409b-910c-52857bd30bb5",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/dso.png",
+                "name": "Silicon Oasis",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Mirdif",
+                "description": "25 deals",
+                "display": true,
+                "id": "74916ac2-e043-4248-a3c6-95b4611e078b",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/mirdiff.png",
+                "name": "Mirdif",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Palm Jumeirah",
+                "description": "30 deals",
+                "display": true,
+                "id": "36800229-4372-4a59-b2d8-b2b790a3f765",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/palm.png",
+                "name": "Palm Jumeirah",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "JVC",
+                "description": "16 deals",
+                "display": true,
+                "id": "b1492150-7c0e-4f0d-b0ac-327a8a11ed1d",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/jvc.png",
+                "name": "JVC",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Motor City",
+                "description": "21 deals",
+                "display": true,
+                "id": "2006079c-4fba-4ac5-ba3b-9d0420836273",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/motor.png",
+                "name": "Motor City",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Marina",
+                "description": "32 deals",
+                "display": true,
+                "id": "c1448210-db23-4c88-9aa5-00d4a009b6d5",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/marina.png",
+                "name": "Marina",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "JLT",
+                "description": "60 deals",
+                "display": true,
+                "id": "5dab456b-6e6d-44e6-b563-f7e6a0de8a04",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/jlt.png",
+                "name": "JLT",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "JBR",
+                "description": "35 deals",
+                "display": true,
+                "id": "04d0fb21-ca5c-49ea-ba09-bcee5719ffaa",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/jbr.png",
+                "name": "JBR",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Yas Island",
+                "description": "13 deals",
+                "display": true,
+                "id": "949fc3ce-5fcc-46e7-9f0a-6442ed29a54e",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/yas.png",
+                "name": "Yas Island",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            },
+            {
+                "base_image_url": null,
+                "category": "location_hubs",
+                "collection_category": "Reem Island",
+                "description": "10 deals",
+                "display": true,
+                "id": "057bb163-de05-42af-8278-d6d9bd4cc6ab",
+                "image_url": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/reem.png",
+                "name": "Reem Island",
+                "total_items": 0,
+                "total_pages": 0,
+                "vendors": [],
+                "video_url": ""
+            }
+        ],
+        "sort_by": [
+            {
+                "display_name": "Distance",
+                "key": "distance",
+                "name": "Nearest first"
+            },
+            {
+                "display_name": "Ratings",
+                "key": "rating",
+                "name": "High ratings"
+            },
+            {
+                "display_name": "Discount",
+                "key": "discount",
+                "name": "High discounts"
+            },
+            {
+                "display_name": "Cost for two: low to high",
+                "key": "costlowtohigh",
+                "name": "Cost for two: low to high"
+            },
+            {
+                "display_name": "Cost for two: high to low",
+                "key": "costhightolow",
+                "name": "Cost for two: high to low"
+            }
+        ]
+    },
+    "header_configuration": null,
+    "media": [
+        {
+            "apply_overlay": true,
+            "category": "Background",
+            "path": "https://prod-mobile-cdn.talabat.com/videos/dineout/home/home_screen_v3.mp4",
+            "type": "VIDEO"
+        },
+        {
+            "apply_overlay": true,
+            "category": "Background",
+            "path": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/flash_sale_december/december_flash_sale.gif",
+            "type": "IMAGE"
+        }
+    ],
+    "sort_by": [
+        {
+            "display_name": "Distance",
+            "key": "distance",
+            "name": "Nearest first"
+        },
+        {
+            "display_name": "Ratings",
+            "key": "rating",
+            "name": "High ratings"
+        },
+        {
+            "display_name": "Discount",
+            "key": "discount",
+            "name": "High discounts"
+        },
+        {
+            "display_name": "Cost for two: low to high",
+            "key": "costlowtohigh",
+            "name": "Cost for two: low to high"
+        },
+        {
+            "display_name": "Cost for two: high to low",
+            "key": "costhightolow",
+            "name": "Cost for two: high to low"
+        }
+    ],
+    "total_items": 1368,
+    "total_pages": 69,
+    "vendors": [
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "description": "Al Wasl",
+            "distance_text": "117 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/GazeboCover_Image_New_1_1638917149337785521.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/logo_637658221571030030.jpg",
+            "google_place_id": "ChIJjRnSJZVDXz4RkE7T9T2AKA8",
+            "id": 733448,
+            "is_sponsored": false,
+            "lat": 25.208200551589954,
+            "logo": "logo_637658221571030030.jpg",
+            "lon": 55.26176547301637,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/11%20-%20Food%20-%20Gazebo.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/11%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/10%20-%20Food%20-%20Gazebo.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/10%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%201.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%201.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%203.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%203.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%202.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo%20City%20Walk%20-%202.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/6%20-%20Food%20-%20Gazebo.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/6%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/4%20-%20Food%20-%20Gazebo.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/4%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/8%20-%20Food%20-%20Gazebo.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/8%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/7%20-%20Food%20-%20Gazebo.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/7%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/9%20-%20Food%20-%20Gazebo.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/9%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/5%20-%20Food%20-%20Gazebo.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/5%20-%20Food%20-%20Gazebo.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo-CW-07.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Gazebo%20-%20City%20walk%20/Gazebo-CW-07.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 10:00am-12:00am ",
+            "phone": "04 553 4580",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.0
+                }
+            ],
+            "rating": {
+                "rating_count": 288,
+                "source": "Google Maps",
+                "value": 4.6
+            },
+            "subtitle": "Asian, Biryani, Kebab, Indian, Grills",
+            "title": "Gazebo, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "Cover_1F_636996772781288915.jpg",
+            "description": "Al Safa",
+            "distance_text": "145 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/Cover_1F_636996772781288915.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Capture637978166231369061.PNG",
+            "google_place_id": "ChIJ6dzZr65DXz4RYIirb6123po",
+            "id": 689317,
+            "is_sponsored": false,
+            "lat": 25.20802259782993,
+            "logo": "Capture637978166231369061.PNG",
+            "lon": 55.26196641163943,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/Filli%20Select/8%20-%20QC%20-%20Filli%20Select.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/Filli%20Select/8%20-%20QC%20-%20Filli%20Select.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/Filli%20Select/7%20-%20QC%20-%20Filli%20Select.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/Filli%20Select/7%20-%20QC%20-%20Filli%20Select.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-01.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-01.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-04.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-04.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/Filli%20Select/1%20-%20QC%20-%20Filli%20Select.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/Filli%20Select/1%20-%20QC%20-%20Filli%20Select.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-06.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-06.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-05.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-05.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-04A.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Filli%20select%20-%20Citywalk/Filli-04A.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/Filli%20Select/2%20-%20QC%20-%20Filli%20Select.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/Filli%20Select/2%20-%20QC%20-%20Filli%20Select.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/Filli%20Select/4%20-%20QC%20-%20Filli%20Select.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/Filli%20Select/4%20-%20QC%20-%20Filli%20Select.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/Filli%20Select/5%20-%20QC%20-%20Filli%20Select.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/Filli%20Select/5%20-%20QC%20-%20Filli%20Select.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/Filli%20Select/6%20-%20QC%20-%20Filli%20Select.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/Filli%20Select/6%20-%20QC%20-%20Filli%20Select.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 9:00am-12:00am ",
+            "phone": "0523711667",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "15% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.0
+                }
+            ],
+            "rating": {
+                "rating_count": 589,
+                "source": "Google Maps",
+                "value": 4.6
+            },
+            "subtitle": "Grills, Indian, Biryani, Curry, North indian",
+            "title": "Filli Select, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 250",
+            "cover": "44bb714b763842b88e1a9df42638882663673400690.jpeg",
+            "description": "Al Wasl",
+            "distance_text": "155 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/44bb714b763842b88e1a9df42638882663673400690.jpeg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/logo638865416114499561.jpg",
+            "google_place_id": "ChIJEYjD3x5DXz4R6iSAM-Q_Rrs",
+            "id": 695960,
+            "is_sponsored": false,
+            "lat": 25.208286219689946,
+            "logo": "logo638865416114499561.jpg",
+            "lon": 55.26237270919267,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/L_Occitane%20Cafe/6%20-%20QC%20-%20L_Occitane%20Cafe_.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/L_Occitane%20Cafe/6%20-%20QC%20-%20L_Occitane%20Cafe_.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/L_Occitane%20Cafe/4%20-%20QC%20-%20L_Occitane%20Cafe_.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/L_Occitane%20Cafe/4%20-%20QC%20-%20L_Occitane%20Cafe_.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-03.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-03.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-06.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-06.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-07.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-07.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-05.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-05.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-04.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-04.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-02.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L'Occitane%20-%20Citywalk/LC-02.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202025/L_Occitane%20Cafe/5%20-%20QC%20-%20L_Occitane%20Cafe_.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202025/L_Occitane%20Cafe/5%20-%20QC%20-%20L_Occitane%20Cafe_.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 9:00am-11:30pm",
+            "phone": "04 346 1825",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "15% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 25.0
+                }
+            ],
+            "rating": {
+                "rating_count": 1106,
+                "source": "Google Maps",
+                "value": 4.5
+            },
+            "subtitle": "Pizza, Sandwiches, Burgers, Matcha, Soup, Steaks, Pasta, Breakfast, Coffee, French, Healthy, International, European, Cafe",
+            "title": "L\u2019OCCITANE CAF\u00c9, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 300",
+            "cover": "AdobeStock_108749187638868857515185795.jpg",
+            "description": "Al Wasl",
+            "distance_text": "155 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/AdobeStock_108749187638868857515185795.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Logo638868856829212031.jpg",
+            "google_place_id": "ChIJRSyXty9DXz4RlDEbfJr2ICo",
+            "id": 769096,
+            "is_sponsored": false,
+            "lat": 25.2076802,
+            "logo": "Logo638868856829212031.jpg",
+            "lon": 55.26135869999999,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/La%20Serre/3%20-%20La%20Serre.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/La%20Serre/3%20-%20La%20Serre.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/La%20Serre/2%20-%20La%20Serre.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/La%20Serre/2%20-%20La%20Serre.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/La%20Serre/1%20-%20La%20Serre.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/La%20Serre/1%20-%20La%20Serre.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/La%20Serre/4%20-%20La%20Serre.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/La%20Serre/4%20-%20La%20Serre.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/La%20Serre/5%20-%20La%20Serre.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/La%20Serre/5%20-%20La%20Serre.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 8:00am-12:00am",
+            "phone": "0523773100",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "TPRO",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.0
+                }
+            ],
+            "rating": {
+                "rating_count": 1089,
+                "source": "Google Maps",
+                "value": 4.8
+            },
+            "subtitle": "Cafe, Bakery, French",
+            "title": "La Serre,  City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 400",
+            "cover": "Luigi_Header_shot00126638865521614650829.jpg",
+            "description": "Al Wasl",
+            "distance_text": "165 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/Luigi_Header_shot00126638865521614650829.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Resized_Logo_1638865519604615835.jpg",
+            "google_place_id": "ChIJx5JyNXZDXz4RyRZKqMUYHBc",
+            "id": 768625,
+            "is_sponsored": false,
+            "lat": 25.2076848,
+            "logo": "Resized_Logo_1638865519604615835.jpg",
+            "lon": 55.26171299999999,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Primi/4%20-%20Primi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Primi/4%20-%20Primi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Primi/5%20-%20Primi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Primi/5%20-%20Primi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Primi/1%20-%20Primi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Primi/1%20-%20Primi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Primi/2%20-%20Primi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Primi/2%20-%20Primi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Primi/3%20-%20Primi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Primi/3%20-%20Primi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Primi/6%20-%20Primi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Primi/6%20-%20Primi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Primi/7%20-%20Primi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Primi/7%20-%20Primi.jpg"
+                }
+            ],
+            "opening_hours": "Sun-Wed: 12:00pm-12:00am  Thu-Sat: 12:00pm-1:00am",
+            "phone": "0569924326",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "20% off",
+                    "type": "PERCENTAGE",
+                    "value": 20.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 25.0
+                }
+            ],
+            "rating": {
+                "rating_count": 1069,
+                "source": "Google Maps",
+                "value": 4.7
+            },
+            "subtitle": "Italian",
+            "title": "Primi - City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 50",
+            "cover": "cover_63638671736054217525.jpg",
+            "description": "Al Wasl",
+            "distance_text": "189 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/cover_63638671736054217525.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Moishi_Logo_Pantone1638732472504002019.jpg",
+            "google_place_id": "ChIJc5ydKGRCXz4Rp6sansyZAnU",
+            "id": 34578,
+            "is_sponsored": false,
+            "lat": 25.2081777423606,
+            "logo": "Moishi_Logo_Pantone1638732472504002019.jpg",
+            "lon": 55.262698483467105,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Moishi/Citywalk/1%20-%20Citywalk%20-%20Moishi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Moishi/Citywalk/1%20-%20Citywalk%20-%20Moishi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Moishi/Citywalk/2%20-%20Citywalk%20-%20Moishi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Moishi/Citywalk/2%20-%20Citywalk%20-%20Moishi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Moishi/Citywalk/3%20-%20Citywalk%20-%20Moishi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Moishi/Citywalk/3%20-%20Citywalk%20-%20Moishi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Moishi/Food/4%20-%20Moishi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Moishi/Food/4%20-%20Moishi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Moishi/Food/5%20-%20Moishi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Moishi/Food/5%20-%20Moishi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Moishi/Food/6%20-%20Moishi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Moishi/Food/6%20-%20Moishi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Moishi/Food/7%20-%20Moishi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Moishi/Food/7%20-%20Moishi.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Moishi/Food/8%20-%20Moishi.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Moishi/Food/8%20-%20Moishi.jpg"
+                }
+            ],
+            "opening_hours": " Weekdays:10:00am-11:00pm Weekends: 10:00am-12:00am ",
+            "phone": "0528517629",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "15% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 20.0
+                }
+            ],
+            "rating": {
+                "rating_count": 210,
+                "source": "Google Maps",
+                "value": 4
+            },
+            "subtitle": "Ice Cream, Desserts, Ice cream, Specialty Store",
+            "title": "M`OISH\u00ce, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 250",
+            "cover": "2a872920eed546b582eef1d0d638882657305295658.jpeg",
+            "description": "Al Wasl",
+            "distance_text": "205 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/2a872920eed546b582eef1d0d638882657305295658.jpeg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/MELENZANE_logo_(1)_636941317774392165.jpg",
+            "google_place_id": "ChIJqQBgabxDXz4RkXN3FcXmmGk",
+            "id": 34883,
+            "is_sponsored": false,
+            "lat": 25.207741255283235,
+            "logo": "MELENZANE_logo_(1)_636941317774392165.jpg",
+            "lon": 55.262520116567615,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/Melenzanefood-03.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/Melenzanefood-03.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/Melenzanefood-04.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/Melenzanefood-04.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/MZ-03.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/MZ-03.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/MZ-05.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/MZ-05.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/MZ-01.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/MZ-01.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/MZ-07.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/MZ-07.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/MZ-04.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/MZ-04.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/Melanzanefood-02.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/Melanzanefood-02.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Melenzane%20-%20citywalk/Melenzanefood-01.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Melenzane%20-%20citywalk/Melenzanefood-01.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 12:00pm-12:00am",
+            "phone": "04 252 2226",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "15% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "15% off",
+                    "type": "PERCENTAGE",
+                    "value": 30.0
+                }
+            ],
+            "rating": {
+                "rating_count": 1256,
+                "source": "Google Maps",
+                "value": 4.4
+            },
+            "subtitle": "Italian, Pizza, Pasta",
+            "title": "MELENZAN\u00c8, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 200",
+            "cover": "b276120619bf4da69b21c8a5a638882664409347271.jpeg",
+            "description": "Al Safa",
+            "distance_text": "226 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/b276120619bf4da69b21c8a5a638882664409347271.jpeg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Mint638937055655971796.jpg",
+            "google_place_id": "ChIJ43Di9phDXz4RMjg6uCZ8uRo",
+            "id": 704720,
+            "is_sponsored": false,
+            "lat": 25.2074895,
+            "logo": "Mint638937055655971796.jpg",
+            "lon": 55.26252529999999,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "DineOut/Vendors-03/Mint/7%20-%20Mint.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Mint/7%20-%20Mint.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "DineOut/Vendors-03/Mint/5%20-%20Mint.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Mint/5%20-%20Mint.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "DineOut/Vendors-03/Mint/1%20-%20Mint.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Mint/1%20-%20Mint.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "DineOut/Vendors-03/Mint/2%20-%20Mint.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Mint/2%20-%20Mint.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "DineOut/Vendors-03/Mint/3%20-%20Mint.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Mint/3%20-%20Mint.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "DineOut/Vendors-03/Mint/4%20-%20Mint.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Mint/4%20-%20Mint.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "DineOut/Vendors-03/Mint/6%20-%20Mint.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Mint/6%20-%20Mint.jpg"
+                }
+            ],
+            "opening_hours": "Weekdays: 9:00am-12:00am  Weekends: 9:00am-1:00am",
+            "phone": "0503441109",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "30% off",
+                    "type": "PERCENTAGE",
+                    "value": 30.0
+                }
+            ],
+            "rating": {
+                "rating_count": 1379,
+                "source": "Google Maps",
+                "value": 4.7
+            },
+            "subtitle": "Breakfast, International, Italian, Pasta, Pizza, Mediterranean, Coffee & Tea, Desserts, Burgers, Tea, Bakery, Salad, Healthy, Continental, Vegetarian, Beverages, Cafe, Coffee, European",
+            "title": "MINT, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 300",
+            "cover": "72ddebac768041f584cebd66f638882656698933467.jpeg",
+            "description": "Al Wasl",
+            "distance_text": "246 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/72ddebac768041f584cebd66f638882656698933467.jpeg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Untitled_design_33638360546760764819.png",
+            "google_place_id": "ChIJZXn3du1DXz4RpnIw9CzY4-s",
+            "id": 36676,
+            "is_sponsored": false,
+            "lat": 25.206852136925608,
+            "logo": "Untitled_design_33638360546760764819.png",
+            "lon": 55.260925763289535,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/New-Venue/Citywalk/3%20-%20Citywalk%20-%20L_Antica%20.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/New-Venue/Citywalk/3%20-%20Citywalk%20-%20L_Antica%20.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/New-Venue/Citywalk/4%20-%20Citywalk%20-%20L_Antica%20.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/New-Venue/Citywalk/4%20-%20Citywalk%20-%20L_Antica%20.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/New-Venue/Citywalk/2%20-%20Citywalk%20-%20L_Antica%20.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/New-Venue/Citywalk/2%20-%20Citywalk%20-%20L_Antica%20.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-1_.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-1_.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-6.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-6.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-2.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-2.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-7.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-7.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-8.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/Food%20/L_Antica%20Food%20Resized-8.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/L_Antica%20Pizza/New-Venue/Citywalk/1%20-%20Citywalk%20-%20L_Antica%20.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/L_Antica%20Pizza/New-Venue/Citywalk/1%20-%20Citywalk%20-%20L_Antica%20.jpg"
+                }
+            ],
+            "opening_hours": "Sun-Tue & Thu: 12:00pm-11:30pm  Wed: 12:00pm-11:00pm Fri-Sat: 12:00pm-12:30am",
+            "phone": "04 224 0040",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.0
+                }
+            ],
+            "rating": {
+                "rating_count": 3182,
+                "source": "Google Maps",
+                "value": 4.5
+            },
+            "subtitle": "Pizza, Italian, Pasta, European",
+            "title": "L\u2019antica Pizzeria da Michele, Al Wasl"
+        },
+        {
+            "average_bill": "Avg. for two AED 200",
+            "cover": "9a261fa95c224d9ea9c118a7f638882664958227191.jpeg",
+            "description": "Al Bada'a",
+            "distance_text": "248 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/9a261fa95c224d9ea9c118a7f638882664958227191.jpeg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/logo_637206439238967273.jpg",
+            "google_place_id": "ChIJQz5YLhJDXz4RCXn3JYxeb6I",
+            "id": 48953,
+            "is_sponsored": false,
+            "lat": 25.20756493973505,
+            "logo": "logo_637206439238967273.jpg",
+            "lon": 55.262916759507185,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2003.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2003.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2002.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2002.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2001.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2001.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20Walk%20-%2008.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20Walk%20-%2008.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20Walk%20-%2006.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20Walk%20-%2006.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Food%20Generic/Saya%20-%20General%20-%2002.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Food%20Generic/Saya%20-%20General%20-%2002.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20Walk%20-%2007.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20Walk%20-%2007.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Food%20Generic/Saya%20-%20General%20-%2004.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Food%20Generic/Saya%20-%20General%20-%2004.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2004.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2004.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2005.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Saya%20Cafe/New%20Vendor%20given/Citywalk/Saya%20-%20City%20walk%20-%2005.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 9:00am-1:00am",
+            "phone": "050 541 8373",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.0
+                }
+            ],
+            "rating": {
+                "rating_count": 2079,
+                "source": "Google Maps",
+                "value": 4.4
+            },
+            "subtitle": "Breakfast, Mediterranean, Desserts, International, Cafe, Coffee",
+            "title": "Saya Braserrie Cafe, Al Bada'a City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 200",
+            "cover": "20181219_Talabat_UAE_atti638856764631335587.jpg",
+            "description": "Al Wasl",
+            "distance_text": "273 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/20181219_Talabat_UAE_atti638856764631335587.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Screenshot_20250616_13262638856763257486603.jpg",
+            "google_place_id": "ChIJKY9QccNDXz4RyrnWLH1LCE0",
+            "id": 767187,
+            "is_sponsored": false,
+            "lat": 25.20777829999999,
+            "logo": "Screenshot_20250616_13262638856763257486603.jpg",
+            "lon": 55.263405,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Said%20cafe/6%20-%20SAID%20cafe.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Said%20cafe/6%20-%20SAID%20cafe.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Said%20cafe/5%20-%20SAID%20cafe.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Said%20cafe/5%20-%20SAID%20cafe.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Said%20cafe/2%20-%20SAID%20cafe.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Said%20cafe/2%20-%20SAID%20cafe.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Said%20cafe/8%20-%20SAID%20cafe.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Said%20cafe/8%20-%20SAID%20cafe.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Said%20cafe/3%20-%20SAID%20cafe.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Said%20cafe/3%20-%20SAID%20cafe.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Said%20cafe/4%20-%20SAID%20cafe.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Said%20cafe/4%20-%20SAID%20cafe.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Said%20cafe/7%20-%20SAID%20cafe.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Said%20cafe/7%20-%20SAID%20cafe.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/Said%20cafe/1%20-%20SAID%20cafe.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/Said%20cafe/1%20-%20SAID%20cafe.jpg"
+                }
+            ],
+            "opening_hours": "Weekdays: 9:00am-11:30pm  Weekends: 9:00am-12:30am",
+            "phone": "043866644",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.0
+                }
+            ],
+            "rating": {
+                "rating_count": 2230,
+                "source": "Google Maps",
+                "value": 4.6
+            },
+            "subtitle": "Desserts, Beverages, Coffee",
+            "title": "SAID DAL 1923, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "HeroAqaya_City_Walk_1638969077774077752.jpg",
+            "description": "Al Safa",
+            "distance_text": "278 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/HeroAqaya_City_Walk_1638969077774077752.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Aqaya_LOGO638614797265810956.jpg",
+            "google_place_id": "ChIJ2Y9UzRZpXz4RdKzfN79elCg",
+            "id": 716649,
+            "is_sponsored": false,
+            "lat": 25.207843300131596,
+            "logo": "Aqaya_LOGO638614797265810956.jpg",
+            "lon": 55.26349959940569,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Aqaya%20-%20Citywalk/City%20Walk-6.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Aqaya%20-%20Citywalk/City%20Walk-6.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Aqaya%20-%20Citywalk/City%20Walk-3.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Aqaya%20-%20Citywalk/City%20Walk-3.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Aqaya%20-%20Citywalk/City%20Walk-5.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Aqaya%20-%20Citywalk/City%20Walk-5.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202%202025/Aqaya/7-Food-Aqaya.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Aqaya/7-Food-Aqaya.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202%202025/Aqaya/4-Food-Aqaya.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Aqaya/4-Food-Aqaya.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202%202025/Aqaya/6-Food-Aqaya.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Aqaya/6-Food-Aqaya.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202%202025/Aqaya/5-Food-Aqaya.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Aqaya/5-Food-Aqaya.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 9:00am-12:00am",
+            "phone": "04 568 1159",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.0
+                }
+            ],
+            "rating": {
+                "rating_count": 106,
+                "source": "Google Maps",
+                "value": 4.5
+            },
+            "subtitle": "Desserts, Coffee, Cafe, Bakery",
+            "title": "Aqaya Caf\u00e9 & Restaurant, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 50",
+            "cover": "Talabat___750_x_300638955073528567603.jpg",
+            "description": "Al Wasl",
+            "distance_text": "280 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/Talabat___750_x_300638955073528567603.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/logoooo_637039146030030645.jpg",
+            "google_place_id": "ChIJRx1ad_tDXz4R2piVY2nY1EI",
+            "id": 714837,
+            "is_sponsored": false,
+            "lat": 25.207026077829173,
+            "logo": "logoooo_637039146030030645.jpg",
+            "lon": 55.26273648681537,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Keventers/Resized/IMG_2990.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Keventers/Resized/IMG_2990.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Keventers%20Citywalk/IMG_3180.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Keventers%20Citywalk/IMG_3180.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Keventers%20Citywalk/IMG_2980.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Keventers%20Citywalk/IMG_2980.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Keventers%20-%20Karama/Keventers%20-%20Generic%20-%20Food%20-01.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Keventers%20-%20Karama/Keventers%20-%20Generic%20-%20Food%20-01.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Keventers%20-%20Karama/Keventers%20-%20Generic%20-%20Food%20-03.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Keventers%20-%20Karama/Keventers%20-%20Generic%20-%20Food%20-03.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Keventers%20-%20Karama/Keventers%20-%20Generic%20-%20Food%20-05.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Keventers%20-%20Karama/Keventers%20-%20Generic%20-%20Food%20-05.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Keventers%20Citywalk/IMG_2995.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Keventers%20Citywalk/IMG_2995.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Keventers%20Citywalk/IMG_2986.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Keventers%20Citywalk/IMG_2986.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 8:15am-2:00am",
+            "phone": "054 581 5350",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "25% off",
+                    "type": "PERCENTAGE",
+                    "value": 25.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 30.0
+                }
+            ],
+            "rating": {
+                "rating_count": 109,
+                "source": "Google Maps",
+                "value": 4.6
+            },
+            "subtitle": "Indian, Milkshakes, Ice Cream, Desserts, Waffles, Bubble tea, Ice cream",
+            "title": "Keventers Milk Shakes, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "cover638197539101092486.jpg",
+            "description": "Al Bada'a",
+            "distance_text": "281 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/cover638197539101092486.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/1_636839814032920815.jpg",
+            "google_place_id": "ChIJ8V5J9rxDXz4Rvs86mFM45fA",
+            "id": 47987,
+            "is_sponsored": false,
+            "lat": 25.20796134685479,
+            "logo": "1_636839814032920815.jpg",
+            "lon": 55.26360680000289,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Allo%20Beirut%20Generic/Allo%20Beirut%20Generic%20-%2002.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Allo%20Beirut%20Generic/Allo%20Beirut%20Generic%20-%2002.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Allo%20Beirut%20Generic/Allo%20Beirut%20Generic%20-%2004.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Allo%20Beirut%20Generic/Allo%20Beirut%20Generic%20-%2004.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Allo-Beirut/Resized/IMG_3110.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Allo-Beirut/Resized/IMG_3110.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Allo-Beirut/Resized/IMG_3155.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Allo-Beirut/Resized/IMG_3155.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Allo-Beirut/Resized/IMG_3041.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Allo-Beirut/Resized/IMG_3041.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Allo%20Beirut%20Generic/Allo%20Beirut%20Generic%20-%2001.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Allo%20Beirut%20Generic/Allo%20Beirut%20Generic%20-%2001.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Allo%20Beirut%20Generic/Allo%20Beirut%20Generic%20-%2003.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Allo%20Beirut%20Generic/Allo%20Beirut%20Generic%20-%2003.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Allo-Beirut/Resized/IMG_3048.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Allo-Beirut/Resized/IMG_3048.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 12:00am-11:59pm",
+            "phone": "800 86234788",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "20% off",
+                    "type": "PERCENTAGE",
+                    "value": 30.0
+                }
+            ],
+            "rating": {
+                "rating_count": 9715,
+                "source": "Google Maps",
+                "value": 4.6
+            },
+            "subtitle": "Lebanese, Shawarma, Street food, Chicken, Arabic, Breakfast",
+            "title": "Allo Beirut, Al Bada`a, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "cover_10638301016712710901.jpg",
+            "description": "Al Wasl",
+            "distance_text": "287 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/cover_10638301016712710901.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/logo_10638301016667795459.jpg",
+            "google_place_id": "ChIJp3uLTQ9DXz4RbO8KjwDVFBg",
+            "id": 712874,
+            "is_sponsored": false,
+            "lat": 25.207069797591743,
+            "logo": "logo_10638301016667795459.jpg",
+            "lon": 55.26290590736358,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Caffe%20Divino/Caffe%20Divino%20-%2002.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Caffe%20Divino/Caffe%20Divino%20-%2002.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Caffe%20Divino/Caffe%20divino%20-%2007.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Caffe%20Divino/Caffe%20divino%20-%2007.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Caffe%20Divino/Caffe%20Divino%20-%2008.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Caffe%20Divino/Caffe%20Divino%20-%2008.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-4.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-4.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-3.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-3.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-1.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-1.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-5.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-5.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-7.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Cafe%20Divino/Caffe%20Divino%20Food%20Resized-7.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Caffe%20Divino/Caffe%20Divino-01.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Caffe%20Divino/Caffe%20Divino-01.jpg"
+                }
+            ],
+            "opening_hours": "Sun-Wed & Sat: 9:00am-11:00pm Thu-Fri: 9:00am-1:00am",
+            "phone": "043308968",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "20% off",
+                    "type": "PERCENTAGE",
+                    "value": 20.0
+                }
+            ],
+            "rating": {
+                "rating_count": 183,
+                "source": "Google Maps",
+                "value": 4.2
+            },
+            "subtitle": "Coffee, Cafe, Ice Cream, Ice cream",
+            "title": "CAFF\u00c9 DIVINO, City Walk"
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "160CT24_TALABAT_UAE_PRIME638651053094324049.jpg",
+            "description": "Al Safa",
+            "distance_text": "313 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/160CT24_TALABAT_UAE_PRIME638651053094324049.jpg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Logo638081126903383431.jpg",
+            "google_place_id": "ChIJreIm9DtDXz4RIuCQUr_HOAY",
+            "id": 732915,
+            "is_sponsored": false,
+            "lat": 25.21157317845161,
+            "logo": "Logo638081126903383431.jpg",
+            "lon": 55.25971933194655,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202%202025/Prime%20Burger/01-QC-Safa-PrimeBurger.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Prime%20Burger/01-QC-Safa-PrimeBurger.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202%202025/Prime%20Burger/02-QC-Safa-PrimeBurger.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Prime%20Burger/02-QC-Safa-PrimeBurger.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/QC%202%202025/Prime%20Burger/03-QC-Safa-PrimeBurger.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/QC%202%202025/Prime%20Burger/03-QC-Safa-PrimeBurger.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-01.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-01.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-02.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-02.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-07.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-07.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-10.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-10.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-08.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Prime%20Burger/Prime%20Burger%20-%20Resized%20-08.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 1:00pm-1:30am",
+            "phone": "+971 58 527 4800",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "15% off",
+                    "type": "PERCENTAGE",
+                    "value": 15.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 20.0
+                }
+            ],
+            "rating": {
+                "rating_count": 137,
+                "source": "Google Maps",
+                "value": 4.8
+            },
+            "subtitle": "American, Burgers",
+            "title": "Prime Burger, Al Safa"
+        },
+        {
+            "average_bill": "Avg. for two AED 100",
+            "cover": "WhatsApp_Image_20250926_a638946841582835248.jpeg",
+            "description": "Al Wasl",
+            "distance_text": "313 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/WhatsApp_Image_20250926_a638946841582835248.jpeg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/Logo_1638504822102270096.jpg",
+            "google_place_id": "ChIJfRMCV8dDXz4R76amrobVQPs",
+            "id": 709448,
+            "is_sponsored": false,
+            "lat": 25.206963035358392,
+            "logo": "Logo_1638504822102270096.jpg",
+            "lon": 55.2631707166023,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-05.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-05.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-09.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-09.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-04.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-04.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-06.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-06.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-07.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-07.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-08.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-08.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-01.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-01.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-02.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors/Hangry%20Joes%20-%20Citywalk/Hangry-02.jpg"
+                }
+            ],
+            "opening_hours": "Every day: 10:00am-1:00am ",
+            "phone": "04 529 7884",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "20% off",
+                    "type": "PERCENTAGE",
+                    "value": 20.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "5% off",
+                    "type": "PERCENTAGE",
+                    "value": 25.0
+                }
+            ],
+            "rating": {
+                "rating_count": 1810,
+                "source": "Google Maps",
+                "value": 4.8
+            },
+            "subtitle": "Fried Chicken",
+            "title": "Hangry Joe's Hot Chicken & Wings, City Walk "
+        },
+        {
+            "average_bill": "Avg. for two AED 150",
+            "cover": "6507293be8df42e59ad99f08d638882681307332014.jpeg",
+            "description": "Al Wasl",
+            "distance_text": "431 m away",
+            "full_cover": "https://images.dhmedia.io/image/talabat/restaurants/6507293be8df42e59ad99f08d638882681307332014.jpeg",
+            "full_logo": "https://images.dhmedia.io/image/talabat/restaurants/logo638579591918205652.jpg",
+            "google_place_id": "ChIJXUuPgVNDXz4RK58-1SHELS4",
+            "id": 737329,
+            "is_sponsored": false,
+            "lat": 25.20625614664056,
+            "logo": "logo638579591918205652.jpg",
+            "lon": 55.26404731166352,
+            "media": [
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/AMG%20Kaffeehaus/FOOD/6%20-%20AMG.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/AMG%20Kaffeehaus/FOOD/6%20-%20AMG.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/AMG%20Kaffeehaus/FOOD/4%20-%20AMG.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/AMG%20Kaffeehaus/FOOD/4%20-%20AMG.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/5%20-%20Citywalk%20-%20AMG.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/5%20-%20Citywalk%20-%20AMG.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/6%20-%20Citywalk%20-%20AMG.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/6%20-%20Citywalk%20-%20AMG.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/2%20-%20Citywalk%20-%20AMG.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/2%20-%20Citywalk%20-%20AMG.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/1%20-%20Header%20-%20Citywalk%20-%20AMG.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/1%20-%20Header%20-%20Citywalk%20-%20AMG.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/4%20-%20Citywalk%20-%20AMG.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/AMG%20Kaffeehaus/Citywalk/4%20-%20Citywalk%20-%20AMG.jpg"
+                },
+                {
+                    "category": "Main",
+                    "full_path": "https://images.dhmedia.io/image/talabat/Restaurants/DineOut/Vendors-03/AMG%20Kaffeehaus/FOOD/5%20-%20AMG.jpg",
+                    "media_type": "IMAGE",
+                    "path": "DineOut/Vendors-03/AMG%20Kaffeehaus/FOOD/5%20-%20AMG.jpg"
+                }
+            ],
+            "opening_hours": "Mon-Wed: 8:00am-10:00pm Thu-Sun: 8:00am-11:00pm",
+            "phone": "043075150",
+            "pos_item_id": 0,
+            "promo_text": "",
+            "promotions": [
+                {
+                    "category": "DINEOUT",
+                    "promo_text": "10% off",
+                    "type": "PERCENTAGE",
+                    "value": 10.0
+                },
+                {
+                    "category": "TPRO",
+                    "promo_text": "15% off",
+                    "type": "PERCENTAGE",
+                    "value": 25.0
+                }
+            ],
+            "rating": {
+                "rating_count": 189,
+                "source": "Google Maps",
+                "value": 4.7
+            },
+            "subtitle": "Sandwiches, European, Cafe, Coffee, International, Breakfast",
+            "title": "AMG Kaffeehaus, Al Wasl"
+        }
+    ]
+}

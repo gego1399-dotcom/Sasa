@@ -1,0 +1,46 @@
+{
+    "message": null,
+    "timestamp": "2026-02-06T11:11:53.4352341+00:00",
+    "result": [
+        {
+            "decrypted_id": "216505094",
+            "profile_name": "CityWalk",
+            "area_id": 1244,
+            "area_name": "Al Wasl",
+            "type": 1,
+            "block": "",
+            "judda": "",
+            "street": "1",
+            "building_no": "1",
+            "floor": "1",
+            "suite": "1",
+            "extra_directions": "",
+            "phone_number": "",
+            "mobile_number": "509371038",
+            "country_code": "971",
+            "slug": "",
+            "country": 4,
+            "latitude": 25.209052752342707,
+            "longitude": 55.26108730584383,
+            "grl": "",
+            "grl_id": "",
+            "extra": null,
+            "cust_id": 45187313,
+            "city_id": 35,
+            "city_name": "Dubai",
+            "new_address_form": false,
+            "lang": "en-US",
+            "custom_profile_name": null,
+            "delivery_instructions": [],
+            "id": "Ij2J1BgMJ6aydxylu0l91uTsDMosWxOd1"
+        }
+    ],
+    "meta": null,
+    "has_error": false,
+    "error": {
+        "error_code": "",
+        "title": "",
+        "message": ""
+    },
+    "baseUrl": ""
+}

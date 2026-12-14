@@ -1,0 +1,203 @@
+{
+  "template": [
+    {
+      "id": "footer_prompt",
+      "schema_version": "v2",
+      "type": "gesture_detector",
+      "on_tap": "$url",
+      "child": {
+        "type": "container",
+        "width": "infinity",
+        "decoration": {
+          "type": "box_decoration",
+          "color": "@tertiary100",
+          "border_radius": {
+            "type": "border_radius@vertical",
+            "top": {
+              "type": "radius@circular",
+              "value": "@radiusXl"
+            }
+          }
+        },
+        "child": {
+          "type": "clip_r_rect",
+          "border_radius": {
+            "type": "border_radius@vertical",
+            "top": {
+              "type": "radius@circular",
+              "value": "@radiusXl"
+            }
+          },
+          "child": {
+            "type": "stack",
+            "children": [
+              {
+                "type": "positioned_directional",
+                "end": 0,
+                "top": 0,
+                "bottom": 0,
+                "child": {
+                  "type": "image",
+                  "image": "$background",
+                  "fit": "fill",
+                  "color": "$color"
+                }
+              },
+              {
+                "type": "padding",
+                "padding": {
+                  "type": "edge_insets@symmetric",
+                  "horizontal": "@xs",
+                  "vertical": "@xxs"
+                },
+                "child": {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "expanded",
+                      "child": {
+                        "type": "row",
+                        "children": [
+                          {
+                            "type": "sized_box",
+                            "width": "@l",
+                            "height": "@l",
+                            "child": {
+                              "type": "image",
+                              "image": "$leading"
+                            }
+                          },
+                          {
+                            "type": "sized_box",
+                            "width": "@xxxs"
+                          },
+                          {
+                            "type": "expanded",
+                            "child": {
+                              "type": "text",
+                              "text": "$text",
+                              "style": "@body1Bold",
+                              "max_lines": 2,
+                              "text_overflow": "ellipsis",
+                              "style_overrides": {
+                                "color": "@neutral100"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "row",
+                      "children": [
+                        {
+                          "type": "container",
+                          "padding": {
+                            "type": "edge_insets@symmetric",
+                            "horizontal": "@xxs",
+                            "vertical": "@xxxs"
+                          },
+                          "decoration": {
+                            "type": "box_decoration",
+                            "color": "@neutralWhite",
+                            "border_radius": {
+                              "type": "border_radius@circular",
+                              "radius": 50
+                            },
+                            "border": {
+                              "type": "border@all",
+                              "width": 2,
+                              "color": "$color"
+                            }
+                          },
+                          "child": {
+                            "type": "rich_text",
+                            "text": {
+                              "type": "text_span",
+                              "children": [
+                                {
+                                  "type": "text_span",
+                                  "text": "$currency",
+                                  "style": "@body1Compact",
+                                  "style_overrides": {
+                                    "color": "$color"
+                                  }
+                                },
+                                {
+                                  "type": "text_span",
+                                  "text": " ",
+                                  "style": "@body1Compact"
+                                },
+                                {
+                                  "type": "text_span",
+                                  "text": "$amount",
+                                  "style": "@body1Bold",
+                                  "style_overrides": {
+                                    "color": "$color"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        },
+                        {
+                          "type": "sized_box",
+                          "width": "@xxxs"
+                        },
+                        {
+                          "type": "sized_box",
+                          "width": "@m",
+                          "height": "@m",
+                          "child": {
+                            "type": "image",
+                            "image": "$trailing",
+                            "color": "@neutralWhite"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "content": [
+    {
+      "template_id": "footer_prompt",
+      "properties": {
+        "text": "Order today, pay in 30 days",
+        "amount": "200",
+        "currency": "AED",
+        "leading": "https://images.dhmedia.io/image/talabat/fintech/lending/payLaterWithCardHourglass.svg",
+        "trailing": "@dsChevronForward",
+        "color": "@secondary100",
+        "background": "https://images.dhmedia.io/image/talabat/fintech/lending/back_imperfect_background.svg",
+        "url": "talabat://bnpl-campaign?eventOrigin=menu_footer_banner&shopId=661062"
+      },
+      "metadata": {
+        "url": "talabat://bnpl-campaign?eventOrigin=menu_footer_banner&shopId=661062",
+        "tracking": {
+          "on_load_events": [
+            {
+              "name": "footer_banner.loaded",
+              "attributes": {
+                "paymentMethod": "bnpl: 200.00",
+                "bannerName": "bnpl_preferred_payment_method",
+                "screenType": "shop_details",
+                "screenName": "Restaurant Menu Screen",
+                "eventOrigin": "menu_footer_banner",
+                "bannerId": "postpaid_food",
+                "content": "Order today, pay in 30 days"
+              },
+              "type": "GA"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

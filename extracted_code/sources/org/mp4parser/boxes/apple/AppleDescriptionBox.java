@@ -1,0 +1,8 @@
+package org.mp4parser.boxes.apple;
+
+/* loaded from: classes4.dex */
+public class AppleDescriptionBox extends Utf8AppleDataBox {
+    public AppleDescriptionBox() {
+        super("desc");
+    }
+}

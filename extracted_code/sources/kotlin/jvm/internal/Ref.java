@@ -1,0 +1,21 @@
+package kotlin.jvm.internal;
+
+import java.io.Serializable;
+
+/* loaded from: classes4.dex */
+public class Ref {
+
+    /* loaded from: classes.dex */
+    public static final class ObjectRef<T> implements Serializable {
+
+        /* renamed from: a, reason: collision with root package name */
+        public Object f50892a;
+
+        public final String toString() {
+            return String.valueOf(this.f50892a);
+        }
+    }
+
+    private Ref() {
+    }
+}

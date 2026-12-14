@@ -1,0 +1,220 @@
+
+
+{
+  "components": [
+    {
+      "items": [
+        {
+          "id": "one",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/campaign-banners/tMart%20UAE_AL%20AIN%20FARMS_AUG%20'23.png",
+          "tracking": {
+            "is_sponsored": false,
+            "title": "title1"
+          }
+        },
+        {
+          "id": "two",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/campaign-banners/tMart%20UAE_AL%20AIN%20FARMS_AUG%20'23.png",
+          "tracking": {
+            "is_sponsored": false,
+            "title": "title2"
+          }
+          
+          
+        }
+      ],
+      "type": "banners",
+      "tracking": {
+        "banner_type": "top_banner"
+      },
+      "component_version": "v0"
+    },
+    {
+      "items": [
+        {
+          "id": "three",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/campaign-banners/tMart%20UAE_AL%20AIN%20FARMS_AUG%20'23.png",
+          "tracking": {
+            "is_sponsored": false,
+            "title": "title3"
+          }
+        }
+      ],
+      "type": "banners",
+      "tracking": {
+        "banner_type": "top_banner"
+      },
+      "component_version": "v0"
+    },
+    {
+      "type": "categories",
+      "is_scrollable": true,
+      "component_version": "v0",
+      "title": "Shop by Category",
+      "tags_overlay": {
+        "fresh": {
+          "deeplink": "talabat://generic-onboarding/fresh?overlay=true",
+          "preferences": "seen_fresh_overlay",
+          "show_after_days": "-1"
+        }
+      },
+      "items": [
+        {
+          "count": 425,
+          "id": "c02ac044-f0d6-495f-9f99-761ef843e307",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/Fruits%20&%20fewfeqgqegVegetables.png",
+          "title": "Fruit & Veg",
+          "tags": ["fresh"]
+        },
+        {
+          "count": 167,
+          "id": "2fa242e6-3927-46ac-8adc-4a7231242ab6",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Kinan/ewfewf.png",
+          "title": "Bakery"
+        },
+        {
+          "count": 115,
+          "id": "e7e4210a-e677-4b0c-9937-fd8c16f10aef",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/Poultry%20&%20meat%20seaaaaa.png",
+          "title": "Poultry, Meat & Seafood"
+        },
+        {
+          "count": 189,
+          "id": "06ba62b3-bbb6-40b8-8f01-483d3fe017af",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/New%20deli%20icc.png",
+          "title": "Deli"
+        },
+        {
+          "count": 166,
+          "id": "dec8e50e-2bba-4707-83d5-5465148ec7b0",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/1%20(944537).png",
+          "title": "Ready To Eat"
+        },
+        {
+          "count": 541,
+          "id": "11ecb6e3-1bb7-4718-a5c5-cc4e4abbe4d4",
+          "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/Iggy%20iggya.png",
+          "title": "Dairy & Eggs"
+        },
+          {
+            "count": 597,
+            "id": "3f473fb2-ad41-485d-91ad-2f7e07576f04",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/Laccccccy.png",
+            "title": "Beverages"
+          },
+          {
+            "count": 1578,
+            "id": "d3c06146-8177-4a9d-8e74-b630fc7f1055",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/3e2dvvvcd.png",
+            "title": "Snacks & Chocolate"
+          },
+          {
+            "count": 230,
+            "id": "dfa80548-bc8e-47d1-a91e-ca29dacdc45b",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/saawnds.png",
+            "title": "Ice Cream"
+          },
+          {
+            "count": 491,
+            "id": "e32559b8-fc43-4cdc-9419-3734046eeeac",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/nv-global-catalog/ae/de42de7e-6c70-4bc7-9fdb-1d33cdfe59d9.png",
+            "title": "Frozen Food"
+          },
+          {
+            "count": 292,
+            "id": "7eacaabf-cf95-4c59-b1e2-ca5585488a11",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/9009210.png",
+            "title": "Coffee & Tea"
+          },
+          {
+            "count": 242,
+            "id": "787150f2-110a-429b-9098-601742cafb23",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/Breakfast%20newssa.png",
+            "title": "Breakfast Food"
+          },
+          {
+            "count": 578,
+            "id": "6633326b-7565-4b02-8019-5c747d1f81e9",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/condimmee.png",
+            "title": "Condiments"
+          },
+          {
+            "count": 647,
+            "id": "32bf8689-1d03-43ab-8064-f251db798c15",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/cookieee.png",
+            "title": "Cooking & Baking"
+          },
+          {
+            "count": 318,
+            "id": "8ec7f8f6-781a-4f06-a96f-e64614822f33",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/UAE_8004030352612.png",
+            "title": "Canned & Jarred"
+          },
+          {
+            "count": 172,
+            "id": "b71d4ccc-c1d5-4cbf-8114-0eb053a9307c",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/fade%20faaas.png",
+            "title": "Protein & Special Diet"
+          },
+          {
+            "count": 129,
+            "id": "10e8d017-bf53-46de-9949-7c5fd5d1ad83",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_disposable.png",
+            "title": "Disposables"
+          },
+          {
+            "count": 261,
+            "id": "8d5b40e9-7969-41aa-98f3-6ba1a7040fa7",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_cleaning&laundry.png",
+            "title": "Cleaning & Laundry"
+          },
+          {
+            "count": 663,
+            "id": "6fdbaa71-4bfc-4ca3-84c2-270f7b862a0f",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/Non-Food%20Category%20Icon/UAE_Personal_Hygiene_Dove_Vaseline.png",
+            "title": "Personal Care"
+          },
+          {
+            "count": 265,
+            "id": "5f065d0c-a16e-4af6-b8a3-7be5cf4faea8",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/SEEena.png",
+            "title": "Health & Beauty"
+          },
+          {
+            "count": 315,
+            "id": "a49eeddf-c4a6-4c8d-835e-95609b09732d",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/jeeejkm,.png",
+            "title": "Baby Corner"
+          },
+          {
+            "count": 184,
+            "id": "e7babb41-4f9f-43c0-95c8-3ae3ce7bd53c",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Catalog-Catagory/tMart_Pet_Care.png",
+            "title": "Pet Care"
+          },
+          {
+            "count": 202,
+            "id": "7074396b-ebea-4157-9fa7-9f924dc4dd3e",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/asmaco%20icccc.png",
+            "title": "Household Essentials"
+          },
+          {
+            "count": 153,
+            "id": "6ecb5890-7cc1-4697-9b42-26be24be8174",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/barbieee.png",
+            "title": "Stationery & Games"
+          },
+          {
+            "count": 59,
+            "id": "558a1d0e-bf08-4e9f-8097-7ca17a3230cd",
+            "image_url": "https://images.deliveryhero.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/4522134.png",
+            "title": "Electronics"
+          }
+        ]  
+    }
+  ],
+  "page_info": {
+    "page_number": 0,
+    "last": false
+  }
+}

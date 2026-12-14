@@ -1,0 +1,46 @@
+{
+    "id": "8cfbe6cf-9a77-4edb-ae7d-2c9af6c5a711",
+    "subtotal_after_discount": 51.8,
+    "campaign_progress": {
+        "permanent": {
+            "message": "Add AED 48.20 to get free delivery",
+            "progress_value": 51,
+            "view_state": "in_progress",
+            "is_tpro_campaign": false,
+            "message_source": "DeliveryFeeCampaign"
+        },
+        "post_paid_campaign": {
+            "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/menu",
+            "data": {
+                "shopId": null,
+                "eventOrigin": "grocery_menu",
+                "source": "grocery_menu",
+                "subtotal": null
+            },
+            "action": "GET",
+            "idempotency_key": ""
+        }
+    },
+    "items": [
+        {
+            "product_id": "5206967d-1e55-40c1-88f1-9cb453505170",
+            "quantity": 1,
+            "free_quantity": 0,
+            "increment_weight": null
+        },
+        {
+            "product_id": "580a2819-98eb-4e3a-a1f5-96a5e369cc87",
+            "quantity": 0,
+            "free_quantity": 1,
+            "increment_weight": null
+        }
+    ],
+    "cart_update_messages": [],
+    "lazy_banners": {
+        "top_payment_summary": null,
+        "sticky_banner": null,
+        "payment_item_banner": null,
+        "post_paid_sticky_banner": null,
+        "post_paid_footer_banner": null
+    }
+}
