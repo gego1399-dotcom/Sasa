@@ -2450,8 +2450,8 @@
     <public type="color" name="switch_thumb_material_light" id="0x7f060397" />
     <public type="color" name="switch_thumb_normal_material_dark" id="0x7f060398" />
     <public type="color" name="switch_thumb_normal_material_light" id="0x7f060399" />
-    <public type="color" name="talabat_orange" id="0x7f06039a" />
-    <public type="color" name="talabat_orange_dark" id="0x7f06039b" />
+    <public type="color" name="sanad_orange" id="0x7f06039a" />
+    <public type="color" name="sanad_orange_dark" id="0x7f06039b" />
     <public type="color" name="tooltip_background_dark" id="0x7f06039c" />
     <public type="color" name="tooltip_background_light" id="0x7f06039d" />
     <public type="color" name="transaction_status_grey" id="0x7f06039e" />
@@ -3652,7 +3652,7 @@
     <public type="drawable" name="ic_mtrl_chip_checked_circle" id="0x7f080197" />
     <public type="drawable" name="ic_mtrl_chip_close_circle" id="0x7f080198" />
     <public type="drawable" name="ic_search_black_24" id="0x7f08019a" />
-    <public type="drawable" name="ic_talabat_app_icon" id="0x7f08019b" />
+    <public type="drawable" name="ic_sanad_app_icon" id="0x7f08019b" />
     <public type="drawable" name="icon_background" id="0x7f08019e" />
     <public type="drawable" name="ideal" id="0x7f08019f" />
     <public type="drawable" name="ikanooi_fi" id="0x7f0801a0" />
@@ -4793,7 +4793,7 @@
     <public type="id" name="tag_unhandled_key_event_manager" id="0x7f0a03c1" />
     <public type="id" name="tag_unhandled_key_listeners" id="0x7f0a03c2" />
     <public type="id" name="tag_window_insets_animation_callback" id="0x7f0a03c3" />
-    <public type="id" name="talabat_logo" id="0x7f0a03c4" />
+    <public type="id" name="sanad_logo" id="0x7f0a03c4" />
     <public type="id" name="terrain" id="0x7f0a03c5" />
     <public type="id" name="test" id="0x7f0a03c6" />
     <public type="id" name="text" id="0x7f0a03c7" />
@@ -5289,7 +5289,7 @@
     <public type="mipmap" name="ic_launcher_round" id="0x7f100009" />
     <public type="mipmap" name="ic_launcher_uae" id="0x7f10000a" />
     <public type="mipmap" name="ic_launcher_uae_round" id="0x7f10000b" />
-    <public type="mipmap" name="talabat_notification_small_white" id="0x7f10000c" />
+    <public type="mipmap" name="sanad_notification_small_white" id="0x7f10000c" />
     <public type="plurals" name="exo_controls_fastforward_by_amount_description" id="0x7f110000" />
     <public type="plurals" name="exo_controls_rewind_by_amount_description" id="0x7f110001" />
     <public type="raw" name="firebase_common_keep" id="0x7f120000" />
@@ -6544,10 +6544,10 @@
     <public type="string" name="tagmanager_preview_dialog_button" id="0x7f1306ab" />
     <public type="string" name="tagmanager_preview_dialog_message" id="0x7f1306ac" />
     <public type="string" name="tagmanager_preview_dialog_title" id="0x7f1306ad" />
-    <public type="string" name="talabat_app_name" id="0x7f1306ae" />
-    <public type="string" name="talabatgo_channel_desc" id="0x7f1306af" />
-    <public type="string" name="talabatgo_channel_id" id="0x7f1306b0" />
-    <public type="string" name="talabatgo_channel_name" id="0x7f1306b1" />
+    <public type="string" name="sanad_app_name" id="0x7f1306ae" />
+    <public type="string" name="sanadgo_channel_desc" id="0x7f1306af" />
+    <public type="string" name="sanadgo_channel_id" id="0x7f1306b0" />
+    <public type="string" name="sanadgo_channel_name" id="0x7f1306b1" />
     <public type="string" name="tbenefitpay" id="0x7f1306b2" />
     <public type="string" name="template_percent" id="0x7f1306b7" />
     <public type="string" name="th_code_name" id="0x7f1306bc" />

@@ -15,7 +15,7 @@
   "supportedLanguages": ["en", "ar"],
   "supportedCountries": ["AE", "SA", "KW", "QA", "BH", "OM", "EG", "JO"],
   "apiEndpoints": {
-    "main": "https://api.talabat.com",
-    "auth": "https://api.talabat.com/customers"
+    "main": "https://api.sanad.com",
+    "auth": "https://api.sanad.com/customers"
   }
 }

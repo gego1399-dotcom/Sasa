@@ -1,7 +1,7 @@
 package Rg;
 
 import com.google.android.gms.ads.identifier.AdvertisingIdClient;
-import com.talabat.TalabatApplication;
+import com.sanad.SanadApplication;
 import dl.G;
 import kotlin.Result;
 import kotlin.ResultKt;
@@ -16,12 +16,12 @@ public final class a extends Cj.i implements Function2 {
     public /* synthetic */ Object f14438j;
 
     /* renamed from: k, reason: collision with root package name */
-    public final /* synthetic */ TalabatApplication f14439k;
+    public final /* synthetic */ SanadApplication f14439k;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public a(TalabatApplication talabatApplication, Continuation continuation) {
+    public a(SanadApplication sanadApplication, Continuation continuation) {
         super(2, continuation);
-        this.f14439k = talabatApplication;
+        this.f14439k = sanadApplication;
     }
 
     @Override // Cj.a
@@ -41,10 +41,10 @@ public final class a extends Cj.i implements Function2 {
         Object m66constructorimpl;
         Bj.h.getCOROUTINE_SUSPENDED();
         ResultKt.a(obj);
-        TalabatApplication talabatApplication = this.f14439k;
+        SanadApplication sanadApplication = this.f14439k;
         try {
             Result.Companion companion = Result.INSTANCE;
-            m66constructorimpl = Result.m66constructorimpl(AdvertisingIdClient.getAdvertisingIdInfo(talabatApplication).getId());
+            m66constructorimpl = Result.m66constructorimpl(AdvertisingIdClient.getAdvertisingIdInfo(sanadApplication).getId());
         } catch (Throwable th2) {
             Result.Companion companion2 = Result.INSTANCE;
             m66constructorimpl = Result.m66constructorimpl(ResultKt.createFailure(th2));

@@ -8,7 +8,7 @@ import android.util.AttributeSet;
 import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 import zc.AbstractC5415a;
 

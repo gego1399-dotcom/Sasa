@@ -4,7 +4,7 @@ import android.graphics.Rect;
 import android.text.TextUtils;
 import android.view.accessibility.AccessibilityNodeInfo;
 import com.google.android.material.chip.Chip;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 
 /* loaded from: classes3.dex */

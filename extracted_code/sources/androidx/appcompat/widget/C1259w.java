@@ -25,7 +25,7 @@ import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputMethodManager;
 import android.view.textclassifier.TextClassifier;
 import android.widget.EditText;
-import com.talabat.R;
+import com.sanad.R;
 import dc.C2912h0;
 import j2.C3911i;
 

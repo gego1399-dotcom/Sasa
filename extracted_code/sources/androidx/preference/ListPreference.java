@@ -8,7 +8,7 @@ import android.content.res.TypedArray;
 import android.text.TextUtils;
 import android.util.AttributeSet;
 import android.util.Log;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public class ListPreference extends DialogPreference {

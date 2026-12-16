@@ -25,7 +25,7 @@ public class CardView extends FrameLayout {
     int mUserSetMinWidth;
 
     public CardView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.talabat.R.attr.cardViewStyle);
+        this(context, attributeSet, com.sanad.R.attr.cardViewStyle);
     }
 
     public ColorStateList getCardBackgroundColor() {
@@ -148,7 +148,7 @@ public class CardView extends FrameLayout {
         this.mShadowBounds = new Rect();
         a aVar = new a(this);
         this.mCardViewDelegate = aVar;
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC5177a.f57303a, i10, com.talabat.R.style.CardView);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC5177a.f57303a, i10, com.sanad.R.style.CardView);
         if (obtainStyledAttributes.hasValue(2)) {
             valueOf = obtainStyledAttributes.getColorStateList(2);
         } else {
@@ -157,7 +157,7 @@ public class CardView extends FrameLayout {
             obtainStyledAttributes2.recycle();
             float[] fArr = new float[3];
             Color.colorToHSV(color, fArr);
-            valueOf = ColorStateList.valueOf(fArr[2] > 0.5f ? getResources().getColor(com.talabat.R.color.cardview_light_background) : getResources().getColor(com.talabat.R.color.cardview_dark_background));
+            valueOf = ColorStateList.valueOf(fArr[2] > 0.5f ? getResources().getColor(com.sanad.R.color.cardview_light_background) : getResources().getColor(com.sanad.R.color.cardview_dark_background));
         }
         ColorStateList colorStateList = valueOf;
         float dimension = obtainStyledAttributes.getDimension(3, BitmapDescriptorFactory.HUE_RED);

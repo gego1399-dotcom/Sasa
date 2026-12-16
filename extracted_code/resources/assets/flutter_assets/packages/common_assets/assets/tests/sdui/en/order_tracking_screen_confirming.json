@@ -82,10 +82,10 @@
                             "background_color": "@tertiary100",
                             "deeplink": "",
                             "description": "Five Guys",
-                            "leading_icon": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_MASTER_LOGO_300x300638575041674202485.jpg",
+                            "leading_icon": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_MASTER_LOGO_300x300638575041674202485.jpg",
                             "sub_title": "Estimated arrival",
                             "title": "11:45am-11:55am",
-                            "animation": "https://images.dhmedia.io/image/talabat/poh/order-status/order_placed_v2.json",
+                            "animation": "https://images.dhmedia.io/image/sanad/poh/order-status/order_placed_v2.json",
                             "animation_repeat_count": "infinite",
                             "height": "1",
                             "width": "300",
@@ -105,7 +105,7 @@
                                 {
                                   "name": "order_tracking_widget.clicked",
                                   "type": "GA",
-                                  "action": "talabat://?s=/order-tracking&orderId=1744444188",
+                                  "action": "sanad://?s=/order-tracking&orderId=1744444188",
                                   "attributes": {
                                     "screenType": "home",
                                     "screenName": "Home Screen",
@@ -453,13 +453,13 @@
         "subtitle": null,
         "text": "is your delivery hero for today",
         "image_url": null,
-        "leading_image": "https://images.deliveryhero.io/image/talabat/poh/remix/fast-delivery-spot-icon-ltr.png",
+        "leading_image": "https://images.deliveryhero.io/image/sanad/poh/remix/fast-delivery-spot-icon-ltr.png",
         "trailing_widget": {
           "type": "RatioImage",
           "data": {
-            "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png",
+            "image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/message-call-icon-rider.png",
             "image_ratio": "oneToOne",
-            "placeholder_image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png"
+            "placeholder_image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/message-call-icon-rider.png"
           },
           "style": {
             "height": 36.0,
@@ -477,7 +477,7 @@
                 "data": {
                   "title": "How would you like to get in touch?",
                   "text": "Mughees currently on the road. To prioritize their safety, hold off on calling them just now.",
-                  "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/delivery-bike-talabat-orange.png",
+                  "image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/delivery-bike-sanad-orange.png",
                   "alignment": "center",
                   "buttons": [
                     {
@@ -488,7 +488,7 @@
                         "type": "DeepLink",
                         "text": "Chat",
                         "args": {
-                          "link": "talabat://?s=rc&orderId=1737038813",
+                          "link": "sanad://?s=rc&orderId=1737038813",
                           "tracking_event_name": "contact_option_clicked",
                           "feature_name": null,
                           "tracking_event_attributes": {
@@ -551,7 +551,7 @@
         "on_info_click": {
           "type": "DeepLink",
           "args": {
-            "link": "talabat://?s=rti&order_id=1737038813"
+            "link": "sanad://?s=rti&order_id=1737038813"
           },
           "tracking": {
             "uri": "tracking:order_tracking.rider_tip_on_info_click",
@@ -564,7 +564,7 @@
             "on_click": {
               "type": "DeepLink",
               "args": {
-                "link": "talabat://?s=rt&order_id=1737038813&tip_value=4.00"
+                "link": "sanad://?s=rt&order_id=1737038813&tip_value=4.00"
               },
               "tracking": {
                 "uri": "tracking:order_tracking.tip_rider_clicked",
@@ -577,7 +577,7 @@
             "on_click": {
               "type": "DeepLink",
               "args": {
-                "link": "talabat://?s=rt&order_id=1737038813&tip_value=8.00"
+                "link": "sanad://?s=rt&order_id=1737038813&tip_value=8.00"
               },
               "tracking": {
                 "uri": "tracking:order_tracking.tip_rider_clicked",
@@ -590,7 +590,7 @@
             "on_click": {
               "type": "DeepLink",
               "args": {
-                "link": "talabat://?s=rt&order_id=1737038813&tip_value=10.00"
+                "link": "sanad://?s=rt&order_id=1737038813&tip_value=10.00"
               },
               "tracking": {
                 "uri": "tracking:order_tracking.tip_rider_clicked",
@@ -608,12 +608,12 @@
         "text": "Don't miss out next time",
         "link_text": "Apply now",
         "background_color": "primary10",
-        "image_url": "https://images.deliveryhero.io/image/talabat/home/order-tracking-banners/ar/adcb-projected-otp-saving-v1.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/home/order-tracking-banners/ar/adcb-projected-otp-saving-v1.png",
         "on_click": {
           "type": "DeepLink",
           "text": null,
           "args": {
-            "link": "talabat://?s=/cobranded-credit-card&source=order_tracking_banner",
+            "link": "sanad://?s=/cobranded-credit-card&source=order_tracking_banner",
             "tracking_event_name": "banner_clicked",
             "feature_name": null,
             "tracking_event_attributes": {
@@ -694,12 +694,12 @@
         "text": "Check out these best sellers",
         "sub_title_style": null,
         "text_segments": null,
-        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Lulu_logo638422839483275000.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Lulu_logo638422839483275000.png",
         "on_click": {
           "type": "DeepLink",
           "text": "",
           "args": {
-            "link": "talabat://?c=ae&s=mv&bid=701089",
+            "link": "sanad://?c=ae&s=mv&bid=701089",
             "tracking_event_name": "shop_clicked",
             "feature_name": null,
             "tracking_event_attributes": {
@@ -741,12 +741,12 @@
             "title": "L'usine Sliced White Bread, 600g",
             "highlighted_text": "AED 4.6",
             "strikethrough_text": null,
-            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/CPG/Almarai/6281007044417.png",
+            "image_url": "https://images.deliveryhero.io/image/sanad-nv/Regional_Images/CPG/Almarai/6281007044417.png",
             "on_click": {
               "type": "DeepLink",
               "text": "",
               "args": {
-                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=1265044_EA",
+                "link": "sanad://?c=ae&s=mv&bid=701089&t=5&i=1265044_EA",
                 "tracking_event_name": "shop_clicked",
                 "feature_name": null,
                 "tracking_event_attributes": {
@@ -778,7 +778,7 @@
               "type": "DeepLink",
               "text": "",
               "args": {
-                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=453496_EA",
+                "link": "sanad://?c=ae&s=mv&bid=701089&t=5&i=453496_EA",
                 "tracking_event_name": "shop_clicked",
                 "feature_name": null,
                 "tracking_event_attributes": {
@@ -805,12 +805,12 @@
             "title": "Mini All Butter Croissant 12pcs",
             "highlighted_text": "AED 14.4",
             "strikethrough_text": null,
-            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Kuwait/2200003436372.jpg",
+            "image_url": "https://images.deliveryhero.io/image/sanad-nv/Kuwait/2200003436372.jpg",
             "on_click": {
               "type": "DeepLink",
               "text": "",
               "args": {
-                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=975511_CH1",
+                "link": "sanad://?c=ae&s=mv&bid=701089&t=5&i=975511_CH1",
                 "tracking_event_name": "shop_clicked",
                 "feature_name": null,
                 "tracking_event_attributes": {
@@ -837,12 +837,12 @@
             "title": "Mint Leaves 1 Bunch",
             "highlighted_text": "AED 0.95",
             "strikethrough_text": null,
-            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Egypt/952860-1.jpg",
+            "image_url": "https://images.deliveryhero.io/image/sanad-nv/Regional_Images/Egypt/952860-1.jpg",
             "on_click": {
               "type": "DeepLink",
               "text": "",
               "args": {
-                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=952860_EA",
+                "link": "sanad://?c=ae&s=mv&bid=701089&t=5&i=952860_EA",
                 "tracking_event_name": "shop_clicked",
                 "feature_name": null,
                 "tracking_event_attributes": {
@@ -869,12 +869,12 @@
             "title": "Onion Bag, 2kg",
             "highlighted_text": "AED 10.95",
             "strikethrough_text": null,
-            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Lulu_Fresh/797576-01.jpg",
+            "image_url": "https://images.deliveryhero.io/image/sanad-nv/Regional_Images/Lulu_Fresh/797576-01.jpg",
             "on_click": {
               "type": "DeepLink",
               "text": "",
               "args": {
-                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=797576_EA",
+                "link": "sanad://?c=ae&s=mv&bid=701089&t=5&i=797576_EA",
                 "tracking_event_name": "shop_clicked",
                 "feature_name": null,
                 "tracking_event_attributes": {
@@ -906,7 +906,7 @@
               "type": "DeepLink",
               "text": "",
               "args": {
-                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=7548_EA",
+                "link": "sanad://?c=ae&s=mv&bid=701089&t=5&i=7548_EA",
                 "tracking_event_name": "shop_clicked",
                 "feature_name": null,
                 "tracking_event_attributes": {
@@ -933,12 +933,12 @@
             "title": "Coriander Leaves 1 Bunch",
             "highlighted_text": "AED 0.95",
             "strikethrough_text": null,
-            "image_url": "https://images.deliveryhero.io/image/talabat-nv/Regional_Images/Egypt/952803-1.jpg",
+            "image_url": "https://images.deliveryhero.io/image/sanad-nv/Regional_Images/Egypt/952803-1.jpg",
             "on_click": {
               "type": "DeepLink",
               "text": "",
               "args": {
-                "link": "talabat://?c=ae&s=mv&bid=701089&t=5&i=952803_EA",
+                "link": "sanad://?c=ae&s=mv&bid=701089&t=5&i=952803_EA",
                 "tracking_event_name": "shop_clicked",
                 "feature_name": null,
                 "tracking_event_attributes": {
@@ -971,7 +971,7 @@
         "title": "McDonald's",
         "subtitle": "Al Muwaiji",
         "text": null,
-        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/McD_TheToken_1235_RGB_3638150984784989016.jpg",
+        "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/McD_TheToken_1235_RGB_3638150984784989016.jpg",
         "items": [
           {
             "text": "Happy Meal Chickenburger with Fries",
@@ -1004,7 +1004,7 @@
             "type": "DeepLink",
             "text": "Help Center",
             "args": {
-              "link": "talabat://?s=ghc&i=1737038813",
+              "link": "sanad://?s=ghc&i=1737038813",
               "tracking_event_name": "helpcentre_link_clicked",
               "feature_name": null,
               "tracking_event_attributes": {}

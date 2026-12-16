@@ -7,7 +7,7 @@ import android.widget.LinearLayout;
 import androidx.recyclerview.widget.AbstractC1361e0;
 import androidx.recyclerview.widget.C1383p0;
 import androidx.recyclerview.widget.G0;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Calendar;
 
 /* loaded from: classes3.dex */

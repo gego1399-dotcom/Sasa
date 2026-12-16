@@ -71,9 +71,9 @@ public class NavigationMenuItemView extends c implements x {
         i iVar = new i(3, this);
         this.f31354F = iVar;
         setOrientation(0);
-        LayoutInflater.from(context).inflate(com.talabat.R.layout.design_navigation_menu_item, (ViewGroup) this, true);
-        setIconSize(context.getResources().getDimensionPixelSize(com.talabat.R.dimen.design_navigation_icon_size));
-        CheckedTextView checkedTextView = (CheckedTextView) findViewById(com.talabat.R.id.design_menu_item_text);
+        LayoutInflater.from(context).inflate(com.sanad.R.layout.design_navigation_menu_item, (ViewGroup) this, true);
+        setIconSize(context.getResources().getDimensionPixelSize(com.sanad.R.dimen.design_navigation_icon_size));
+        CheckedTextView checkedTextView = (CheckedTextView) findViewById(com.sanad.R.id.design_menu_item_text);
         this.f31359z = checkedTextView;
         checkedTextView.setDuplicateParentStateEnabled(true);
         W.l(checkedTextView, iVar);
@@ -82,7 +82,7 @@ public class NavigationMenuItemView extends c implements x {
     private void setActionView(View view) {
         if (view != null) {
             if (this.f31349A == null) {
-                this.f31349A = (FrameLayout) ((ViewStub) findViewById(com.talabat.R.id.design_menu_item_action_area_stub)).inflate();
+                this.f31349A = (FrameLayout) ((ViewStub) findViewById(com.sanad.R.id.design_menu_item_action_area_stub)).inflate();
             }
             if (view.getParent() != null) {
                 ((ViewGroup) view.getParent()).removeView(view);
@@ -103,7 +103,7 @@ public class NavigationMenuItemView extends c implements x {
         setVisibility(mVar.isVisible() ? 0 : 8);
         if (getBackground() == null) {
             TypedValue typedValue = new TypedValue();
-            if (getContext().getTheme().resolveAttribute(com.talabat.R.attr.colorControlHighlight, typedValue, true)) {
+            if (getContext().getTheme().resolveAttribute(com.sanad.R.attr.colorControlHighlight, typedValue, true)) {
                 stateListDrawable = new StateListDrawable();
                 stateListDrawable.addState(f31348G, new ColorDrawable(typedValue.data));
                 stateListDrawable.addState(ViewGroup.EMPTY_STATE_SET, new ColorDrawable(0));
@@ -195,7 +195,7 @@ public class NavigationMenuItemView extends c implements x {
                 Resources resources = getResources();
                 Resources.Theme theme = getContext().getTheme();
                 ThreadLocal threadLocal = l.f6078a;
-                Drawable drawable2 = resources.getDrawable(com.talabat.R.drawable.navigation_empty_icon, theme);
+                Drawable drawable2 = resources.getDrawable(com.sanad.R.drawable.navigation_empty_icon, theme);
                 this.f31353E = drawable2;
                 if (drawable2 != null) {
                     int i11 = this.f31355v;

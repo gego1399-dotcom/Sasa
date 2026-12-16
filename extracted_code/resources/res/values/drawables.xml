@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <drawable name="com_braze_push_large_notification_icon">@mipmap/ic_launcher</drawable>
-    <drawable name="com_braze_push_smal">@mipmap/talabat_notification_small_white</drawable>
-    <drawable name="com_braze_push_small_notification_icon">@mipmap/talabat_notification_small_white</drawable>
+    <drawable name="com_braze_push_smal">@mipmap/sanad_notification_small_white</drawable>
+    <drawable name="com_braze_push_small_notification_icon">@mipmap/sanad_notification_small_white</drawable>
     <drawable name="exo_legacy_controls_fastforward">?unknown_ref: 7f08011a</drawable>
     <drawable name="exo_legacy_controls_fullscreen_enter">?unknown_ref: 7f08011b</drawable>
     <drawable name="exo_legacy_controls_fullscreen_exit">?unknown_ref: 7f08011c</drawable>

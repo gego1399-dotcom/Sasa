@@ -7,7 +7,7 @@ import android.graphics.PorterDuffColorFilter;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.LayerDrawable;
 import android.util.TypedValue;
-import com.talabat.R;
+import com.sanad.R;
 import java.lang.ref.WeakReference;
 import java.util.WeakHashMap;
 import y.C5276t;

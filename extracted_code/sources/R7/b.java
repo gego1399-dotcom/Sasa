@@ -10,7 +10,7 @@ import com.checkout.components.interfaces.model.contact.Address;
 import com.checkout.components.interfaces.model.contact.ContactData;
 import com.checkout.components.interfaces.model.contact.Phone;
 import com.checkout.components.ui.model.CardScheme;
-import com.talabat.R;
+import com.sanad.R;
 import gl.l0;
 import kotlin.collections.ArraysKt;
 import kotlin.jvm.internal.Intrinsics;

@@ -8,7 +8,7 @@ import android.view.View;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.google.android.material.button.MaterialButtonToggleGroup;
 import com.google.android.material.chip.Chip;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 class TimePickerView extends ConstraintLayout {

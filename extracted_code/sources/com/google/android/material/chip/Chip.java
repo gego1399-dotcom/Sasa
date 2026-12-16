@@ -104,7 +104,7 @@ public class Chip extends AppCompatCheckBox implements e, u, Checkable {
     public final b f31254v;
 
     public Chip(Context context, AttributeSet attributeSet) {
-        super(a.a(context, attributeSet, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action), attributeSet, com.talabat.R.attr.chipStyle);
+        super(a.a(context, attributeSet, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action), attributeSet, com.sanad.R.attr.chipStyle);
         int resourceId;
         int resourceId2;
         int resourceId3;
@@ -138,7 +138,7 @@ public class Chip extends AppCompatCheckBox implements e, u, Checkable {
         f fVar = new f(context2, attributeSet);
         Context context3 = fVar.f7837U0;
         int[] iArr = AbstractC5339a.f58499f;
-        TypedArray f6 = j.f(context3, attributeSet, iArr, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
+        TypedArray f6 = j.f(context3, attributeSet, iArr, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
         fVar.f7866u1 = f6.hasValue(37);
         Context context4 = fVar.f7837U0;
         ColorStateList G5 = kotlin.jvm.internal.j.G(context4, f6, 24);
@@ -239,17 +239,17 @@ public class Chip extends AppCompatCheckBox implements e, u, Checkable {
         }
         fVar.f7865t1 = f6.getDimensionPixelSize(4, Integer.MAX_VALUE);
         f6.recycle();
-        j.a(context2, attributeSet, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action);
-        j.b(context2, attributeSet, iArr, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
-        TypedArray obtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action);
+        j.a(context2, attributeSet, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action);
+        j.b(context2, attributeSet, iArr, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
+        TypedArray obtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action);
         this.n = obtainStyledAttributes.getBoolean(32, false);
         this.f31249p = (int) Math.ceil(obtainStyledAttributes.getDimension(20, (float) Math.ceil(TypedValue.applyDimension(1, 48, getContext().getResources().getDisplayMetrics()))));
         obtainStyledAttributes.recycle();
         setChipDrawable(fVar);
         fVar.j(getElevation());
-        j.a(context2, attributeSet, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action);
-        j.b(context2, attributeSet, iArr, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
-        TypedArray obtainStyledAttributes2 = context2.obtainStyledAttributes(attributeSet, iArr, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action);
+        j.a(context2, attributeSet, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action);
+        j.b(context2, attributeSet, iArr, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
+        TypedArray obtainStyledAttributes2 = context2.obtainStyledAttributes(attributeSet, iArr, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action);
         boolean hasValue = obtainStyledAttributes2.hasValue(37);
         obtainStyledAttributes2.recycle();
         this.f31251r = new d(this, this);

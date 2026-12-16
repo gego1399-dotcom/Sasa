@@ -1,6 +1,6 @@
 package k;
 
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: k.a, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

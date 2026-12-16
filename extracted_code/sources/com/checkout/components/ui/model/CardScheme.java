@@ -7,7 +7,7 @@ import W9.i;
 import W9.j;
 import W9.k;
 import com.huawei.hms.framework.network.grs.GrsBaseInfo;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.List;
 import java.util.Set;
 import kotlin.Metadata;

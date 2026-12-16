@@ -5,7 +5,7 @@ import android.content.Context;
 import android.util.Log;
 import androidx.core.app.NotificationManagerCompat;
 import com.huawei.hms.flutter.map.constants.Param;
-import com.talabat.live_activity_plugin.LiveNotificationService;
+import com.sanad.live_activity_plugin.LiveNotificationService;
 import io.flutter.embedding.engine.plugins.FlutterPlugin$FlutterPluginBinding;
 import io.flutter.plugin.common.MethodCall;
 import io.flutter.plugin.common.MethodChannel;
@@ -32,7 +32,7 @@ public final class e implements Oh.b, io.flutter.plugin.common.d {
     public final void onAttachedToEngine(FlutterPlugin$FlutterPluginBinding flutterPluginBinding) {
         Intrinsics.d(flutterPluginBinding, "flutterPluginBinding");
         this.f18858b = flutterPluginBinding.f47276a;
-        MethodChannel methodChannel = new MethodChannel(flutterPluginBinding.f47278c, "com.talabat.flutter/live_activity_plugin");
+        MethodChannel methodChannel = new MethodChannel(flutterPluginBinding.f47278c, "com.sanad.flutter/live_activity_plugin");
         this.f18857a = methodChannel;
         methodChannel.b(this);
     }

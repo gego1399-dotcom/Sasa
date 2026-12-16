@@ -23,13 +23,13 @@
         "id": 3476139361,
         "menuItemId": 2216906877,
         "name": "Café Americano",
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/1A30E91681F1826B2D0996FE6DF04E30?height=600&webp=1",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/1A30E91681F1826B2D0996FE6DF04E30?height=600&webp=1",
         "quantity": 1,
         "price": "AED 16.00",
         "priceValue": 16,
         "originalUnitPrice": 16,
         "discountedUnitPrice": 16,
-        "thumbnail": "https://images.deliveryhero.io/image/talabat/MenuItems/thumb/1A30E91681F1826B2D0996FE6DF04E30",
+        "thumbnail": "https://images.deliveryhero.io/image/sanad/MenuItems/thumb/1A30E91681F1826B2D0996FE6DF04E30",
         "localeNames": [
           {
             "locale": "en",
@@ -441,8 +441,8 @@
       "isCheckoutEnabled": false,
       "checkoutText": "Checkout",
       "addMoreItemsText": "Add items",
-      "proCheckoutDeeplink": "talabat://subscription/quick?eventOrigin=cart&flow=paymentSummary&shouldShowCheckoutButton=true&cartId=1881908851",
-      "proCheckoutText": "Checkout with talabat pro",
+      "proCheckoutDeeplink": "sanad://subscription/quick?eventOrigin=cart&flow=paymentSummary&shouldShowCheckoutButton=true&cartId=1881908851",
+      "proCheckoutText": "Checkout with sanad pro",
       "stickyBanner": null
     },
     "emptyState": {
@@ -508,14 +508,14 @@
         "Cash",
         "CreditCard"
       ],
-      "isTalabatGo": true,
+      "isSanadGo": true,
       "disclaimerSummary": "",
       "latitude": "25.180500367419413",
       "longitude": "55.235007246385116",
       "branchSlug": "starbucks-al-wasl-drive-thru",
       "supportsProPayment": true,
       "verticalId": 0,
-      "logoUrl": "https://images.deliveryhero.io/image/talabat/restaurants/sbk-_Logo_UAE_Resize_637841335921870270.jpg?height=600&webp=1",
+      "logoUrl": "https://images.deliveryhero.io/image/sanad/restaurants/sbk-_Logo_UAE_Resize_637841335921870270.jpg?height=600&webp=1",
       "cuisineNames": "Coffee, Breakfast, Bakery",
       "cuisines": [
         {
@@ -537,7 +537,7 @@
       "isCouponAvailable": true,
       "rateQuantity": "1000",
       "rateQuality": 4.8,
-      "isTalabatPro": false,
+      "isSanadPro": false,
       "acceptsCashPayment": true,
       "status": "OPEN",
       "isBusyDueToShrinkage": false
@@ -662,7 +662,7 @@
     }
   },
   "fluid_footer_checkbox": {
-    "url": "https://tpay.talabat.com/api/v1/bff/cart-banner/countries/4?shopId=673268&eventOrigin=cart_checkbox_footer_banner&subtotal=16.00",
+    "url": "https://tpay.sanad.com/api/v1/bff/cart-banner/countries/4?shopId=673268&eventOrigin=cart_checkbox_footer_banner&subtotal=16.00",
     "action": "GET",
     "data": {
       "source": "FOOD_CART"
@@ -670,6 +670,6 @@
   },
   "topBanner": {
     "bannerType": "STAMP_CARD",
-    "url": "https://api.talabat.com/incentives-discovery/bff"
+    "url": "https://api.sanad.com/incentives-discovery/bff"
   }
 }

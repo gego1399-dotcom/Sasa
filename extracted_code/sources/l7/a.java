@@ -5,7 +5,7 @@ import I8.b;
 import N8.c;
 import O7.g;
 import androidx.lifecycle.g0;
-import com.talabat.R;
+import com.sanad.R;
 import dl.J;
 import gl.l0;
 import hh.C3598b;

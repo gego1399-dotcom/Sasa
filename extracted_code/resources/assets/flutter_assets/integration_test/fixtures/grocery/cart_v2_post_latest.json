@@ -10,7 +10,7 @@
             "message_source": "DeliveryFeeCampaign"
         },
         "post_paid_campaign": {
-            "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/menu",
+            "url": "https://bnplpay.sanad.com/api/v1/promotion/countries/4/menu",
             "data": {
                 "shopId": null,
                 "eventOrigin": "grocery_menu",

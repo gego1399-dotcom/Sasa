@@ -41,7 +41,7 @@ import com.checkout.components.interfaces.uicustomisation.font.Font;
 import com.checkout.components.interfaces.uicustomisation.font.FontName;
 import com.checkout.components.ui.model.CountryPickerType;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 import e7.C3187a;
 import f7.C3280a;
 import gl.l0;

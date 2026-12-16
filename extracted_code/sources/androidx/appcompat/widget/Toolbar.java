@@ -30,7 +30,7 @@ import androidx.fragment.app.C1293a0;
 import androidx.lifecycle.EnumC1343q;
 import androidx.lifecycle.InterfaceC1349x;
 import androidx.recyclerview.widget.LinearLayoutManager;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

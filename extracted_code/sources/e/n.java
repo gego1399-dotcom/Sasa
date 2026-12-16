@@ -36,7 +36,7 @@ import androidx.lifecycle.h0;
 import androidx.lifecycle.i0;
 import androidx.lifecycle.m0;
 import androidx.lifecycle.n0;
-import com.talabat.R;
+import com.sanad.R;
 import h.C3468a;
 import h.InterfaceC3469b;
 import i.AbstractC3615b;

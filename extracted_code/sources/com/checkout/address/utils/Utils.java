@@ -2,7 +2,7 @@ package com.checkout.address.utils;
 
 import O8.a;
 import com.checkout.components.interfaces.model.contact.Address;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Intrinsics;
 

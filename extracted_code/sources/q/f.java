@@ -3,7 +3,7 @@ package q;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseAdapter;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 
 /* loaded from: classes3.dex */

@@ -12,7 +12,7 @@ import android.text.SpannableStringBuilder;
 import android.text.style.ForegroundColorSpan;
 import android.util.Log;
 import androidx.core.graphics.drawable.IconCompat;
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: E1.x, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

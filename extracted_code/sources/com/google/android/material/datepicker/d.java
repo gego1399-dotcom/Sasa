@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.res.ColorStateList;
 import android.content.res.TypedArray;
 import android.graphics.Paint;
-import com.talabat.R;
+import com.sanad.R;
 import yc.AbstractC5339a;
 
 /* loaded from: classes3.dex */

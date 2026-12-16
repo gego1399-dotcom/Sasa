@@ -183,7 +183,7 @@ public final class b implements Oh.b, d, ITransactionListener, Ph.a, q, ThreeDSW
                         }
                     }
                 });
-                tokenPaymentParams.setShopperResultUrl("com.talabat.hyperpay://THANKYOU");
+                tokenPaymentParams.setShopperResultUrl("com.sanad.hyperpay://THANKYOU");
                 Transaction transaction = new Transaction(tokenPaymentParams);
                 OppPaymentProvider oppPaymentProvider2 = this.f18355c;
                 if (oppPaymentProvider2 != null) {
@@ -302,7 +302,7 @@ public final class b implements Oh.b, d, ITransactionListener, Ph.a, q, ThreeDSW
                     }
                 }
             });
-            cardPaymentParams.setShopperResultUrl("com.talabat.hyperpay://THANKYOU");
+            cardPaymentParams.setShopperResultUrl("com.sanad.hyperpay://THANKYOU");
             Intrinsics.checkNotNull(bool);
             cardPaymentParams.setTokenizationEnabled(bool.booleanValue());
             Transaction transaction2 = new Transaction(cardPaymentParams);
@@ -321,7 +321,7 @@ public final class b implements Oh.b, d, ITransactionListener, Ph.a, q, ThreeDSW
     @Override // Sh.q
     public final boolean onNewIntent(Intent intent) {
         Intrinsics.d(intent, "intent");
-        if (intent.getScheme() == null || !Intrinsics.areEqual(intent.getScheme(), "com.talabat.hyperpay")) {
+        if (intent.getScheme() == null || !Intrinsics.areEqual(intent.getScheme(), "com.sanad.hyperpay")) {
             return true;
         }
         io.flutter.plugin.common.a aVar = this.f18356d;

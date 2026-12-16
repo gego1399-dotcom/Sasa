@@ -11,7 +11,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 import yc.AbstractC5339a;
 

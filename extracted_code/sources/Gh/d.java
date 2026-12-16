@@ -2,7 +2,7 @@ package gh;
 
 import android.app.Activity;
 import android.content.Intent;
-import com.talabat.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity;
+import com.sanad.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity;
 import io.flutter.embedding.engine.plugins.FlutterPlugin$FlutterPluginBinding;
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding;
 import io.flutter.plugin.common.MethodCall;

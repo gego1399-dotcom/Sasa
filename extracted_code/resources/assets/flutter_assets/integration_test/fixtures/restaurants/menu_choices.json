@@ -1,5 +1,5 @@
 {
-    "baseUrl": "https://images.deliveryhero.io/image/talabat/",
+    "baseUrl": "https://images.deliveryhero.io/image/sanad/",
     "result": {
         "choiceForItem": [
             {
@@ -129,7 +129,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Skimmed%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Skimmed%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -143,7 +143,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Soy%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Soy%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -157,7 +157,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Coconut%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Coconut%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -171,7 +171,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Almond%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Almond%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -185,7 +185,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Oat%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Oat%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -260,7 +260,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -274,7 +274,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -288,7 +288,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -302,7 +302,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/mocha_drizzle_1_gen.png"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/mocha_drizzle_1_gen.png"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -330,7 +330,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/white_chocolate_mocha_sauce_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/white_chocolate_mocha_sauce_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -344,7 +344,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/mocha_sauce_3_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/mocha_sauce_3_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -372,7 +372,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_syrup_3_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/caramel_syrup_3_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -386,7 +386,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/hazelnuts_1_gen.png?authuser=0"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/hazelnuts_1_gen.png?authuser=0"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -400,7 +400,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/vanilla_2_gen.jpg?webp=0"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/vanilla_2_gen.jpg?webp=0"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -414,7 +414,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/sugar_cane_syrup_1_gen.png?authuser=0"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/sugar_cane_syrup_1_gen.png?authuser=0"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -428,7 +428,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/wildmint_syrup_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/wildmint_syrup_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -442,7 +442,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/sugar_free%20vanilla_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/sugar_free%20vanilla_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -612,7 +612,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Skimmed%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Skimmed%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -626,7 +626,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Soy%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Soy%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -640,7 +640,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Coconut%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Coconut%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -654,7 +654,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Almond%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Almond%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -668,7 +668,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/Oat%20milk.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/Oat%20milk.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -743,7 +743,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -757,7 +757,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -771,7 +771,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/caramel_sauce_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -785,7 +785,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/mocha_drizzle_1_gen.png"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/mocha_drizzle_1_gen.png"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -813,7 +813,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/white_chocolate_mocha_sauce_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/white_chocolate_mocha_sauce_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -827,7 +827,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/mocha_sauce_3_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/mocha_sauce_3_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -855,7 +855,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/caramel_syrup_3_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/caramel_syrup_3_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -869,7 +869,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/hazelnuts_1_gen.png?authuser=0"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/hazelnuts_1_gen.png?authuser=0"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -883,7 +883,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/vanilla_2_gen.jpg?webp=0"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/vanilla_2_gen.jpg?webp=0"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -897,7 +897,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/sugar_cane_syrup_1_gen.png?authuser=0"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/sugar_cane_syrup_1_gen.png?authuser=0"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -911,7 +911,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/wildmint_syrup_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/wildmint_syrup_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -925,7 +925,7 @@
                                                 "ds": false,
                                                 "hsc": false,
                                                 "icon": {
-                                                    "url": "https://images.dhmedia.io/image/talabat/MenuItems/GenAI/sugar_free%20vanilla_2_gen.jpg"
+                                                    "url": "https://images.dhmedia.io/image/sanad/MenuItems/GenAI/sugar_free%20vanilla_2_gen.jpg"
                                                 },
                                                 "tag": null,
                                                 "subCategories": []
@@ -1004,7 +1004,7 @@
                     "idc": false,
                     "im": "",
                     "img": "9289448096151A19F00B6A00179A8C8A",
-                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/9289448096151A19F00B6A00179A8C8A",
+                    "imgurl": "https://images.deliveryhero.io/image/sanad/MenuItems/9289448096151A19F00B6A00179A8C8A",
                     "ipm": false,
                     "ipr": false,
                     "isf": false,
@@ -1039,7 +1039,7 @@
                     "idc": false,
                     "im": "",
                     "img": "3E20D3F43C0BB68EF1F308E68AA02FEC",
-                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/3E20D3F43C0BB68EF1F308E68AA02FEC",
+                    "imgurl": "https://images.deliveryhero.io/image/sanad/MenuItems/3E20D3F43C0BB68EF1F308E68AA02FEC",
                     "ipm": false,
                     "ipr": false,
                     "isf": false,
@@ -1074,7 +1074,7 @@
                     "idc": false,
                     "im": "",
                     "img": "F75B541687AE344B5CD320570C656B2C",
-                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/F75B541687AE344B5CD320570C656B2C",
+                    "imgurl": "https://images.deliveryhero.io/image/sanad/MenuItems/F75B541687AE344B5CD320570C656B2C",
                     "ipm": false,
                     "ipr": false,
                     "isf": false,
@@ -1109,7 +1109,7 @@
                     "idc": false,
                     "im": "",
                     "img": "C8927FA1FC0E4F623A0FF477B271D6D3",
-                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/C8927FA1FC0E4F623A0FF477B271D6D3",
+                    "imgurl": "https://images.deliveryhero.io/image/sanad/MenuItems/C8927FA1FC0E4F623A0FF477B271D6D3",
                     "ipm": false,
                     "ipr": false,
                     "isf": false,
@@ -1144,7 +1144,7 @@
                     "idc": false,
                     "im": "",
                     "img": "7AE1C3BAC280501BF46DD135CCBE99F8",
-                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/7AE1C3BAC280501BF46DD135CCBE99F8",
+                    "imgurl": "https://images.deliveryhero.io/image/sanad/MenuItems/7AE1C3BAC280501BF46DD135CCBE99F8",
                     "ipm": false,
                     "ipr": false,
                     "isf": false,
@@ -1179,7 +1179,7 @@
                     "idc": false,
                     "im": "",
                     "img": "60CADD14873292F5D3A831F05EC942D9",
-                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/60CADD14873292F5D3A831F05EC942D9",
+                    "imgurl": "https://images.deliveryhero.io/image/sanad/MenuItems/60CADD14873292F5D3A831F05EC942D9",
                     "ipm": false,
                     "ipr": false,
                     "isf": false,
@@ -1214,7 +1214,7 @@
                     "idc": false,
                     "im": "",
                     "img": "6DEC74374390DA5E2E0DB81BE44FF80E",
-                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/6DEC74374390DA5E2E0DB81BE44FF80E",
+                    "imgurl": "https://images.deliveryhero.io/image/sanad/MenuItems/6DEC74374390DA5E2E0DB81BE44FF80E",
                     "ipm": false,
                     "ipr": false,
                     "isf": false,
@@ -1249,7 +1249,7 @@
                     "idc": false,
                     "im": "",
                     "img": "D5FAB7365D438AFA950B3A36EC0A834C",
-                    "imgurl": "https://images.deliveryhero.io/image/talabat/MenuItems/D5FAB7365D438AFA950B3A36EC0A834C",
+                    "imgurl": "https://images.deliveryhero.io/image/sanad/MenuItems/D5FAB7365D438AFA950B3A36EC0A834C",
                     "ipm": false,
                     "ipr": false,
                     "isf": false,

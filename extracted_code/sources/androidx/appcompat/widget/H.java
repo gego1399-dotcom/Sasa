@@ -5,7 +5,7 @@ import android.graphics.Canvas;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.widget.SeekBar;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public final class H extends SeekBar {

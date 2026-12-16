@@ -6,7 +6,7 @@ import android.net.Uri;
 import android.os.Looper;
 import android.provider.Settings;
 import android.view.View;
-import com.talabat.R;
+import com.sanad.R;
 import h0.AbstractC3510v;
 import java.util.LinkedHashMap;
 import kl.C4061e;

@@ -48,7 +48,7 @@
         "title": "عبد الرحمن",
         "subtitle": "هو بطل التسليم الخاص بك لهذا اليوم",
         "text": "استعد لاستلام طلبك",
-        "image_url": "https://images.deliveryhero.io/image/talabat/poh/RIDER_DEFAULT_IMAGE.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/poh/RIDER_DEFAULT_IMAGE.png",
         "actions": [
           {
             "type": "Dialer",
@@ -126,7 +126,7 @@
             "type": "DeepLink",
             "text": "مركز المساعدة",
             "args": {
-              "link": "talabat://?s=ghc&i=12345",
+              "link": "sanad://?s=ghc&i=12345",
               "tracking_event_name": "helpcentre_link_clicked"
             }
           },

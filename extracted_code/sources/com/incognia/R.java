@@ -325,15 +325,15 @@ public final class R {
         public static int SignInButton_buttonSize = 0x00000000;
         public static int SignInButton_colorScheme = 0x00000001;
         public static int SignInButton_scopeUris = 0x00000002;
-        public static int[] ColorStateListItem = {android.R.attr.color, android.R.attr.alpha, android.R.attr.lStar, com.talabat.R.attr.alpha, com.talabat.R.attr.lStar};
-        public static int[] CoordinatorLayout = {com.talabat.R.attr.keylines, com.talabat.R.attr.statusBarBackground};
-        public static int[] CoordinatorLayout_Layout = {android.R.attr.layout_gravity, com.talabat.R.attr.layout_anchor, com.talabat.R.attr.layout_anchorGravity, com.talabat.R.attr.layout_behavior, com.talabat.R.attr.layout_dodgeInsetEdges, com.talabat.R.attr.layout_insetEdge, com.talabat.R.attr.layout_keyline};
-        public static int[] FontFamily = {com.talabat.R.attr.fontProviderAuthority, com.talabat.R.attr.fontProviderCerts, com.talabat.R.attr.fontProviderFallbackQuery, com.talabat.R.attr.fontProviderFetchStrategy, com.talabat.R.attr.fontProviderFetchTimeout, com.talabat.R.attr.fontProviderPackage, com.talabat.R.attr.fontProviderQuery, com.talabat.R.attr.fontProviderSystemFontFamily};
-        public static int[] FontFamilyFont = {android.R.attr.font, android.R.attr.fontWeight, android.R.attr.fontStyle, android.R.attr.ttcIndex, android.R.attr.fontVariationSettings, com.talabat.R.attr.font, com.talabat.R.attr.fontStyle, com.talabat.R.attr.fontVariationSettings, com.talabat.R.attr.fontWeight, com.talabat.R.attr.ttcIndex};
+        public static int[] ColorStateListItem = {android.R.attr.color, android.R.attr.alpha, android.R.attr.lStar, com.sanad.R.attr.alpha, com.sanad.R.attr.lStar};
+        public static int[] CoordinatorLayout = {com.sanad.R.attr.keylines, com.sanad.R.attr.statusBarBackground};
+        public static int[] CoordinatorLayout_Layout = {android.R.attr.layout_gravity, com.sanad.R.attr.layout_anchor, com.sanad.R.attr.layout_anchorGravity, com.sanad.R.attr.layout_behavior, com.sanad.R.attr.layout_dodgeInsetEdges, com.sanad.R.attr.layout_insetEdge, com.sanad.R.attr.layout_keyline};
+        public static int[] FontFamily = {com.sanad.R.attr.fontProviderAuthority, com.sanad.R.attr.fontProviderCerts, com.sanad.R.attr.fontProviderFallbackQuery, com.sanad.R.attr.fontProviderFetchStrategy, com.sanad.R.attr.fontProviderFetchTimeout, com.sanad.R.attr.fontProviderPackage, com.sanad.R.attr.fontProviderQuery, com.sanad.R.attr.fontProviderSystemFontFamily};
+        public static int[] FontFamilyFont = {android.R.attr.font, android.R.attr.fontWeight, android.R.attr.fontStyle, android.R.attr.ttcIndex, android.R.attr.fontVariationSettings, com.sanad.R.attr.font, com.sanad.R.attr.fontStyle, com.sanad.R.attr.fontVariationSettings, com.sanad.R.attr.fontWeight, com.sanad.R.attr.ttcIndex};
         public static int[] GradientColor = {android.R.attr.startColor, android.R.attr.endColor, android.R.attr.type, android.R.attr.centerX, android.R.attr.centerY, android.R.attr.gradientRadius, android.R.attr.tileMode, android.R.attr.centerColor, android.R.attr.startX, android.R.attr.startY, android.R.attr.endX, android.R.attr.endY};
         public static int[] GradientColorItem = {android.R.attr.color, android.R.attr.offset};
-        public static int[] LoadingImageView = {com.talabat.R.attr.circleCrop, com.talabat.R.attr.imageAspectRatio, com.talabat.R.attr.imageAspectRatioAdjust};
-        public static int[] SignInButton = {com.talabat.R.attr.buttonSize, com.talabat.R.attr.colorScheme, com.talabat.R.attr.scopeUris};
+        public static int[] LoadingImageView = {com.sanad.R.attr.circleCrop, com.sanad.R.attr.imageAspectRatio, com.sanad.R.attr.imageAspectRatioAdjust};
+        public static int[] SignInButton = {com.sanad.R.attr.buttonSize, com.sanad.R.attr.colorScheme, com.sanad.R.attr.scopeUris};
 
         private styleable() {
         }

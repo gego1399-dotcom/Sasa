@@ -302,7 +302,7 @@ public final class C4093L extends AbstractC4094a implements InterfaceC1224e {
     public final Context e() {
         if (this.f51041b == null) {
             TypedValue typedValue = new TypedValue();
-            this.f51040a.getTheme().resolveAttribute(com.talabat.R.attr.actionBarWidgetTheme, typedValue, true);
+            this.f51040a.getTheme().resolveAttribute(com.sanad.R.attr.actionBarWidgetTheme, typedValue, true);
             int i10 = typedValue.resourceId;
             if (i10 != 0) {
                 this.f51041b = new ContextThemeWrapper(this.f51040a, i10);
@@ -333,7 +333,7 @@ public final class C4093L extends AbstractC4094a implements InterfaceC1224e {
 
     @Override // l.AbstractC4094a
     public final void i() {
-        A(this.f51040a.getResources().getBoolean(com.talabat.R.bool.abc_action_bar_embed_tabs));
+        A(this.f51040a.getResources().getBoolean(com.sanad.R.bool.abc_action_bar_embed_tabs));
     }
 
     @Override // l.AbstractC4094a
@@ -510,12 +510,12 @@ public final class C4093L extends AbstractC4094a implements InterfaceC1224e {
 
     public final void y(View view) {
         InterfaceC1241m0 wrapper;
-        ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) view.findViewById(com.talabat.R.id.decor_content_parent);
+        ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) view.findViewById(com.sanad.R.id.decor_content_parent);
         this.f51042c = actionBarOverlayLayout;
         if (actionBarOverlayLayout != null) {
             actionBarOverlayLayout.setActionBarVisibilityCallback(this);
         }
-        KeyEvent.Callback findViewById = view.findViewById(com.talabat.R.id.action_bar);
+        KeyEvent.Callback findViewById = view.findViewById(com.sanad.R.id.action_bar);
         if (findViewById instanceof InterfaceC1241m0) {
             wrapper = (InterfaceC1241m0) findViewById;
         } else {
@@ -525,8 +525,8 @@ public final class C4093L extends AbstractC4094a implements InterfaceC1224e {
             wrapper = ((Toolbar) findViewById).getWrapper();
         }
         this.f51044e = wrapper;
-        this.f51045f = (ActionBarContextView) view.findViewById(com.talabat.R.id.action_context_bar);
-        ActionBarContainer actionBarContainer = (ActionBarContainer) view.findViewById(com.talabat.R.id.action_bar_container);
+        this.f51045f = (ActionBarContextView) view.findViewById(com.sanad.R.id.action_context_bar);
+        ActionBarContainer actionBarContainer = (ActionBarContainer) view.findViewById(com.sanad.R.id.action_bar_container);
         this.f51043d = actionBarContainer;
         InterfaceC1241m0 interfaceC1241m0 = this.f51044e;
         if (interfaceC1241m0 == null || this.f51045f == null || actionBarContainer == null) {
@@ -539,8 +539,8 @@ public final class C4093L extends AbstractC4094a implements InterfaceC1224e {
         }
         int i10 = context.getApplicationInfo().targetSdkVersion;
         this.f51044e.getClass();
-        A(context.getResources().getBoolean(com.talabat.R.bool.abc_action_bar_embed_tabs));
-        TypedArray obtainStyledAttributes = this.f51040a.obtainStyledAttributes(null, AbstractC3997a.f50280a, com.talabat.R.attr.actionBarStyle, 0);
+        A(context.getResources().getBoolean(com.sanad.R.bool.abc_action_bar_embed_tabs));
+        TypedArray obtainStyledAttributes = this.f51040a.obtainStyledAttributes(null, AbstractC3997a.f50280a, com.sanad.R.attr.actionBarStyle, 0);
         if (obtainStyledAttributes.getBoolean(14, false)) {
             ActionBarOverlayLayout actionBarOverlayLayout2 = this.f51042c;
             if (!actionBarOverlayLayout2.f20292g) {

@@ -1,4 +1,4 @@
-package com.talabat.live_activity_plugin;
+package com.sanad.live_activity_plugin;
 
 import Yg.d;
 import Yg.g;
@@ -19,7 +19,7 @@ import kotlin.Metadata;
 import kotlin.collections.CollectionsKt;
 import kotlin.jvm.internal.Intrinsics;
 
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\u0018\u00002\u00020\u0001:\u0001\u0004B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0005"}, d2 = {"Lcom/talabat/live_activity_plugin/LiveNotificationService;", "Landroid/app/Service;", "<init>", "()V", "android/support/v4/media/session/a", "live_activity_plugin_release"}, k = 1, mv = {2, 2, 0}, xi = 48)
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\u0018\u00002\u00020\u0001:\u0001\u0004B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0005"}, d2 = {"Lcom/sanad/live_activity_plugin/LiveNotificationService;", "Landroid/app/Service;", "<init>", "()V", "android/support/v4/media/session/a", "live_activity_plugin_release"}, k = 1, mv = {2, 2, 0}, xi = 48)
 /* loaded from: classes4.dex */
 public final class LiveNotificationService extends Service {
 

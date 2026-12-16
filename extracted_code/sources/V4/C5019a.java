@@ -4,7 +4,7 @@ import A2.k;
 import android.content.Context;
 import android.os.Bundle;
 import android.os.Trace;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;

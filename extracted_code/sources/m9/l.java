@@ -6,7 +6,7 @@ import com.checkout.components.interfaces.uicustomisation.designtoken.DesignToke
 import com.checkout.components.interfaces.uicustomisation.font.Font;
 import com.checkout.components.interfaces.uicustomisation.font.FontWeight;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public final class l {

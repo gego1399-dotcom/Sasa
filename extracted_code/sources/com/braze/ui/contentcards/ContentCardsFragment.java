@@ -45,7 +45,7 @@ import com.braze.ui.contentcards.recycler.ContentCardsDividerItemDecoration;
 import com.braze.ui.contentcards.recycler.SimpleItemTouchHelperCallback;
 import com.google.android.gms.measurement.api.AppMeasurementSdk;
 import com.shakebugs.shake.internal.domain.models.SystemEvent;
-import com.talabat.R;
+import com.sanad.R;
 import dl.InterfaceC3061p0;
 import dl.J;
 import dl.W;

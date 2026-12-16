@@ -312,7 +312,7 @@ public class RecyclerView extends ViewGroup implements ScrollingView, InterfaceC
     }
 
     public RecyclerView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.talabat.R.attr.recyclerViewStyle);
+        this(context, attributeSet, com.sanad.R.attr.recyclerViewStyle);
     }
 
     public static RecyclerView F(View view) {
@@ -2828,7 +2828,7 @@ public class RecyclerView extends ViewGroup implements ScrollingView, InterfaceC
             z5 = 1;
             i12 = 4;
             i11 = i10;
-            new B(this, stateListDrawable, drawable, stateListDrawable2, drawable2, resources.getDimensionPixelSize(com.talabat.R.dimen.fastscroll_default_thickness), resources.getDimensionPixelSize(com.talabat.R.dimen.fastscroll_minimum_range), resources.getDimensionPixelOffset(com.talabat.R.dimen.fastscroll_margin));
+            new B(this, stateListDrawable, drawable, stateListDrawable2, drawable2, resources.getDimensionPixelSize(com.sanad.R.dimen.fastscroll_default_thickness), resources.getDimensionPixelSize(com.sanad.R.dimen.fastscroll_minimum_range), resources.getDimensionPixelOffset(com.sanad.R.dimen.fastscroll_margin));
         } else {
             c2 = 3;
             z5 = 1;
@@ -2886,7 +2886,7 @@ public class RecyclerView extends ViewGroup implements ScrollingView, InterfaceC
         boolean z6 = obtainStyledAttributes2.getBoolean(0, true);
         obtainStyledAttributes2.recycle();
         setNestedScrollingEnabled(z6);
-        setTag(com.talabat.R.id.is_pooling_container_tag, Boolean.TRUE);
+        setTag(com.sanad.R.id.is_pooling_container_tag, Boolean.TRUE);
     }
 
     @Override // android.view.ViewGroup

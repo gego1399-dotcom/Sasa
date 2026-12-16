@@ -38,11 +38,11 @@ public class MaterialCardView extends CardView implements Checkable, u {
     private a onCheckedChangeListener;
     private static final int[] CHECKABLE_STATE_SET = {R.attr.state_checkable};
     private static final int[] CHECKED_STATE_SET = {R.attr.state_checked};
-    private static final int[] DRAGGED_STATE_SET = {com.talabat.R.attr.state_dragged};
-    private static final int DEF_STYLE_RES = com.talabat.R.style.Widget_MaterialComponents_CardView;
+    private static final int[] DRAGGED_STATE_SET = {com.sanad.R.attr.state_dragged};
+    private static final int DEF_STYLE_RES = com.sanad.R.style.Widget_MaterialComponents_CardView;
 
     public MaterialCardView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.talabat.R.attr.materialCardViewStyle);
+        this(context, attributeSet, com.sanad.R.attr.materialCardViewStyle);
     }
 
     private RectF getBoundsAsRectF() {

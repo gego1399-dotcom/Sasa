@@ -8,7 +8,7 @@ import com.checkout.components.interfaces.model.rememberme.HintItem;
 import com.checkout.components.interfaces.uicustomisation.designtoken.DesignTokens;
 import com.checkout.components.ui.utils.extensions.Utils;
 import com.fingerprintjs.android.fpjs_pro.AbstractC1704b;
-import com.talabat.R;
+import com.sanad.R;
 import d1.C2833d;
 import d1.E;
 import h0.A0;

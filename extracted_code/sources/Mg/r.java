@@ -8,7 +8,7 @@ import androidx.room.I;
 import b2.C1441d;
 import b2.k0;
 import com.deliveryhero.perseus.Perseus;
-import com.talabat.TalabatApplication;
+import com.sanad.SanadApplication;
 import dl.C3049j0;
 import dl.C3067t;
 import dl.G;
@@ -64,7 +64,7 @@ public final class r extends Cj.i implements Function2 {
     public final Continuation create(Object obj, Continuation continuation) {
         switch (this.f10303j) {
             case 0:
-                return new r((TalabatApplication) this.f10304k, (SharedPreferences) this.f10305l, continuation, 0);
+                return new r((SanadApplication) this.f10304k, (SharedPreferences) this.f10305l, continuation, 0);
             case 1:
                 r rVar = new r((k0) this.f10305l, continuation, 1);
                 rVar.f10304k = obj;
@@ -127,12 +127,12 @@ public final class r extends Cj.i implements Function2 {
             case 0:
                 Bj.h.getCOROUTINE_SUSPENDED();
                 ResultKt.a(obj);
-                TalabatApplication talabatApplication = (TalabatApplication) this.f10304k;
+                SanadApplication sanadApplication = (SanadApplication) this.f10304k;
                 SharedPreferences sharedPreferences = (SharedPreferences) this.f10305l;
                 Intrinsics.checkNotNull(sharedPreferences);
                 Intrinsics.d(sharedPreferences, "sharedPreferences");
                 try {
-                    I.M(talabatApplication);
+                    I.M(sanadApplication);
                     final i iVar = i.f10288a;
                     ?? r5 = new Kj.n() { // from class: Mg.f
                         @Override // Kj.n
@@ -199,7 +199,7 @@ public final class r extends Cj.i implements Function2 {
                     if (r22 == 0) {
                         r22 = I.t1();
                     }
-                    I.W(talabatApplication, r22);
+                    I.W(sanadApplication, r22);
                 } catch (Throwable th2) {
                     h hVar = h.f10287a;
                     try {

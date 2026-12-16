@@ -1,6 +1,6 @@
 package V3;
 
-import com.talabat.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity;
+import com.sanad.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity;
 import e.C3080a;
 import f.C3227c;
 import kotlin.Lazy;

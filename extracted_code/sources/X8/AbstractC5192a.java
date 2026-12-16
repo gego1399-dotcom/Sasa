@@ -60,7 +60,7 @@ import com.checkout.components.interfaces.uicustomisation.designtoken.DesignToke
 import com.checkout.components.ui.utils.extensions.Utils;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.shakebugs.shake.internal.O2;
-import com.talabat.R;
+import com.sanad.R;
 import d1.x;
 import d9.AbstractC2870b;
 import d9.C2876h;

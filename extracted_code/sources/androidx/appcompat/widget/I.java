@@ -8,7 +8,7 @@ import android.graphics.PorterDuff;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import k.AbstractC3997a;
 
 /* loaded from: classes3.dex */

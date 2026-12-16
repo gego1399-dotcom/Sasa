@@ -3,7 +3,7 @@ package androidx.fragment.app;
 import android.view.View;
 import android.view.ViewGroup;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

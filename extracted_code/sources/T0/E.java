@@ -32,7 +32,7 @@ import androidx.compose.ui.platform.AndroidComposeView;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import com.google.firebase.messaging.C2637g;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import d1.C2836g;
 import java.util.ArrayList;
 import java.util.List;

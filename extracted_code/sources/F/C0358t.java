@@ -22,7 +22,7 @@ import com.checkout.components.rememberme.model.PaymentMethod;
 import com.checkout.components.rememberme.model.RememberMeScreen$WebViewDialog;
 import com.checkout.components.rememberme.model.SaveCardScreen$WebViewDialog;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import d9.AbstractC2870b;
 import h0.C3474b;
 import h0.C3498n;

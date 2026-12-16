@@ -95,7 +95,7 @@
       "type": "ImageBanner",
       "data": {
         "background" : {
-          "url": "https://images.deliveryhero.io/image/talabat/poh/animations/cropped/order_tracking_confirming.gif",
+          "url": "https://images.deliveryhero.io/image/sanad/poh/animations/cropped/order_tracking_confirming.gif",
           "style": {
             "background_color": "primary10"
           }
@@ -109,18 +109,18 @@
           {
             "heading": "Discover similar tastes",
             "images": [
-              "https://images.deliveryhero.io/image/talabat/poh/restaurants/rest_image_1.png"
+              "https://images.deliveryhero.io/image/sanad/poh/restaurants/rest_image_1.png"
             ],
-            "logo": "https://images.deliveryhero.io/image/talabat/restaurants/lafarina_pizza_LOGO_637105505328650665.jpg?width=180",
+            "logo": "https://images.deliveryhero.io/image/sanad/restaurants/lafarina_pizza_LOGO_637105505328650665.jpg?width=180",
             "title": "Lafarina",
             "text": "Italian, pizza, pasta"
           },
           {
             "heading": "Discover similar tastes",
             "images": [
-              "https://images.deliveryhero.io/image/talabat/poh/restaurants/rest_image_2.png"
+              "https://images.deliveryhero.io/image/sanad/poh/restaurants/rest_image_2.png"
             ],
-            "logo": "https://images.deliveryhero.io/image/talabat/restaurants/Logo637796122578996844.jpg?width=180",
+            "logo": "https://images.deliveryhero.io/image/sanad/restaurants/Logo637796122578996844.jpg?width=180",
             "title": "Wow Katsu ",
             "text": "Asian, Japanese"
           }
@@ -136,12 +136,12 @@
       "data": {
         "title": "Moiza, you are a pro",
         "text": "You earned 1200 points on this order plus free delivery",
-        "image_url": "https://images.deliveryhero.io/image/talabat/poh/pro_reward.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/poh/pro_reward.png",
         "link_text": "View rewards",
         "on_click": {
           "type": "DeepLink",
           "args": {
-            "link": "talabat://?s=re"
+            "link": "sanad://?s=re"
           }
         }
       }
@@ -155,7 +155,7 @@
         "title": "Order delivered by Domino's pizza",
         "text": "Rider call, chat, and live tracking unavailable",
         "background_color": "alert30",
-        "image_url": "https://images.deliveryhero.io/image/talabat/poh/RIDER_TMP_IMAGE.png"
+        "image_url": "https://images.deliveryhero.io/image/sanad/poh/RIDER_TMP_IMAGE.png"
       }
     },
     "reward_banner": {
@@ -166,12 +166,12 @@
       },
       "data": {
         "text": "You earned 308 points for this order",
-        "image_url": "https://images.deliveryhero.io/image/talabat/poh/reward.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/poh/reward.png",
         "link_text": "View rewards",
         "on_click": {
           "type": "DeepLink",
           "args": {
-            "link": "talabat://?s=re"
+            "link": "sanad://?s=re"
           }
         }
       }
@@ -206,12 +206,12 @@
       "data": {
         "title": "نأسف على التأخير",
         "text": "نريد تعويضك بقسيمة بقيمة 20 درهم",
-        "image_url": "https://images.deliveryhero.io/image/talabat/poh/RIDER_COMPENSATION.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/poh/RIDER_COMPENSATION.png",
         "link_text": "قسيمة المطالبة",
         "on_click": {
           "type": "Api",
           "args": {
-            "url": "https: //track.talabat.com/compensate/{orderId}",
+            "url": "https: //track.sanad.com/compensate/{orderId}",
             "method": "POST",
             "payload": {}
           }
@@ -225,7 +225,7 @@
       },
       "data": {
         "title": "2x rewards with",
-        "image_url": "https://images.deliveryhero.io/image/talabat/poh/protag.png"
+        "image_url": "https://images.deliveryhero.io/image/sanad/poh/protag.png"
       }
     },
     "delivery_address": {
@@ -262,7 +262,7 @@
             "type": "DeepLink",
             "text": "مركز المساعدة",
             "args": {
-              "link": "talabat://?s=ghc&i=12345",
+              "link": "sanad://?s=ghc&i=12345",
               "tracking_event_name": "helpcentre_link_clicked"
             }
           },
@@ -418,7 +418,7 @@
         "on_click": {
           "type": "DeepLink",
           "args": {
-            "link": "talabat://?c=kw&s=ds",
+            "link": "sanad://?c=kw&s=ds",
             "tracking_event_name": "shop.clicked",
             "tracking_event_attributes": {
               "screenType": "order_tracking",
@@ -444,7 +444,7 @@
             "on_click": {
               "type": "DeepLink",
               "args": {
-                "link": "talabat://?c=kw&s=ds",
+                "link": "sanad://?c=kw&s=ds",
                 "tracking_event_name": "shop.clicked",
                 "tracking_event_attributes": {
                   "screenType": "order_tracking",
@@ -461,7 +461,7 @@
             "on_click": {
               "type": "DeepLink",
               "args": {
-                "link": "talabat://?c=kw&s=ds",
+                "link": "sanad://?c=kw&s=ds",
                 "tracking_event_name": "shop.clicked",
                 "tracking_event_attributes": {
                   "screenType": "order_tracking",
@@ -478,7 +478,7 @@
             "on_click": {
               "type": "DeepLink",
               "args": {
-                "link": "talabat://?c=kw&s=ds",
+                "link": "sanad://?c=kw&s=ds",
                 "tracking_event_name": "shop.clicked",
                 "tracking_event_attributes": {
                   "screenType": "order_tracking",
@@ -495,7 +495,7 @@
             "on_click": {
               "type": "DeepLink",
               "args": {
-                "link": "talabat://?c=kw&s=ds",
+                "link": "sanad://?c=kw&s=ds",
                 "tracking_event_name": "shop.clicked",
                 "tracking_event_attributes": {
                   "screenType": "order_tracking",

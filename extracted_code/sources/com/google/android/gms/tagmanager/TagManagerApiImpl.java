@@ -11,7 +11,7 @@ import android.content.Intent;
 import android.os.RemoteException;
 import android.util.Pair;
 import com.google.android.gms.dynamic.ObjectWrapper;
-import com.talabat.R;
+import com.sanad.R;
 import dc.AbstractC2931r0;
 import dc.BinderC2920l0;
 import dc.BinderC2924n0;

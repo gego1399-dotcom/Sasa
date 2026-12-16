@@ -7,7 +7,7 @@ import android.util.Property;
 import android.view.View;
 import android.view.ViewGroup;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import n2.C4338a;
 import zc.AbstractC5415a;
 

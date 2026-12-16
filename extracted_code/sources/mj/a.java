@@ -97,7 +97,7 @@ import com.google.android.gms.internal.measurement.H2;
 import com.google.android.gms.internal.measurement.J2;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.shakebugs.shake.internal.V;
-import com.talabat.R;
+import com.sanad.R;
 import d1.C2843n;
 import da.AbstractC2879c;
 import dk.AbstractC3003C;

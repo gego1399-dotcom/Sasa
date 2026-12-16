@@ -5,7 +5,7 @@ import P.AbstractC0668l;
 import V3.C0989t;
 import a1.AbstractC1115o;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3507s;
 import h0.InterfaceC3500o;
 import i1.InterfaceC3644G;

@@ -7,7 +7,7 @@ import android.content.res.Resources;
 import android.view.ViewGroup;
 import android.view.animation.Animation;
 import android.view.animation.AnimationUtils;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.jvm.internal.Intrinsics;
 
 /* renamed from: androidx.fragment.app.e, reason: case insensitive filesystem */

@@ -1,6 +1,6 @@
 package w4;
 
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: w4.a, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

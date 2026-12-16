@@ -5,7 +5,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 
 /* loaded from: classes3.dex */

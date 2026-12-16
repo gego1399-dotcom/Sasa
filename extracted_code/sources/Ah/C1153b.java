@@ -21,7 +21,7 @@ public final class C1153b implements Oh.b, d {
     @Override // Oh.b
     public final void onAttachedToEngine(FlutterPlugin$FlutterPluginBinding binding) {
         Intrinsics.d(binding, "binding");
-        MethodChannel methodChannel = new MethodChannel(binding.f47278c, "com.talabat.flutter/payment_native_storage");
+        MethodChannel methodChannel = new MethodChannel(binding.f47278c, "com.sanad.flutter/payment_native_storage");
         this.f19941a = methodChannel;
         methodChannel.b(this);
     }

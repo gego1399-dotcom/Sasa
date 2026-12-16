@@ -40,7 +40,7 @@ import com.google.android.gms.measurement.api.AppMeasurementSdk;
 import com.google.firebase.messaging.C2637g;
 import com.google.maps.android.ui.RotationLayout;
 import com.shakebugs.shake.internal.V;
-import com.talabat.R;
+import com.sanad.R;
 import dc.RunnableC2926o0;
 import dl.E0;
 import dl.W;

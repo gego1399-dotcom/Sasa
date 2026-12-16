@@ -14,7 +14,7 @@ public final class C3215c {
 
     public C3215c(Context context) {
         Intrinsics.d(context, "context");
-        this.f44095a = context.getSharedPreferences("com.talabat.performance.kit.stability", 0);
+        this.f44095a = context.getSharedPreferences("com.sanad.performance.kit.stability", 0);
     }
 
     public C3215c(int i10) {

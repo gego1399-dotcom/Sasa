@@ -7,7 +7,7 @@ import android.text.TextUtils;
 import android.util.Log;
 import com.adjust.sdk.Constants;
 import com.huawei.hms.android.HwBuildEx;
-import com.talabat.R;
+import com.sanad.R;
 import j0.f;
 import java.io.UnsupportedEncodingException;
 import java.lang.ref.SoftReference;

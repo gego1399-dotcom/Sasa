@@ -11,7 +11,7 @@ import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.appcompat.widget.Toolbar;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.Collections;
 import q.k;

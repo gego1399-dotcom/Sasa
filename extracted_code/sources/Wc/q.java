@@ -20,7 +20,7 @@ import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatTextView;
 import com.google.android.material.textfield.TextInputLayout;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
 import zc.AbstractC5415a;

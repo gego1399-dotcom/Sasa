@@ -3,7 +3,7 @@ package Ke;
 import android.app.ActivityManager;
 import b2.X;
 import b2.e0;
-import com.talabat.TalabatApplication;
+import com.sanad.SanadApplication;
 import dl.G;
 import kotlin.ResultKt;
 import kotlin.Unit;
@@ -38,7 +38,7 @@ public final class p extends Cj.i implements Function2 {
             case 2:
                 return new p((dh.f) this.f9175k, continuation, 2);
             default:
-                return new p((TalabatApplication) this.f9175k, continuation, 3);
+                return new p((SanadApplication) this.f9175k, continuation, 3);
         }
     }
 
@@ -67,13 +67,13 @@ public final class p extends Cj.i implements Function2 {
                 ActivityManager activityManager = systemService instanceof ActivityManager ? (ActivityManager) systemService : null;
                 return new Integer(activityManager != null ? activityManager.getMemoryClass() : -1);
             default:
-                TalabatApplication talabatApplication = (TalabatApplication) this.f9175k;
+                SanadApplication sanadApplication = (SanadApplication) this.f9175k;
                 Bj.h.getCOROUTINE_SUSPENDED();
                 ResultKt.a(obj);
                 try {
-                    String string = talabatApplication.getSharedPreferences("FlutterSharedPreferences", 0).getString("flutter._cached_exp_asti_optimizations", null);
+                    String string = sanadApplication.getSharedPreferences("FlutterSharedPreferences", 0).getString("flutter._cached_exp_asti_optimizations", null);
                     if (string != null && !Intrinsics.areEqual(string, "Control")) {
-                        ((SharedPreferencesC4562b) za.f.N(talabatApplication)).getString("tknkey", null);
+                        ((SharedPreferencesC4562b) za.f.N(sanadApplication)).getString("tknkey", null);
                     }
                 } catch (Throwable unused) {
                 }

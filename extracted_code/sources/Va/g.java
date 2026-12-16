@@ -3,7 +3,7 @@ package Va;
 import android.app.Dialog;
 import androidx.fragment.app.N;
 import com.facebook.login.DeviceAuthDialog;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public final class g extends Dialog {

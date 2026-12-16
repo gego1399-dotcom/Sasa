@@ -61,7 +61,7 @@ import com.google.android.gms.internal.measurement.P6;
 import com.google.android.gms.internal.measurement.U7;
 import com.google.android.gms.internal.measurement.V7;
 import com.google.common.util.concurrent.ListenableFuture;
-import com.talabat.R;
+import com.sanad.R;
 import dc.AbstractC2931r0;
 import dc.AbstractC2935t0;
 import dc.C2890I;

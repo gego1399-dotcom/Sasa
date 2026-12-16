@@ -12,7 +12,7 @@ import android.view.ViewGroup;
 import android.view.WindowInsets;
 import android.widget.FrameLayout;
 import com.google.android.gms.common.internal.ServiceSpecificExtraArgs;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.WeakHashMap;

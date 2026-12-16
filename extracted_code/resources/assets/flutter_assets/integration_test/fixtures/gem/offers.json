@@ -161,7 +161,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover638252896941462325.jpg"
@@ -340,7 +340,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "The_500_Calorie_Project_I638751488958702118.jpg"
@@ -483,7 +483,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Profile_Photo_637755235653146879.jpg"
@@ -653,7 +653,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_photo_637484893882301087.jpg"
@@ -832,7 +832,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "GYMFOOD23_Oct_24638652621797833474.jpg"
@@ -1020,7 +1020,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638915712473329109.jpg"
@@ -1172,7 +1172,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Under50023_July_24638725414511108730.jpg"
@@ -1333,7 +1333,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Karve__637213346265622956.jpg"
@@ -1512,7 +1512,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_photo638787921554002567.jpg"
@@ -1621,7 +1621,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "BARSALATA__Talabat_Hero_I638294973402753264.jpg",
+            "gtl": "BARSALATA__Sanad_Hero_I638294973402753264.jpg",
             "lon": "55.28983",
             "lat": "25.19335",
             "ius": false,
@@ -1664,10 +1664,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "BARSALATA__Talabat_Hero_I638294973402753264.jpg"
+          "image_path": "BARSALATA__Sanad_Hero_I638294973402753264.jpg"
         },
         {
           "reservation_status": 0,
@@ -1816,7 +1816,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638272536786577928.jpg"
@@ -1986,7 +1986,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Generic_Shawarma_Don_636717383697470842.jpg"
@@ -2147,7 +2147,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20241015_a638645815394846541.jpg"
@@ -2299,7 +2299,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "96d1d266b094443890784d27c638882647925587907.jpeg"
@@ -2311,7 +2311,7 @@
           "restaurant": {
             "id": 1673,
             "gid": 0,
-            "lg": "800PIZZARedLogoTalabat638774552802998165.jpg",
+            "lg": "800PIZZARedLogoSanad638774552802998165.jpg",
             "na": "800 PIZZA  Authentic Italian Pizza",
             "bid": 2994,
             "bna": "800 PIZZA – Authentic Italian Pizza, Business bay",
@@ -2451,7 +2451,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "800pizza1st_July_24638554986673029245.jpg"
@@ -2612,7 +2612,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Karve__637213346219173609.jpg"
@@ -2730,7 +2730,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "Talabat_6638894752893331505.jpg",
+            "gtl": "Sanad_6638894752893331505.jpg",
             "lon": "55.28983",
             "lat": "25.19335",
             "ius": false,
@@ -2773,10 +2773,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "Talabat_6638894752893331505.jpg"
+          "image_path": "Sanad_6638894752893331505.jpg"
         },
         {
           "reservation_status": 0,
@@ -2918,7 +2918,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "Honest_Bowl_Talabat_DP638751489232926805.jpg",
+            "gtl": "Honest_Bowl_Sanad_DP638751489232926805.jpg",
             "lon": "55.263274187060155",
             "lat": "25.181511064367257",
             "ius": false,
@@ -2961,10 +2961,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "Honest_Bowl_Talabat_DP638751489232926805.jpg"
+          "image_path": "Honest_Bowl_Sanad_DP638751489232926805.jpg"
         },
         {
           "reservation_status": 0,
@@ -3122,7 +3122,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Karve__637213346179039346.jpg"
@@ -3274,7 +3274,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "TB23_July_24_1_2638573403767130865.jpg"
@@ -3426,7 +3426,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "NALI_page0006638772038708803006.jpg"
@@ -3535,7 +3535,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "FryguysCoverTalabatvmake638584437371906511.jpg",
+            "gtl": "FryguysCoverSanadvmake638584437371906511.jpg",
             "lon": "55.2897087",
             "lat": "25.1932619",
             "ius": false,
@@ -3578,10 +3578,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "FryguysCoverTalabatvmake638584437371906511.jpg"
+          "image_path": "FryguysCoverSanadvmake638584437371906511.jpg"
         },
         {
           "reservation_status": 0,
@@ -3739,7 +3739,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "27a46abca918430fac388375f638882679417826968.jpeg"
@@ -3909,7 +3909,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20240126_a638418606988028194.jpeg"
@@ -4070,7 +4070,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638342572607926317.jpg"
@@ -4222,7 +4222,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638576211454201368638744695741208394.jpg"
@@ -4401,7 +4401,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_image638051625390189551.jpg"
@@ -4562,7 +4562,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20250213_a638750427792575767.jpeg"
@@ -4714,7 +4714,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638409318920127470.jpg"
@@ -4875,7 +4875,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638696773724188197.jpg"
@@ -5045,7 +5045,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Faya_Hero_Shot637832136801880308.jpg"
@@ -5057,7 +5057,7 @@
           "restaurant": {
             "id": 627268,
             "gid": 0,
-            "lg": "EK_Logo_talabat_637573775180654872.jpg",
+            "lg": "EK_Logo_sanad_637573775180654872.jpg",
             "na": "Earth Kitchen - Healthy Meal Trays",
             "bid": 643127,
             "bna": "Earth Kitchen - Healthy Meal Trays, DIFC",
@@ -5197,7 +5197,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Earth_Kitchen_1638192186987179419.jpg"
@@ -5358,7 +5358,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Batch_Cookies03_June_24638530021877106948.jpg"
@@ -5537,7 +5537,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "coverrr638960547551897489.jpg"
@@ -5716,7 +5716,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20250320_a638780598855643958.jpeg"
@@ -5852,7 +5852,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "Mandarin_Oak_Talabat_DP638751488776667205.jpg",
+            "gtl": "Mandarin_Oak_Sanad_DP638751488776667205.jpg",
             "lon": "55.263169",
             "lat": "25.1814844",
             "ius": false,
@@ -5895,10 +5895,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "Mandarin_Oak_Talabat_DP638751488776667205.jpg"
+          "image_path": "Mandarin_Oak_Sanad_DP638751488776667205.jpg"
         },
         {
           "reservation_status": 0,
@@ -6047,7 +6047,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638409319093383588.jpg"
@@ -6199,7 +6199,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638042127355317639.jpg"
@@ -6326,7 +6326,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "Faasos_Talabat_DP638751490255065786.jpg",
+            "gtl": "Faasos_Sanad_DP638751490255065786.jpg",
             "lon": "55.263169",
             "lat": "25.1814844",
             "ius": false,
@@ -6369,10 +6369,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "Faasos_Talabat_DP638751490255065786.jpg"
+          "image_path": "Faasos_Sanad_DP638751490255065786.jpg"
         },
         {
           "reservation_status": 0,
@@ -6521,7 +6521,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "998d2b67bb8f43ceae85a1781638882665728910669.jpeg"
@@ -6673,7 +6673,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Kabab__BBQ_Cover638906670821270679.jpg"
@@ -6843,7 +6843,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "The_Double_Decker638635328165938485.jpeg"
@@ -6995,7 +6995,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "TBS_Cover_3638010792344768164.jpg"
@@ -7156,7 +7156,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "cover__20230303T182246905638134577590940516.jpg"
@@ -7326,7 +7326,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "5b23b57937fe405d87d87548a638882646820298734.jpeg"
@@ -7487,7 +7487,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638381376727051260.jpg"
@@ -7596,7 +7596,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "Talabat638947459539630076.jpg",
+            "gtl": "Sanad638947459539630076.jpg",
             "lon": "55.289709575688825",
             "lat": "25.1932538905461",
             "ius": false,
@@ -7639,10 +7639,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "Talabat638947459539630076.jpg"
+          "image_path": "Sanad638947459539630076.jpg"
         },
         {
           "reservation_status": 0,
@@ -7773,7 +7773,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_(1)_637537386988974457.jpg"
@@ -7934,7 +7934,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "15533f35e84d4b959f319d35c638882636380223122.jpeg"
@@ -8113,7 +8113,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "241bfdf6796a48f6a1ec3c3a7638882643418420357.jpeg"
@@ -8265,7 +8265,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638905306835734878.jpg"
@@ -8417,7 +8417,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_2_(4)_637056429925525462.jpg"
@@ -8578,7 +8578,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_photo_Mussafah_637544451795590628.jpg"
@@ -8721,7 +8721,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "SpirosCover_Photo638568201098065397.jpg"
@@ -8873,7 +8873,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "b0trTLpx637955633080299074.jpg"
@@ -9043,7 +9043,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "7a2708128902436a9349a8da3638882640845960587.jpeg"
@@ -9204,7 +9204,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638646587350641196.jpg"
@@ -9383,7 +9383,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_3638746328625107994.jpg"
@@ -9535,7 +9535,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Lutong_Pinoy__Banner_Phot638977604448224888.jpg"
@@ -9687,7 +9687,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Luca_Banners_Deliveroo__1638894752033609434.jpg"
@@ -9857,7 +9857,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "e6dad1adcf0d4d73a7d74ec37638882654055087449.jpeg"
@@ -10009,7 +10009,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "LADS_Cover_Image_637896742537397301.jpg"
@@ -10161,7 +10161,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "file_1638600033952301987.jpg"
@@ -10313,7 +10313,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "download638669286021842623.jpeg"
@@ -10474,7 +10474,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "0d30b403707d441e91cc9f5de638882636660713597.jpeg"
@@ -10617,7 +10617,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "SKINNY_SLICE_750X270_637634872821541567.jpg"
@@ -10769,7 +10769,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "b98dea096cb84752beb7e449e638882684199137504.jpeg"
@@ -10930,7 +10930,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638671023402374059.jpg"
@@ -11082,7 +11082,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Wise_SpiceHero_ImageTalab638523942405793100.jpg"
@@ -11261,7 +11261,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Collage638126878068170487.jpg"
@@ -11404,7 +11404,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Buwagyu_New_Banner638956187624713006.jpg"
@@ -11556,7 +11556,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Bowl_Of_Health638906642179273044.jpg"
@@ -11699,7 +11699,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "BBQ_al_arab_cover638906667862526620.jpg"
@@ -11851,7 +11851,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "c7c6b485d8f1499989d9f7c9c638882647201942042.jpeg"
@@ -12030,7 +12030,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "d7e30f91ad064c6b9fcfaccd2638203611911272796.jpg"
@@ -12173,7 +12173,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "c1ebbddb43434cd09f4d9d9fa638882661364646326.jpeg"
@@ -12334,7 +12334,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Sharief_Bhai__Store_front638703913726704182.jpg"
@@ -12522,7 +12522,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "18598739b27545b7b108d4c37638882643041511730.jpeg"
@@ -12649,7 +12649,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "Talabat_2048x1365637915822716890522.jpg",
+            "gtl": "Sanad_2048x1365637915822716890522.jpg",
             "lon": "55.24106122209014",
             "lat": "25.169396451497818",
             "ius": false,
@@ -12692,10 +12692,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "Talabat_2048x1365637915822716890522.jpg"
+          "image_path": "Sanad_2048x1365637915822716890522.jpg"
         },
         {
           "reservation_status": 0,
@@ -12844,7 +12844,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "9f19e56d111240b49cda7263c638882639909580665.jpeg"
@@ -12996,7 +12996,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_photo_Mussafah_637544452892605505.jpg"
@@ -13157,7 +13157,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "e9cd4d4253004d5cbcb43ebac638882644883714622.jpeg"
@@ -13309,7 +13309,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Garden_Salad_Chicken638572618192509957.jpg"
@@ -13461,7 +13461,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Mandi__Kabab638737528007421408.jpg"
@@ -13640,7 +13640,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "0cdbf118edb94689bc799ca8f638882640683504255.jpeg"
@@ -13792,7 +13792,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "7df9f36f50a7433b8bfdba45a638882664831618444.jpeg"
@@ -13944,7 +13944,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "d5b2e833a64b0560591589b95638954424178587822.jpg"
@@ -14105,7 +14105,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_(2)_637315729050183521.jpg"
@@ -14257,7 +14257,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Generic_Seafood_Salm_636715589180655579.jpg"
@@ -14436,7 +14436,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20250612_a638855175836622972.jpeg"
@@ -14597,7 +14597,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638652834941881332.jpg"
@@ -14767,7 +14767,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "coverr638550138202728683.jpg"
@@ -14919,7 +14919,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "Cover_Photo_2_637435744233648609.jpg"
@@ -15098,7 +15098,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Avakai_Mutton_Biryani638761793725387868.jpg"
@@ -15250,7 +15250,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "Cover_photo638847422858412875.jpg"
@@ -15402,7 +15402,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "3bb0da4297b145259755e599b638882659246133953.jpeg"
@@ -15563,7 +15563,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Otantik_Breakfast_for_two638415947326482452.jpg"
@@ -15715,7 +15715,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "AdobeStock_660319610638802547555450317.jpg"
@@ -15876,7 +15876,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Olio_dubai_SF_1638714211453702767.jpg"
@@ -16046,7 +16046,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "589a3282c7e04950bc3b870c5638882640719837734.jpeg"
@@ -16225,7 +16225,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_photo_637497539454481894.jpg"
@@ -16413,7 +16413,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "f26a3ab5746d4e789bc02fd2d638882650438838167.jpeg"
@@ -16565,7 +16565,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Salad_Jar638133345660121635.jpg"
@@ -16717,7 +16717,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638720177332848300.jpg"
@@ -16869,7 +16869,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "Salgados_Resized_Cover638817897601759147.jpg"
@@ -17066,7 +17066,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "banner_LM_750х300638670022325797268.jpg"
@@ -17245,7 +17245,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Little_rooster__Banner638766706603558191.jpg"
@@ -17397,7 +17397,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "mmw_637817216054018654638509248940417638.jpeg"
@@ -17540,7 +17540,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "grilled_kofta_cover638838502835517041.jpg"
@@ -17692,7 +17692,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "33c1034e7af84e4fb2c93e90a638882650156776771.jpeg"
@@ -17862,7 +17862,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_Pic_(7)_637539009833399097.jpg"
@@ -18014,7 +18014,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "Sizzle_grill_hero_image638760112917181581.jpg"
@@ -18193,7 +18193,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_Tharavada_636739344466721448.jpg"
@@ -18327,7 +18327,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "copver638923326031234799.jpg"
@@ -18515,7 +18515,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "8ca1a3b2adcb4afc9c08bc38c638882643603582294.jpeg"
@@ -18667,7 +18667,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "wholechickengrillservedwi638421315336776315.jpg"
@@ -18819,7 +18819,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "Header638732507497828512.jpg"
@@ -18989,7 +18989,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "dabbawala638851476243654241.jpg"
@@ -19132,7 +19132,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "cover_photo638777215359997415.jpg"
@@ -19284,7 +19284,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Grilled-Whole-Chicke_637777473871727160.png"
@@ -19436,7 +19436,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638737870783667696.jpg"
@@ -19545,7 +19545,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "BUNDAY_Talabat750x300638502500430545516.jpg",
+            "gtl": "BUNDAY_Sanad750x300638502500430545516.jpg",
             "lon": "55.2897087",
             "lat": "25.1932619",
             "ius": false,
@@ -19588,10 +19588,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "BUNDAY_Talabat750x300638502500430545516.jpg"
+          "image_path": "BUNDAY_Sanad750x300638502500430545516.jpg"
         },
         {
           "reservation_status": 0,
@@ -19740,7 +19740,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "Artboard_1Sss637950392204825828.jpg"
@@ -19883,7 +19883,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "lazios_pizza_cover638646913757139381.jpg"
@@ -20044,7 +20044,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "New_Background_For_Tendai637865560914844740.jpg"
@@ -20196,7 +20196,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_1638824839340538084.jpg"
@@ -20393,7 +20393,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_photo638073801976131800.jpg"
@@ -20554,7 +20554,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20240702_a638556785931894915.jpg"
@@ -20715,7 +20715,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "coverrrr638929279102655172.jpg"
@@ -20824,7 +20824,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "LASAGNA_TALABATW637962711288727202.jpg",
+            "gtl": "LASAGNA_SANADW637962711288727202.jpg",
             "lon": "55.27410200000001",
             "lat": "25.208181",
             "ius": false,
@@ -20867,10 +20867,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "LASAGNA_TALABATW637962711288727202.jpg"
+          "image_path": "LASAGNA_SANADW637962711288727202.jpg"
         },
         {
           "reservation_status": 0,
@@ -21010,7 +21010,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "b47e273282734fdf8ee8c97c4638882675235335337.jpeg"
@@ -21146,7 +21146,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "Hero_Image__Talabat_638125812534239369.jpg",
+            "gtl": "Hero_Image__Sanad_638125812534239369.jpg",
             "lon": "55.28970468042603",
             "lat": "25.193291309077875",
             "ius": false,
@@ -21189,10 +21189,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "Hero_Image__Talabat_638125812534239369.jpg"
+          "image_path": "Hero_Image__Sanad_638125812534239369.jpg"
         },
         {
           "reservation_status": 0,
@@ -21350,7 +21350,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_photo_2526638954156288241560.jpg"
@@ -21362,7 +21362,7 @@
           "restaurant": {
             "id": 612702,
             "gid": 0,
-            "lg": "Poke_WaiLogoTalabat638588231333821404.jpg",
+            "lg": "Poke_WaiLogoSanad638588231333821404.jpg",
             "na": "Poke Wai - Hawaiian Roots, Local Soul",
             "bid": 631973,
             "bna": "Poke Wai - Hawaiian Roots, Local Soul, DIFC",
@@ -21511,7 +21511,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "PokewaiCover8th_Oct_24_1638647458463968578.png"
@@ -21620,7 +21620,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "Cover_Photo__Talabat637988326065485912.jpg",
+            "gtl": "Cover_Photo__Sanad637988326065485912.jpg",
             "lon": "55.29327540000001",
             "lat": "25.1549302",
             "ius": false,
@@ -21663,10 +21663,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
-          "image_path": "Cover_Photo__Talabat637988326065485912.jpg"
+          "image_path": "Cover_Photo__Sanad637988326065485912.jpg"
         },
         {
           "reservation_status": 0,
@@ -21824,7 +21824,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "deliveroo_home_page_637262917345573628.jpg"
@@ -22003,7 +22003,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_4638836979480849604.jpg"
@@ -22155,7 +22155,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "c7e18424520e4f51b8735c112638882668752522082.jpeg"
@@ -22307,7 +22307,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "f9f2e7ab4c9340d1bf8c497dd638882657289255838.jpeg"
@@ -22452,7 +22452,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "22SEP_01_TALABAT_UAE_ROAS638012609319102574.jpg",
+            "gtl": "22SEP_01_SANAD_UAE_ROAS638012609319102574.jpg",
             "lon": "55.280631711639394",
             "lat": "25.22115712392393",
             "ius": false,
@@ -22495,10 +22495,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
-          "image_path": "22SEP_01_TALABAT_UAE_ROAS638012609319102574.jpg"
+          "image_path": "22SEP_01_SANAD_UAE_ROAS638012609319102574.jpg"
         },
         {
           "reservation_status": 0,
@@ -22656,7 +22656,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20240702_a638556784123543839.jpg"
@@ -22844,7 +22844,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "01638448471942817056.png"
@@ -23014,7 +23014,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "f7402f2773fe474c80671a4a9638882643101979375.jpeg"
@@ -23184,7 +23184,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20250502_a638817791921768172.jpeg"
@@ -23336,7 +23336,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "CHIC_FLIC_BANNER638700270303602026.jpg"
@@ -23506,7 +23506,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "683bb9dbd12e4e95b9d38b1e4638882636637114948.jpeg"
@@ -23658,7 +23658,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "MEAT_THE_BUN_BANNER638700269609618208.jpg"
@@ -23810,7 +23810,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "ac8356e986f0447d9882f1eb5638882669740410179.jpeg"
@@ -23971,7 +23971,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "05de9e538b2b4b95963f7aae1638882679451302079.jpeg"
@@ -24141,7 +24141,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_(10)_637516857322677184.jpg"
@@ -24293,7 +24293,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20240321_a638466699783275538.jpeg"
@@ -24454,7 +24454,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "c486176874d24e42a651f66ad638882672036630313.jpeg"
@@ -24624,7 +24624,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20250314_a638775475325970953.jpeg"
@@ -24760,7 +24760,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "20181219_Talabat_UAE_atti638698621891526091.jpg",
+            "gtl": "20181219_Sanad_UAE_atti638698621891526091.jpg",
             "lon": "55.283594329495635",
             "lat": "25.19934141872906",
             "ius": false,
@@ -24803,10 +24803,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
-          "image_path": "20181219_Talabat_UAE_atti638698621891526091.jpg"
+          "image_path": "20181219_Sanad_UAE_atti638698621891526091.jpg"
         },
         {
           "reservation_status": 0,
@@ -24955,7 +24955,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "9e09559f9b634accba715e8af638882645196268642.jpeg"
@@ -25116,7 +25116,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "image0_21638060938610510863.jpg"
@@ -25250,7 +25250,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638807458801732519.jpg"
@@ -25429,7 +25429,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "64f6454cd72e4b18866d82a87638882679893260967.jpeg"
@@ -25581,7 +25581,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_Photo_636984414715787206.jpg"
@@ -25681,7 +25681,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "2022_3_18_Talabat_IraqBag638925723974541877.jpg",
+            "gtl": "2022_3_18_Sanad_IraqBag638925723974541877.jpg",
             "lon": "55.2212743",
             "lat": "25.1762441",
             "ius": false,
@@ -25724,10 +25724,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "2022_3_18_Talabat_IraqBag638925723974541877.jpg"
+          "image_path": "2022_3_18_Sanad_IraqBag638925723974541877.jpg"
         },
         {
           "reservation_status": 0,
@@ -25894,7 +25894,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20250417_a638804923689278582.jpeg"
@@ -26055,7 +26055,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Lazy_Cake_Hero_Shot_Talab638249364992104240.jpg"
@@ -26207,7 +26207,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "48c5e32463df415c9b803a419638882637004028542.jpeg"
@@ -26359,7 +26359,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_Image638423657600423450.jpg"
@@ -26511,7 +26511,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "cover_photo638519750948520458.jpg"
@@ -26629,7 +26629,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "20210315_Talabat_UAE_637515810411396375.jpg",
+            "gtl": "20210315_Sanad_UAE_637515810411396375.jpg",
             "lon": "55.3074375",
             "lat": "25.2355625",
             "ius": false,
@@ -26672,10 +26672,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "20210315_Talabat_UAE_637515810411396375.jpg"
+          "image_path": "20210315_Sanad_UAE_637515810411396375.jpg"
         },
         {
           "reservation_status": 0,
@@ -26824,7 +26824,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "Ice_Americano638887928738681534.jpg"
@@ -26976,7 +26976,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover_Photo638449850621836232.jpg"
@@ -27128,7 +27128,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "a69002eca9d1418c869853cd8638882658221074258.jpeg"
@@ -27298,7 +27298,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Hero_Image638549946060291579.jpg"
@@ -27459,7 +27459,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "020a1fee3ec243d49b207a7e8638882653444252401.jpeg"
@@ -27611,7 +27611,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "cover638729901540485631.jpeg"
@@ -27763,7 +27763,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "673103f4549745fdbf92ec74d638882658282794526.jpeg"
@@ -27915,7 +27915,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "pizza_cover638858333918337245.jpg"
@@ -28067,7 +28067,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WINGSCO_HERO638806709914365910.jpg"
@@ -28219,7 +28219,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Cover638016801002752949.jpg"
@@ -28371,7 +28371,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "cover638587267544438039.jpg"
@@ -28559,7 +28559,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "4519f697984f4539b54871ad9638882646052667182.jpeg"
@@ -28711,7 +28711,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "image_25638513777946714313.jpg"
@@ -28881,7 +28881,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "be79e53239ee468db6aec9beb638882644309236847.jpeg"
@@ -29051,7 +29051,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "WhatsApp_Image_20250612_a638855176350618148.jpeg"
@@ -29203,7 +29203,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "412c9136bcb14af28a65bb735638882636472516297.jpeg"
@@ -29373,7 +29373,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover638536246290752605638666514007739480.jpg"
@@ -29534,7 +29534,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "00257Al_Falak_Feb_Low_637737752466149298.jpg"
@@ -29695,7 +29695,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "coverr638965489913527305.jpg"
@@ -29847,7 +29847,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "Cover_Photo638043838733534598.jpg"
@@ -30062,7 +30062,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Header637983418665951807.jpg"
@@ -30214,7 +30214,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover_637673989910392797.jpg"
@@ -30366,7 +30366,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "BANNERMU638922450901359578.jpg"
@@ -30509,7 +30509,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "2e1f1592349646269a38d2ad1638882661517900365.jpeg"
@@ -30661,7 +30661,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "9bd8600ee9f44915a91f9af91638882636601420845.jpeg"
@@ -30822,7 +30822,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "3891dda6b3384a9b8cc21257c638882675026517349.jpeg"
@@ -31001,7 +31001,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "BB_Cover638784157013569334.jpg"
@@ -31144,7 +31144,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Blueberry_Muffin638862724112571981.jpg"
@@ -31296,7 +31296,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "cover637836333334537657.jpg"
@@ -31448,7 +31448,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "HOME_DAWG_BANNER638707290597801726.jpg"
@@ -31566,7 +31566,7 @@
             "itg": false,
             "ipt": false,
             "ipos": false,
-            "gtl": "20211205_Talabat_UAE_637744074883856205.jpg",
+            "gtl": "20211205_Sanad_UAE_637744074883856205.jpg",
             "lon": "55.23050687668361",
             "lat": "25.11250675808605",
             "ius": false,
@@ -31609,10 +31609,10 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
-          "image_path": "20211205_Talabat_UAE_637744074883856205.jpg"
+          "image_path": "20211205_Sanad_UAE_637744074883856205.jpg"
         },
         {
           "reservation_status": 0,
@@ -31761,7 +31761,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "BWL_BANNER638700271069523993.jpg"
@@ -31940,7 +31940,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": true,
+            "isSanadPro": true,
             "tags": []
           },
           "image_path": "Drop10_Cover_Image638822197348137327.jpg"
@@ -32110,7 +32110,7 @@
             "dsir": false,
             "isdas": false,
             "logoUrl": null,
-            "isTalabatPro": false,
+            "isSanadPro": false,
             "tags": []
           },
           "image_path": "50903950d7c64eb08036eb4ae638882679775535721.jpeg"
@@ -32131,8 +32131,8 @@
       "floating_button_discount_amount": "AED 30",
       "card_label_text": "Limited time: up to AED 30 off",
       "short_label_text": "AED 30 off",
-      "image_base_url": "https://images.deliveryhero.io/image/talabat/",
-      "collection_tile_image_url": "https://images.dhmedia.io/image/talabat/ipm/collections/gem/en/gem_collection_tile_ae_v2.png",
+      "image_base_url": "https://images.deliveryhero.io/image/sanad/",
+      "collection_tile_image_url": "https://images.dhmedia.io/image/sanad/ipm/collections/gem/en/gem_collection_tile_ae_v2.png",
       "floating_button_type": "RemixAnimated",
       "collection_deep_link": "/gem-collection?from=home&isMm3=true",
       "badge_url": ""

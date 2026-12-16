@@ -1,4 +1,4 @@
-package com.talabat;
+package com.sanad;
 
 import Ke.p;
 import Mg.c;
@@ -28,9 +28,9 @@ import kotlin.Metadata;
 import kotlin.coroutines.Continuation;
 import kotlin.jvm.internal.Intrinsics;
 
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\u0018\u00002\u00020\u0001:\u0001\u0004B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0005"}, d2 = {"Lcom/talabat/TalabatApplication;", "Landroid/app/Application;", "<init>", "()V", "Mg/q", "app_release"}, k = 1, mv = {2, 2, 0}, xi = 48)
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\u0018\u00002\u00020\u0001:\u0001\u0004B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0005"}, d2 = {"Lcom/sanad/SanadApplication;", "Landroid/app/Application;", "<init>", "()V", "Mg/q", "app_release"}, k = 1, mv = {2, 2, 0}, xi = 48)
 /* loaded from: classes.dex */
-public class TalabatApplication extends Application {
+public class SanadApplication extends Application {
 
     /* renamed from: a, reason: collision with root package name */
     public final d f41524a = J.b(W.f42970a.plus(J.d()));
@@ -70,7 +70,7 @@ public class TalabatApplication extends Application {
         Mg.a.a(notificationManager, this, R.string.abandonments_channel_id, R.string.abandonments_channel_name, R.string.abandonments_channel_desc, 224);
         Mg.a.a(notificationManager, this, R.string.app_feature_updates_channel_id, R.string.app_feature_updates_channel_name, R.string.app_feature_updates_channel_desc, 224);
         Mg.a.a(notificationManager, this, R.string.transactional_channel_id, R.string.transactional_channel_name, R.string.transactional_channel_desc, 128);
-        Mg.a.a(notificationManager, this, R.string.talabatgo_channel_id, R.string.talabatgo_channel_name, R.string.talabatgo_channel_desc, 224);
+        Mg.a.a(notificationManager, this, R.string.sanadgo_channel_id, R.string.sanadgo_channel_name, R.string.sanadgo_channel_desc, 224);
         Mg.a.a(notificationManager, this, R.string.brand_updates_channel_id, R.string.brand_updates_channel_name, R.string.brand_updates_channel_desc, 224);
         Mg.a.a(notificationManager, this, R.string.general_channel_id, R.string.general_channel_name, R.string.general_channel_desc, 224);
         Mg.a.a(notificationManager, this, R.string.chat_channel_id, R.string.chat_channel_name, R.string.chat_channel_desc, 224);

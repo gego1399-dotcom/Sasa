@@ -22,7 +22,7 @@ import androidx.appcompat.app.AlertController$RecycleListView;
 import androidx.appcompat.widget.B0;
 import androidx.core.widget.NestedScrollView;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 
 /* renamed from: l.h, reason: case insensitive filesystem */

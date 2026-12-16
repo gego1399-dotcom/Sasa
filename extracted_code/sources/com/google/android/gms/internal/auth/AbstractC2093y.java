@@ -55,7 +55,7 @@ import com.google.android.gms.internal.auth.AbstractC2093y;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.shakebugs.shake.Shake;
 import com.shakebugs.shake.chat.ChatNotification;
-import com.talabat.R;
+import com.sanad.R;
 import e.InterfaceC3078D;
 import f.AbstractC3228d;
 import f.C3227c;

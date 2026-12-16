@@ -5,8 +5,8 @@
             "items": [
                 {
                     "dealText": "45 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/ba29b1e3-c118-4c51-9759-9b7d28a456e0\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/cw.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/ba29b1e3-c118-4c51-9759-9b7d28a456e0\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/cw.png",
                     "id": "ba29b1e3-c118-4c51-9759-9b7d28a456e0",
                     "image": null,
                     "name": "City Walk/Al Wasl",
@@ -14,8 +14,8 @@
                 },
                 {
                     "dealText": "19 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/1a17d5aa-4a7e-4f95-9260-c146c5a0bf71\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/difc.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/1a17d5aa-4a7e-4f95-9260-c146c5a0bf71\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/difc.png",
                     "id": "1a17d5aa-4a7e-4f95-9260-c146c5a0bf71",
                     "image": null,
                     "name": "DIFC",
@@ -23,8 +23,8 @@
                 },
                 {
                     "dealText": "46 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/899c0c17-7a29-430a-a3ea-fef127ab2bb9\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/dubaimall.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/899c0c17-7a29-430a-a3ea-fef127ab2bb9\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/dubaimall.png",
                     "id": "899c0c17-7a29-430a-a3ea-fef127ab2bb9",
                     "image": null,
                     "name": "Dubai mall",
@@ -32,8 +32,8 @@
                 },
                 {
                     "dealText": "27 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/8243e96b-328c-4e29-bc0c-20c1aad50ec6\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/jumeirah.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/8243e96b-328c-4e29-bc0c-20c1aad50ec6\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/jumeirah.png",
                     "id": "8243e96b-328c-4e29-bc0c-20c1aad50ec6",
                     "image": null,
                     "name": "Jumeirah",
@@ -41,8 +41,8 @@
                 },
                 {
                     "dealText": "27 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/ce8387a4-85d8-461c-bcde-ba4482e05ba0\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/dfc.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/ce8387a4-85d8-461c-bcde-ba4482e05ba0\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/dfc.png",
                     "id": "ce8387a4-85d8-461c-bcde-ba4482e05ba0",
                     "image": null,
                     "name": "Dubai Festival City",
@@ -50,8 +50,8 @@
                 },
                 {
                     "dealText": "13 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/5fc3be63-142e-48c8-8ad0-674b0dec2319\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/moe.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/5fc3be63-142e-48c8-8ad0-674b0dec2319\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/moe.png",
                     "id": "5fc3be63-142e-48c8-8ad0-674b0dec2319",
                     "image": null,
                     "name": "Mall of the Emirates",
@@ -59,8 +59,8 @@
                 },
                 {
                     "dealText": "23 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/2c99e7c1-395b-4be5-b1d1-fa5505eeedf7\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/dubaihills.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/2c99e7c1-395b-4be5-b1d1-fa5505eeedf7\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/dubaihills.png",
                     "id": "2c99e7c1-395b-4be5-b1d1-fa5505eeedf7",
                     "image": null,
                     "name": "Dubai Hills Mall",
@@ -68,8 +68,8 @@
                 },
                 {
                     "dealText": "74 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/bc3fb62a-6d18-4f12-b86c-8cfe97f31d4c\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/barsha.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/bc3fb62a-6d18-4f12-b86c-8cfe97f31d4c\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/barsha.png",
                     "id": "bc3fb62a-6d18-4f12-b86c-8cfe97f31d4c",
                     "image": null,
                     "name": "Barsha",
@@ -77,8 +77,8 @@
                 },
                 {
                     "dealText": "25 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/74916ac2-e043-4248-a3c6-95b4611e078b\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/mirdiff.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/74916ac2-e043-4248-a3c6-95b4611e078b\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/mirdiff.png",
                     "id": "74916ac2-e043-4248-a3c6-95b4611e078b",
                     "image": null,
                     "name": "Mirdif",
@@ -86,8 +86,8 @@
                 },
                 {
                     "dealText": "27 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/36800229-4372-4a59-b2d8-b2b790a3f765\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/palm.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/36800229-4372-4a59-b2d8-b2b790a3f765\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/palm.png",
                     "id": "36800229-4372-4a59-b2d8-b2b790a3f765",
                     "image": null,
                     "name": "Palm Jumeirah",
@@ -95,8 +95,8 @@
                 },
                 {
                     "dealText": "41 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/832b1b31-2b12-409b-910c-52857bd30bb5\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/dso.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/832b1b31-2b12-409b-910c-52857bd30bb5\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/dso.png",
                     "id": "832b1b31-2b12-409b-910c-52857bd30bb5",
                     "image": null,
                     "name": "Silicon Oasis",
@@ -104,8 +104,8 @@
                 },
                 {
                     "dealText": "16 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/b1492150-7c0e-4f0d-b0ac-327a8a11ed1d\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/jvc.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/b1492150-7c0e-4f0d-b0ac-327a8a11ed1d\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/jvc.png",
                     "id": "b1492150-7c0e-4f0d-b0ac-327a8a11ed1d",
                     "image": null,
                     "name": "JVC",
@@ -113,8 +113,8 @@
                 },
                 {
                     "dealText": "20 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/2006079c-4fba-4ac5-ba3b-9d0420836273\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/motor.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/2006079c-4fba-4ac5-ba3b-9d0420836273\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/motor.png",
                     "id": "2006079c-4fba-4ac5-ba3b-9d0420836273",
                     "image": null,
                     "name": "Motor City",
@@ -122,8 +122,8 @@
                 },
                 {
                     "dealText": "31 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/c1448210-db23-4c88-9aa5-00d4a009b6d5\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/marina.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/c1448210-db23-4c88-9aa5-00d4a009b6d5\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/marina.png",
                     "id": "c1448210-db23-4c88-9aa5-00d4a009b6d5",
                     "image": null,
                     "name": "Marina",
@@ -131,8 +131,8 @@
                 },
                 {
                     "dealText": "52 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/5dab456b-6e6d-44e6-b563-f7e6a0de8a04\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/jlt.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/5dab456b-6e6d-44e6-b563-f7e6a0de8a04\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/jlt.png",
                     "id": "5dab456b-6e6d-44e6-b563-f7e6a0de8a04",
                     "image": null,
                     "name": "JLT",
@@ -140,8 +140,8 @@
                 },
                 {
                     "dealText": "35 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/04d0fb21-ca5c-49ea-ba09-bcee5719ffaa\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/jbr.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/04d0fb21-ca5c-49ea-ba09-bcee5719ffaa\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/jbr.png",
                     "id": "04d0fb21-ca5c-49ea-ba09-bcee5719ffaa",
                     "image": null,
                     "name": "JBR",
@@ -149,8 +149,8 @@
                 },
                 {
                     "dealText": "11 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/949fc3ce-5fcc-46e7-9f0a-6442ed29a54e\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/yas.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/949fc3ce-5fcc-46e7-9f0a-6442ed29a54e\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/yas.png",
                     "id": "949fc3ce-5fcc-46e7-9f0a-6442ed29a54e",
                     "image": null,
                     "name": "Yas Island",
@@ -158,8 +158,8 @@
                 },
                 {
                     "dealText": "10 deals",
-                    "deeplink": "talabat://?s=/dine-out/hub/057bb163-de05-42af-8278-d6d9bd4cc6ab\u0026source=dine_out_search",
-                    "icon": "https://images.dhmedia.io/image/talabat/DineOut/LocationHubs/en/reem.png",
+                    "deeplink": "sanad://?s=/dine-out/hub/057bb163-de05-42af-8278-d6d9bd4cc6ab\u0026source=dine_out_search",
+                    "icon": "https://images.dhmedia.io/image/sanad/DineOut/LocationHubs/en/reem.png",
                     "id": "057bb163-de05-42af-8278-d6d9bd4cc6ab",
                     "image": null,
                     "name": "Reem Island",
@@ -175,7 +175,7 @@
             "items": [
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Mint, City Walk\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Mint, City Walk\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "c45129b4-1ab6-442f-a7f5-97486c15c5bc",
                     "image": null,
@@ -184,7 +184,7 @@
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=MINT, City Walk\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=MINT, City Walk\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "f3c2427f-7224-4280-9ff0-d229224d3cca",
                     "image": null,
@@ -201,91 +201,91 @@
             "items": [
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Breakfast\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Breakfast\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "e2c5e25d-0414-47db-876e-cd0caf947b35",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/breakfast.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/breakfast.png",
                     "name": "Breakfast",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Desserts\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Desserts\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "7b3b3cdb-c22a-4750-baa2-1d153b3752e8",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/desserts.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/desserts.png",
                     "name": "Desserts",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Coffee\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Coffee\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "c90ce81d-15b0-46fe-8f5e-a9db2ba6968f",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/coffee.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/coffee.png",
                     "name": "Coffee",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Asian\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Asian\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "5fa0a8e0-4a80-456f-8e25-cf7bbb539d0c",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/asian.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/asian.png",
                     "name": "Asian",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Cafe\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Cafe\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "b06e9a4c-6d7f-46f0-87fd-e2cb1fbfd035",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/cafe.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/cafe.png",
                     "name": "Cafe",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=International\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=International\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "92fca5cc-a968-496b-879a-f38a0c9b94ab",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/international.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/international.png",
                     "name": "International",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Sandwiches\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Sandwiches\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "355eeddd-ee75-4a6d-8161-887e9d24cfb0",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sandwiches.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/sandwiches.png",
                     "name": "Sandwiches",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Grills\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Grills\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "3266ddf1-8524-4165-a0de-cde3700f8494",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/grills.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/grills.png",
                     "name": "Grills",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Healthy\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Healthy\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "4909c7ce-0a0c-4958-8f31-ac5d1a7d2dae",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/healthy.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/healthy.png",
                     "name": "Healthy",
                     "searchTerm": null
                 },
                 {
                     "dealText": null,
-                    "deeplink": "talabat://search?query=Arabic\u0026vertical=dineout\u0026source=dine_out_search",
+                    "deeplink": "sanad://search?query=Arabic\u0026vertical=dineout\u0026source=dine_out_search",
                     "icon": null,
                     "id": "756297a8-32d6-4507-a325-a63bfbee4e45",
-                    "image": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/arabic.png",
+                    "image": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/arabic.png",
                     "name": "Arabic",
                     "searchTerm": null
                 }

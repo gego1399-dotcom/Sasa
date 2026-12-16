@@ -1,6 +1,6 @@
 package B1;
 
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public abstract class a {

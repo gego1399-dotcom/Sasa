@@ -59,7 +59,7 @@
             "type": "DeepLink",
             "text": "مركز المساعدة",
             "args": {
-              "link": "talabat://?s=ghc&i=12345",
+              "link": "sanad://?s=ghc&i=12345",
               "tracking_event_name": "helpcentre_link_clicked"
             }
           }

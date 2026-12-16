@@ -1,5 +1,5 @@
 {
-    "base_image_url": "https://images.deliveryhero.io/image/talabat/",
+    "base_image_url": "https://images.deliveryhero.io/image/sanad/",
     "filters": {
         "area": [],
         "collections": [],
@@ -13,13 +13,13 @@
         {
             "apply_overlay": true,
             "category": "Background",
-            "path": "https://prod-mobile-cdn.talabat.com/videos/dineout/home/home_screen_v3.mp4",
+            "path": "https://prod-mobile-cdn.sanad.com/videos/dineout/home/home_screen_v3.mp4",
             "type": "VIDEO"
         },
         {
             "apply_overlay": true,
             "category": "Background",
-            "path": "https://images.dhmedia.io/image/talabat/restaurants/DineOut/flash_sale_december/december_flash_sale.gif",
+            "path": "https://images.dhmedia.io/image/sanad/restaurants/DineOut/flash_sale_december/december_flash_sale.gif",
             "type": "IMAGE"
         }
     ],

@@ -11,7 +11,7 @@ import android.util.TypedValue;
 import android.view.View;
 import android.widget.TextView;
 import com.google.android.material.appbar.MaterialToolbar;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
 import yc.AbstractC5339a;

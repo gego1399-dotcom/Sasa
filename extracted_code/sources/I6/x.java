@@ -6,7 +6,7 @@ import android.content.res.AssetFileDescriptor;
 import android.content.res.Resources;
 import android.net.Uri;
 import android.text.TextUtils;
-import com.talabat.R;
+import com.sanad.R;
 import java.io.InputStream;
 
 /* loaded from: classes3.dex */

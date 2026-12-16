@@ -17,7 +17,7 @@ import a1.AbstractC1115o;
 import androidx.compose.ui.input.pointer.SuspendPointerInputElement;
 import com.google.android.recaptcha.internal.I7;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import f0.C3244l;
 import f0.C3245m;
 import h0.C3497m0;

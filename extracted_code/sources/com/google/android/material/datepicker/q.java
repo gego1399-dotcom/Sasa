@@ -5,7 +5,7 @@ import R1.W;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.recyclerview.widget.G0;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 
 /* loaded from: classes3.dex */

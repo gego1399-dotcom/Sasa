@@ -35,7 +35,7 @@ import android.view.ViewParent;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.sidesheet.SideSheetBehavior;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import e.C3080a;
 import java.lang.ref.WeakReference;
 import java.util.Iterator;

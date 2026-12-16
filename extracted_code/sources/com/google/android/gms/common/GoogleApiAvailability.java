@@ -203,13 +203,13 @@ public class GoogleApiAvailability extends GoogleApiAvailabilityLight {
             c0280u.p(i12);
             c0280u.o(2);
             if (DeviceProperties.isWearableWithoutPlayStore(context)) {
-                c0280u.a(resources.getString(com.talabat.R.string.common_open_on_phone), pendingIntent);
+                c0280u.a(resources.getString(com.sanad.R.string.common_open_on_phone), pendingIntent);
             } else {
                 c0280u.g(pendingIntent);
             }
         } else {
             c0280u.p(R.drawable.stat_sys_warning);
-            c0280u.r(resources.getString(com.talabat.R.string.common_google_play_services_notification_ticker));
+            c0280u.r(resources.getString(com.sanad.R.string.common_google_play_services_notification_ticker));
             c0280u.s(System.currentTimeMillis());
             c0280u.g(pendingIntent);
             c0280u.h(d7);
@@ -222,7 +222,7 @@ public class GoogleApiAvailability extends GoogleApiAvailabilityLight {
             if (str2 == null) {
                 str2 = "com.google.android.gms.availability";
                 NotificationChannel notificationChannel = notificationManager.getNotificationChannel("com.google.android.gms.availability");
-                String string = context.getResources().getString(com.talabat.R.string.common_google_play_services_notification_channel_name);
+                String string = context.getResources().getString(com.sanad.R.string.common_google_play_services_notification_channel_name);
                 if (notificationChannel == null) {
                     notificationManager.createNotificationChannel(new NotificationChannel("com.google.android.gms.availability", string, 4));
                 } else if (!string.contentEquals(notificationChannel.getName())) {

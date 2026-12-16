@@ -1,4 +1,4 @@
-package com.talabat.secure_payment_redirection;
+package com.sanad.secure_payment_redirection;
 
 import Na.Q;
 import V3.C0988s;
@@ -7,7 +7,7 @@ import android.webkit.WebView;
 import android.widget.ProgressBar;
 import com.google.android.material.appbar.MaterialToolbar;
 import com.huawei.hms.flutter.map.constants.Param;
-import com.talabat.R;
+import com.sanad.R;
 import gh.b;
 import gh.c;
 import gh.e;
@@ -21,7 +21,7 @@ import kotlin.text.StringsKt;
 import l.AbstractActivityC4104k;
 import l.AbstractC4094a;
 
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Lcom/talabat/secure_payment_redirection/SecurePaymentRedirectionWebViewActivity;", "Ll/k;", "<init>", "()V", "secure_payment_redirection_release"}, k = 1, mv = {2, 2, 0}, xi = 48)
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Lcom/sanad/secure_payment_redirection/SecurePaymentRedirectionWebViewActivity;", "Ll/k;", "<init>", "()V", "secure_payment_redirection_release"}, k = 1, mv = {2, 2, 0}, xi = 48)
 /* loaded from: classes4.dex */
 public final class SecurePaymentRedirectionWebViewActivity extends AbstractActivityC4104k {
 
@@ -44,7 +44,7 @@ public final class SecurePaymentRedirectionWebViewActivity extends AbstractActiv
         try {
             String host = new URL(str).getHost();
             Intrinsics.c(host, "getHost(...)");
-            z5 = StringsKt.w1(host, "talabat.com", true);
+            z5 = StringsKt.w1(host, "sanad.com", true);
         } catch (Exception unused) {
             z5 = false;
         }

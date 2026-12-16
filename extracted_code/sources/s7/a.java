@@ -13,7 +13,7 @@ import com.checkout.components.interfaces.localisation.ContextExtensionsKt;
 import com.checkout.components.interfaces.model.CardCvvComponentConfig;
 import com.checkout.components.interfaces.uicustomisation.designtoken.DesignTokens;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 import h0.InterfaceC3475b0;
 import java.util.Map;
 import kotlin.Lazy;

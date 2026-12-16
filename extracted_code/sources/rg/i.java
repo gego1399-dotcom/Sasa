@@ -75,7 +75,7 @@ public final class i implements Oh.b, io.flutter.plugin.common.d {
     public final void onAttachedToEngine(FlutterPlugin$FlutterPluginBinding flutterPluginBinding) {
         Intrinsics.d(flutterPluginBinding, "flutterPluginBinding");
         this.f14459b = flutterPluginBinding.f47276a;
-        MethodChannel methodChannel = new MethodChannel(flutterPluginBinding.f47278c, "com.talabat.flutter/device_info_plugin");
+        MethodChannel methodChannel = new MethodChannel(flutterPluginBinding.f47278c, "com.sanad.flutter/device_info_plugin");
         this.f14458a = methodChannel;
         Intrinsics.checkNotNull(methodChannel);
         methodChannel.b(this);

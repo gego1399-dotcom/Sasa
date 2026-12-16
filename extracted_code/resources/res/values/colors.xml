@@ -466,8 +466,8 @@
     <color name="switch_thumb_disabled_material_light">#ffbdbdbd</color>
     <color name="switch_thumb_normal_material_dark">#ffbdbdbd</color>
     <color name="switch_thumb_normal_material_light">#fff1f1f1</color>
-    <color name="talabat_orange">#f55905</color>
-    <color name="talabat_orange_dark">#ff6b1a</color>
+    <color name="sanad_orange">#f55905</color>
+    <color name="sanad_orange_dark">#ff6b1a</color>
     <color name="tooltip_background_dark">#e6616161</color>
     <color name="tooltip_background_light">#e6ffffff</color>
     <color name="transaction_status_grey">#787878</color>

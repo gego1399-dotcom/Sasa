@@ -22,10 +22,10 @@ final class MaterialCalendarGridView extends GridView {
         super(context, attributeSet, 0);
         u.c(null);
         if (l.h0(getContext(), R.attr.windowFullscreen)) {
-            setNextFocusLeftId(com.talabat.R.id.cancel_button);
-            setNextFocusRightId(com.talabat.R.id.confirm_button);
+            setNextFocusLeftId(com.sanad.R.id.cancel_button);
+            setNextFocusRightId(com.sanad.R.id.confirm_button);
         }
-        this.f31263a = l.h0(getContext(), com.talabat.R.attr.nestedScrollable);
+        this.f31263a = l.h0(getContext(), com.sanad.R.attr.nestedScrollable);
         W.l(this, new W1.d(3));
     }
 

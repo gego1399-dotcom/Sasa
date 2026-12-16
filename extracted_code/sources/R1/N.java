@@ -4,7 +4,7 @@ import android.graphics.Rect;
 import android.os.Build;
 import android.view.View;
 import android.view.WindowInsets;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public abstract class N {

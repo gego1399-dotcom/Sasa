@@ -9,7 +9,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeProvider;
-import com.talabat.R;
+import com.sanad.R;
 import java.lang.ref.WeakReference;
 import java.util.Collections;
 import java.util.List;

@@ -51,23 +51,23 @@
                             "how_fees_work": {
                                 "title": "We're changing how our fees work",
                                 "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 3% based on the pre-discount price of your order, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-                                "url": "https://blog.talabat.com/feesfaqs/",
+                                "url": "https://blog.sanad.com/feesfaqs/",
                                 "url_text": "Read about fees",
                                 "got_it_cta": "Got it",
                                 "fees": [
                                     {
                                         "title": "Delivery fee",
                                         "description": "This fee is based on your location, and how far you are from the vendor.",
-                                        "icon": "dsDeliveryBikeTalabat"
+                                        "icon": "dsDeliveryBikeSanad"
                                     },
                                     {
                                         "title": "Service fee",
                                         "description": "This is 3% of the total order before discounts, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-                                        "icon": "dsOnlyOnTalabatSpotIcon"
+                                        "icon": "dsOnlyOnSanadSpotIcon"
                                     }
                                 ]
                             },
-                            "deeplink": "talabat://qcommerce/branches/600398/deliveryFeeTiers"
+                            "deeplink": "sanad://qcommerce/branches/600398/deliveryFeeTiers"
                         },
                         "type": "DeliveryFee",
                         "tpro_quick_subscribe_banner": null,
@@ -91,19 +91,19 @@
                             "how_fees_work": {
                                 "title": "We're changing how our fees work",
                                 "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 3% based on the pre-discount price of your order, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-                                "url": "https://blog.talabat.com/feesfaqs/",
+                                "url": "https://blog.sanad.com/feesfaqs/",
                                 "url_text": "Read about fees",
                                 "got_it_cta": "Got it",
                                 "fees": [
                                     {
                                         "title": "Delivery fee",
                                         "description": "This fee is based on your location, and how far you are from the vendor.",
-                                        "icon": "dsDeliveryBikeTalabat"
+                                        "icon": "dsDeliveryBikeSanad"
                                     },
                                     {
                                         "title": "Service fee",
                                         "description": "This is 3% of the total order before discounts, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-                                        "icon": "dsOnlyOnTalabatSpotIcon"
+                                        "icon": "dsOnlyOnSanadSpotIcon"
                                     }
                                 ]
                             },
@@ -134,7 +134,7 @@
                     }
                 ],
                 "cta": {
-                    "deeplink": "talabat://subscription/quick?eventOrigin=cart&flow=paymentSummaryQc&potentialSavings=5.49"
+                    "deeplink": "sanad://subscription/quick?eventOrigin=cart&flow=paymentSummaryQc&potentialSavings=5.49"
                 },
                 "tracking_info": {
                     "paymentSummaryVariant": "non_pro_savings_variant",
@@ -202,23 +202,23 @@
                             "how_fees_work": {
                                 "title": "We're changing how our fees work",
                                 "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 3% based on the pre-discount price of your order, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-                                "url": "https://blog.talabat.com/feesfaqs/",
+                                "url": "https://blog.sanad.com/feesfaqs/",
                                 "url_text": "Read about fees",
                                 "got_it_cta": "Got it",
                                 "fees": [
                                     {
                                         "title": "Delivery fee",
                                         "description": "This fee is based on your location, and how far you are from the vendor.",
-                                        "icon": "dsDeliveryBikeTalabat"
+                                        "icon": "dsDeliveryBikeSanad"
                                     },
                                     {
                                         "title": "Service fee",
                                         "description": "This is 3% of the total order before discounts, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-                                        "icon": "dsOnlyOnTalabatSpotIcon"
+                                        "icon": "dsOnlyOnSanadSpotIcon"
                                     }
                                 ]
                             },
-                            "deeplink": "talabat://qcommerce/branches/600398/deliveryFeeTiers"
+                            "deeplink": "sanad://qcommerce/branches/600398/deliveryFeeTiers"
                         },
                         "type": "DeliveryFee",
                         "tpro_quick_subscribe_banner": null,
@@ -242,19 +242,19 @@
                             "how_fees_work": {
                                 "title": "We're changing how our fees work",
                                 "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 3% based on the pre-discount price of your order, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-                                "url": "https://blog.talabat.com/feesfaqs/",
+                                "url": "https://blog.sanad.com/feesfaqs/",
                                 "url_text": "Read about fees",
                                 "got_it_cta": "Got it",
                                 "fees": [
                                     {
                                         "title": "Delivery fee",
                                         "description": "This fee is based on your location, and how far you are from the vendor.",
-                                        "icon": "dsDeliveryBikeTalabat"
+                                        "icon": "dsDeliveryBikeSanad"
                                     },
                                     {
                                         "title": "Service fee",
                                         "description": "This is 3% of the total order before discounts, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-                                        "icon": "dsOnlyOnTalabatSpotIcon"
+                                        "icon": "dsOnlyOnSanadSpotIcon"
                                     }
                                 ]
                             },
@@ -285,7 +285,7 @@
                     }
                 ],
                 "cta": {
-                    "deeplink": "talabat://subscription/quick?eventOrigin=cart&flow=paymentSummaryQc&potentialSavings=5.49"
+                    "deeplink": "sanad://subscription/quick?eventOrigin=cart&flow=paymentSummaryQc&potentialSavings=5.49"
                 },
                 "tracking_info": {
                     "paymentSummaryVariant": "pro_savings_variant",
@@ -334,7 +334,7 @@
             "name": "We're changing how our fees work",
             "type": "HowFeesWork",
             "description": "We've split our fees so you have more clarity on order charges.\n\nDelivery Fee: this fee is based on your location, and how far you are from the vendor.\n\nService Fee: we charge a service fee of 3% based on the pre-discount price of your order, and is capped at 3.9 AED with a minimum of 0.9 AED. This fee helps us to continue to provide you with a great experience.",
-            "url": "https://blog.talabat.com/feesfaqs/",
+            "url": "https://blog.sanad.com/feesfaqs/",
             "url_text": "Read about fees"
         },
         {
@@ -356,7 +356,7 @@
             "message_source": "DeliveryFeeCampaign"
         },
         "post_paid_campaign": {
-            "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/menu",
+            "url": "https://bnplpay.sanad.com/api/v1/promotion/countries/4/menu",
             "data": {
                 "shopId": null,
                 "eventOrigin": "grocery_menu",
@@ -376,7 +376,7 @@
             "product_sku": "906098",
             "offer_text": "",
             "product_name": "Nescafe Gold Dark Roast Instant Soluble Coffee Jar, 190g",
-            "product_image_url": "https://talabat.dhmedia.io/image/product-information-management/6926e51858e2d71dfde628f2.png",
+            "product_image_url": "https://sanad.dhmedia.io/image/product-information-management/6926e51858e2d71dfde628f2.png",
             "product_category_ids": [
                 "7e9bb813-f8d0-4d5b-8486-f90199b99355",
                 "bca65be6-0817-4ce2-ad05-bb34afbb8228"
@@ -416,7 +416,7 @@
     "discounts": [],
     "lazy_banners": {
         "top_payment_summary": {
-            "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dynamic-banner/topPaymentSummary",
+            "url": "https://api.sanad.com/pro/v1/bff/ae/banners/dynamic-banner/topPaymentSummary",
             "data": {
                 "source": "NFV_CART",
                 "vendor_id": "600398",
@@ -444,7 +444,7 @@
         },
         "sticky_banner": null,
         "payment_item_banner": {
-            "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dynamic-banner/paymentSummaryItem",
+            "url": "https://api.sanad.com/pro/v1/bff/ae/banners/dynamic-banner/paymentSummaryItem",
             "data": {
                 "source": "NFV_CART",
                 "vendor_id": "600398",
@@ -472,7 +472,7 @@
         },
         "post_paid_sticky_banner": null,
         "post_paid_footer_banner": {
-            "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/cart",
+            "url": "https://bnplpay.sanad.com/api/v1/promotion/countries/4/cart",
             "data": {
                 "shopId": 600398,
                 "eventOrigin": "grocery_cart_checkbox_footer_banner",
@@ -484,7 +484,7 @@
         }
     },
     "post_paid_campaign": {
-        "url": "https://bnplpay.talabat.com/api/v1/promotion/countries/4/cart",
+        "url": "https://bnplpay.sanad.com/api/v1/promotion/countries/4/cart",
         "data": {
             "shopId": 600398,
             "eventOrigin": "grocery_cart_checkbox_footer_banner",
@@ -536,7 +536,7 @@
                 "product_sku": "S00208",
                 "offer_text": "",
                 "product_name": "Sample-Reese's Peanut Butter Cups Chocolate,15g",
-                "product_image_url": "https://talabat.dhmedia.io/image/product-information-management/68a59464f720774c29eaab3e.jpg",
+                "product_image_url": "https://sanad.dhmedia.io/image/product-information-management/68a59464f720774c29eaab3e.jpg",
                 "product_category_ids": [
                     "643d5ba0-2da9-4afa-8151-ea5e280d4a37"
                 ],

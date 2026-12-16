@@ -3,7 +3,7 @@ package H7;
 import G7.d;
 import N8.c;
 import O7.g;
-import com.talabat.R;
+import com.sanad.R;
 import gl.l0;
 import h0.H0;
 import kotlin.Unit;

@@ -4,7 +4,7 @@ import a4.AbstractC1124b;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public class SeekBarPreference extends Preference {

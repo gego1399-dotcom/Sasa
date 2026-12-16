@@ -2,7 +2,7 @@ package androidx.appcompat.widget;
 
 import android.content.Context;
 import android.graphics.drawable.Drawable;
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: androidx.appcompat.widget.l, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

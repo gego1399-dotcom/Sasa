@@ -6,7 +6,7 @@
     "evt": "",
     "isac": false
   },
-  "base_url": "https://images.deliveryhero.io/image/talabat/",
+  "base_url": "https://images.deliveryhero.io/image/sanad/",
   "collections": [
     {
       "bigIcon": "",
@@ -18,7 +18,7 @@
       "id": 2614,
       "isCuisine": false,
       "isSubscribed": false,
-      "largeThumbnail": "https://images.dhmedia.io/image/talabat/ipm/collections/uae/en-US/Green_AE_talabat_pro_deals_EN.png",
+      "largeThumbnail": "https://images.dhmedia.io/image/sanad/ipm/collections/uae/en-US/Green_AE_sanad_pro_deals_EN.png",
       "pageName": "Exclusive Deals",
       "slug": "Exclusive Deals",
       "smallIcon": "pro_exclusive_icon5_63861638616533484765404.png",
@@ -54,7 +54,7 @@
       "id": 581,
       "isCuisine": false,
       "isSubscribed": false,
-      "largeThumbnail": "https://images.dhmedia.io/image/talabat/ipm/collections/uae/en-US/Green_AE_Supersaver50__EN_V3.png",
+      "largeThumbnail": "https://images.dhmedia.io/image/sanad/ipm/collections/uae/en-US/Green_AE_Supersaver50__EN_V3.png",
       "pageName": "Super Saver",
       "slug": "Super Saver",
       "smallIcon": "50off_1_63814043278619106638140432786446252.png",
@@ -90,7 +90,7 @@
       "id": 2078,
       "isCuisine": false,
       "isSubscribed": false,
-      "largeThumbnail": "https://images.dhmedia.io/image/talabat/ipm/collections/uae/en-US/UAE_Best-sellers_EN.png",
+      "largeThumbnail": "https://images.dhmedia.io/image/sanad/ipm/collections/uae/en-US/UAE_Best-sellers_EN.png",
       "pageName": "Best Sellers",
       "slug": "Best Sellers",
       "smallIcon": "Untitled201_6386122851172638612285118015885.png",
@@ -126,7 +126,7 @@
       "id": 2225,
       "isCuisine": false,
       "isSubscribed": false,
-      "largeThumbnail": "https://images.dhmedia.io/image/talabat/ipm/collections/uae/en-US/UAE_Desi-deals_V1_EN.png",
+      "largeThumbnail": "https://images.dhmedia.io/image/sanad/ipm/collections/uae/en-US/UAE_Desi-deals_V1_EN.png",
       "pageName": "Desi Deals",
       "slug": "Desi Deals",
       "smallIcon": "desideals_638669021056396638669021056957864.png",
@@ -162,7 +162,7 @@
       "id": 2322,
       "isCuisine": false,
       "isSubscribed": false,
-      "largeThumbnail": "https://images.dhmedia.io/image/talabat/ipm/collections/uae/en-US/UAE_JustForYou_EN.png",
+      "largeThumbnail": "https://images.dhmedia.io/image/sanad/ipm/collections/uae/en-US/UAE_JustForYou_EN.png",
       "pageName": "Tailored deals",
       "slug": "Up to 40% off",
       "smallIcon": "ICON_2_638524168320082923638524168320409351.png",
@@ -198,7 +198,7 @@
       "id": 2685,
       "isCuisine": false,
       "isSubscribed": false,
-      "largeThumbnail": "https://images.dhmedia.io/image/talabat/ipm/collections/uae/en-US/UAE_Fitness-Challenge_EN.png",
+      "largeThumbnail": "https://images.dhmedia.io/image/sanad/ipm/collections/uae/en-US/UAE_Fitness-Challenge_EN.png",
       "pageName": "Healthy meals",
       "slug": "Healthy x DFC",
       "smallIcon": "Healhtycoice_icon_N_63865638652639229760726.png",
@@ -234,7 +234,7 @@
       "id": 2266,
       "isCuisine": false,
       "isSubscribed": false,
-      "largeThumbnail": "https://images.dhmedia.io/image/talabat/ipm/collections/uae/en-US/UAE_Pickup_EN.png",
+      "largeThumbnail": "https://images.dhmedia.io/image/sanad/ipm/collections/uae/en-US/UAE_Pickup_EN.png",
       "pageName": "Pickup",
       "slug": "Pickup",
       "smallIcon": "pickup_10_638415100363733638415100364198879.png",
@@ -265,7 +265,7 @@
     "cuisines": [
       {
         "id": 351,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/arabic.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/arabic.png",
         "name": "Arabic",
         "slug": "arabic",
         "style": {
@@ -274,7 +274,7 @@
       },
       {
         "id": 1116,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/coffee.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/coffee.png",
         "name": "Coffee",
         "slug": "coffee",
         "style": {
@@ -283,7 +283,7 @@
       },
       {
         "id": 109,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/lebanese.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/lebanese.png",
         "name": "Lebanese",
         "slug": "lebanese",
         "style": {
@@ -292,7 +292,7 @@
       },
       {
         "id": 104,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/indian.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/indian.png",
         "name": "Indian",
         "slug": "indian",
         "style": {
@@ -301,7 +301,7 @@
       },
       {
         "id": 102,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/healthy.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/healthy.png",
         "name": "Healthy",
         "slug": "healthy",
         "style": {
@@ -310,7 +310,7 @@
       },
       {
         "id": 91,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/breakfast.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/breakfast.png",
         "name": "Breakfast",
         "slug": "breakfast",
         "style": {
@@ -319,7 +319,7 @@
       },
       {
         "id": 93,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/burgers.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/burgers.png",
         "name": "Burgers",
         "slug": "burgers",
         "style": {
@@ -328,7 +328,7 @@
       },
       {
         "id": 1158,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/filipino.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/filipino.png",
         "name": "Filipino",
         "slug": "filipino",
         "style": {
@@ -337,7 +337,7 @@
       },
       {
         "id": 1096,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/shawarma.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/shawarma.png",
         "name": "Shawarma",
         "slug": "shawarma",
         "style": {
@@ -346,7 +346,7 @@
       },
       {
         "id": 763,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fried-chicken.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/fried-chicken.png",
         "name": "Fried Chicken",
         "slug": "fried-chicken",
         "style": {
@@ -355,12 +355,12 @@
       },
       {
         "id": -1,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/all_cuisine.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/all_cuisine.png",
         "name": "View all",
         "nestedCuisines": [
           {
             "id": 1160,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/acai.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/acai.png",
             "name": "Acai",
             "slug": "acai",
             "style": {
@@ -369,7 +369,7 @@
           },
           {
             "id": 1151,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/afghani.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/afghani.png",
             "name": "Afghani",
             "slug": "afghani",
             "style": {
@@ -378,7 +378,7 @@
           },
           {
             "id": 1117,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/african.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/african.png",
             "name": "African",
             "slug": "african",
             "style": {
@@ -387,7 +387,7 @@
           },
           {
             "id": 89,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/american.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/american.png",
             "name": "American",
             "slug": "american",
             "style": {
@@ -396,7 +396,7 @@
           },
           {
             "id": 351,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/arabic.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/arabic.png",
             "name": "Arabic",
             "slug": "arabic",
             "style": {
@@ -405,7 +405,7 @@
           },
           {
             "id": 1089,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/arabic-sweets.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/arabic-sweets.png",
             "name": "Arabic sweets",
             "slug": "arabic-sweets",
             "style": {
@@ -414,7 +414,7 @@
           },
           {
             "id": 385,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/asian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/asian.png",
             "name": "Asian",
             "slug": "asian",
             "style": {
@@ -423,7 +423,7 @@
           },
           {
             "id": 2027,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/azerbaijani.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/azerbaijani.png",
             "name": "Azerbaijani",
             "slug": "azerbaijani",
             "style": {
@@ -432,7 +432,7 @@
           },
           {
             "id": 1108,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bagel.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/bagel.png",
             "name": "Bagel",
             "slug": "bagel",
             "style": {
@@ -441,7 +441,7 @@
           },
           {
             "id": 1138,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bahraini.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/bahraini.png",
             "name": "Bahraini",
             "slug": "bahraini",
             "style": {
@@ -450,7 +450,7 @@
           },
           {
             "id": 1132,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/baked-potatoes.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/baked-potatoes.png",
             "name": "Baked potatoes",
             "slug": "baked-potatoes",
             "style": {
@@ -459,7 +459,7 @@
           },
           {
             "id": 2024,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bakery.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/bakery.png",
             "name": "Bakery",
             "slug": "bakery",
             "style": {
@@ -468,7 +468,7 @@
           },
           {
             "id": 2047,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/balkan.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/balkan.png",
             "name": "Balkan",
             "slug": "balkan",
             "style": {
@@ -477,7 +477,7 @@
           },
           {
             "id": 1125,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bbq.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/bbq.png",
             "name": "BBQ",
             "slug": "bbq",
             "style": {
@@ -486,7 +486,7 @@
           },
           {
             "id": 480,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/beverages.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/beverages.png",
             "name": "Beverages",
             "slug": "beverages",
             "style": {
@@ -495,7 +495,7 @@
           },
           {
             "id": 1166,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/biryani.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/biryani.png",
             "name": "Biryani",
             "slug": "biryani",
             "style": {
@@ -504,7 +504,7 @@
           },
           {
             "id": 766,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bowls.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/bowls.png",
             "name": "Bowls",
             "slug": "bowls",
             "style": {
@@ -513,7 +513,7 @@
           },
           {
             "id": 1121,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/brazilian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/brazilian.png",
             "name": "Brazilian",
             "slug": "brazilian",
             "style": {
@@ -522,7 +522,7 @@
           },
           {
             "id": 91,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/breakfast.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/breakfast.png",
             "name": "Breakfast",
             "slug": "breakfast",
             "style": {
@@ -531,7 +531,7 @@
           },
           {
             "id": 1152,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/british.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/british.png",
             "name": "British",
             "slug": "british",
             "style": {
@@ -540,7 +540,7 @@
           },
           {
             "id": 1094,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/bubble-tea.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/bubble-tea.png",
             "name": "Bubble tea",
             "slug": "bubble-tea",
             "style": {
@@ -549,7 +549,7 @@
           },
           {
             "id": 93,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/burgers.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/burgers.png",
             "name": "Burgers",
             "slug": "burgers",
             "style": {
@@ -558,7 +558,7 @@
           },
           {
             "id": 1142,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/burrito.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/burrito.png",
             "name": "Burrito",
             "slug": "burrito",
             "style": {
@@ -567,7 +567,7 @@
           },
           {
             "id": 94,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/cafe.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/cafe.png",
             "name": "Cafe",
             "slug": "cafe",
             "style": {
@@ -576,7 +576,7 @@
           },
           {
             "id": 1122,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/cafeteria.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/cafeteria.png",
             "name": "Cafeteria",
             "slug": "cafeteria",
             "style": {
@@ -585,7 +585,7 @@
           },
           {
             "id": 1106,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/cakes.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/cakes.png",
             "name": "Cakes",
             "slug": "cakes",
             "style": {
@@ -594,7 +594,7 @@
           },
           {
             "id": 1937,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/candy.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/candy.png",
             "name": "Candy",
             "slug": "candy",
             "style": {
@@ -603,7 +603,7 @@
           },
           {
             "id": 1097,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/chicken.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/chicken.png",
             "name": "Chicken",
             "slug": "chicken",
             "style": {
@@ -612,7 +612,7 @@
           },
           {
             "id": 95,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/chinese.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/chinese.png",
             "name": "Chinese",
             "slug": "chinese",
             "style": {
@@ -621,7 +621,7 @@
           },
           {
             "id": 559,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/chocolate.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/chocolate.png",
             "name": "Chocolate ",
             "slug": "chocolate",
             "style": {
@@ -630,7 +630,7 @@
           },
           {
             "id": 1174,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/churros.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/churros.png",
             "name": "Churros",
             "slug": "churros",
             "style": {
@@ -639,7 +639,7 @@
           },
           {
             "id": 1116,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/coffee.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/coffee.png",
             "name": "Coffee",
             "slug": "coffee",
             "style": {
@@ -648,7 +648,7 @@
           },
           {
             "id": 1145,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/continental.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/continental.png",
             "name": "Continental",
             "slug": "continental",
             "style": {
@@ -657,7 +657,7 @@
           },
           {
             "id": 1157,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/crepes.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/crepes.png",
             "name": "Crepes",
             "slug": "crepes",
             "style": {
@@ -666,7 +666,7 @@
           },
           {
             "id": 1141,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/curry.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/curry.png",
             "name": "Curry",
             "slug": "curry",
             "style": {
@@ -675,7 +675,7 @@
           },
           {
             "id": 97,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/desserts.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/desserts.png",
             "name": "Desserts",
             "slug": "desserts",
             "style": {
@@ -684,7 +684,7 @@
           },
           {
             "id": 1103,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/dim-sum.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/dim-sum.png",
             "name": "Dim sum",
             "slug": "dim-sum",
             "style": {
@@ -693,7 +693,7 @@
           },
           {
             "id": 1131,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/doner.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/doner.png",
             "name": "Doner",
             "slug": "doner",
             "style": {
@@ -702,7 +702,7 @@
           },
           {
             "id": 1119,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/donuts.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/donuts.png",
             "name": "Donuts",
             "slug": "donuts",
             "style": {
@@ -711,7 +711,7 @@
           },
           {
             "id": 1159,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/dumplings.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/dumplings.png",
             "name": "Dumplings",
             "slug": "dumplings",
             "style": {
@@ -720,7 +720,7 @@
           },
           {
             "id": 161,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/egyptian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/egyptian.png",
             "name": "Egyptian",
             "slug": "egyptian",
             "style": {
@@ -729,7 +729,7 @@
           },
           {
             "id": 260,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/emirati.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/emirati.png",
             "name": "Emirati",
             "slug": "emirati",
             "style": {
@@ -738,7 +738,7 @@
           },
           {
             "id": 1114,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/european.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/european.png",
             "name": "European",
             "slug": "european",
             "style": {
@@ -747,7 +747,7 @@
           },
           {
             "id": 1154,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/falafel.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/falafel.png",
             "name": "Falafel",
             "slug": "falafel",
             "style": {
@@ -756,7 +756,7 @@
           },
           {
             "id": 99,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fast-food.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/fast-food.png",
             "name": "Fast Food",
             "slug": "fast-food",
             "style": {
@@ -765,7 +765,7 @@
           },
           {
             "id": 1158,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/filipino.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/filipino.png",
             "name": "Filipino",
             "slug": "filipino",
             "style": {
@@ -774,7 +774,7 @@
           },
           {
             "id": 1129,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fish-chips.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/fish-chips.png",
             "name": "Fish & chips",
             "slug": "fish-chips",
             "style": {
@@ -783,7 +783,7 @@
           },
           {
             "id": 1961,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fishseafood.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/fishseafood.png",
             "name": "Fish/Seafood",
             "slug": "fishseafood",
             "style": {
@@ -792,7 +792,7 @@
           },
           {
             "id": 1100,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/foul.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/foul.png",
             "name": "Foul",
             "slug": "foul",
             "style": {
@@ -801,7 +801,7 @@
           },
           {
             "id": 1170,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/french.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/french.png",
             "name": "French",
             "slug": "french",
             "style": {
@@ -810,7 +810,7 @@
           },
           {
             "id": 763,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fried-chicken.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/fried-chicken.png",
             "name": "Fried Chicken",
             "slug": "fried-chicken",
             "style": {
@@ -819,7 +819,7 @@
           },
           {
             "id": 201,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/frozen-yogurt.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/frozen-yogurt.png",
             "name": "Frozen Yogurt",
             "slug": "frozen-yogurt",
             "style": {
@@ -828,7 +828,7 @@
           },
           {
             "id": 1140,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fruits.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/fruits.png",
             "name": "Fruits",
             "slug": "fruits",
             "style": {
@@ -837,7 +837,7 @@
           },
           {
             "id": 1111,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/gelato.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/gelato.png",
             "name": "Gelato",
             "slug": "gelato",
             "style": {
@@ -846,7 +846,7 @@
           },
           {
             "id": 1970,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/georgian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/georgian.png",
             "name": "Georgian",
             "slug": "georgian",
             "style": {
@@ -855,7 +855,7 @@
           },
           {
             "id": 1101,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/german.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/german.png",
             "name": "German",
             "slug": "german",
             "style": {
@@ -864,7 +864,7 @@
           },
           {
             "id": 1168,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/gluten-free.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/gluten-free.png",
             "name": "Gluten free",
             "slug": "gluten-free",
             "style": {
@@ -873,7 +873,7 @@
           },
           {
             "id": 1133,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/greek.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/greek.png",
             "name": "Greek",
             "slug": "greek",
             "style": {
@@ -882,7 +882,7 @@
           },
           {
             "id": 101,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/grills.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/grills.png",
             "name": "Grills",
             "slug": "grills",
             "style": {
@@ -891,7 +891,7 @@
           },
           {
             "id": 102,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/healthy.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/healthy.png",
             "name": "Healthy",
             "slug": "healthy",
             "style": {
@@ -900,7 +900,7 @@
           },
           {
             "id": 764,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/hot-dogs.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/hot-dogs.png",
             "name": "Hot Dogs",
             "slug": "hot-dogs",
             "style": {
@@ -909,7 +909,7 @@
           },
           {
             "id": 1176,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/ice-cream.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/ice-cream.png",
             "name": "Ice cream",
             "slug": "ice-cream",
             "style": {
@@ -918,7 +918,7 @@
           },
           {
             "id": 104,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/indian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/indian.png",
             "name": "Indian",
             "slug": "indian",
             "style": {
@@ -927,7 +927,7 @@
           },
           {
             "id": 1986,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/indo-chinese.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/indo-chinese.png",
             "name": "Indo chinese",
             "slug": "indo-chinese",
             "style": {
@@ -936,7 +936,7 @@
           },
           {
             "id": 240,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/indonesian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/indonesian.png",
             "name": "Indonesian",
             "slug": "indonesian",
             "style": {
@@ -945,7 +945,7 @@
           },
           {
             "id": 280,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/international.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/international.png",
             "name": "International",
             "slug": "international",
             "style": {
@@ -954,7 +954,7 @@
           },
           {
             "id": 105,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/iranian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/iranian.png",
             "name": "Iranian",
             "slug": "iranian",
             "style": {
@@ -963,7 +963,7 @@
           },
           {
             "id": 1090,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/iraqi.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/iraqi.png",
             "name": "Iraqi",
             "slug": "iraqi",
             "style": {
@@ -972,7 +972,7 @@
           },
           {
             "id": 106,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/italian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/italian.png",
             "name": "Italian",
             "slug": "italian",
             "style": {
@@ -981,7 +981,7 @@
           },
           {
             "id": 1120,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/jamaican.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/jamaican.png",
             "name": "Jamaican",
             "slug": "jamaican",
             "style": {
@@ -990,7 +990,7 @@
           },
           {
             "id": 107,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/japanese.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/japanese.png",
             "name": "Japanese",
             "slug": "japanese",
             "style": {
@@ -999,7 +999,7 @@
           },
           {
             "id": 1098,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/jordanian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/jordanian.png",
             "name": "Jordanian",
             "slug": "jordanian",
             "style": {
@@ -1008,7 +1008,7 @@
           },
           {
             "id": 1095,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/juices.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/juices.png",
             "name": "Juices",
             "slug": "juices",
             "style": {
@@ -1017,7 +1017,7 @@
           },
           {
             "id": 1161,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/kebab.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/kebab.png",
             "name": "Kebab",
             "slug": "kebab",
             "style": {
@@ -1026,7 +1026,7 @@
           },
           {
             "id": 1985,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/kerala.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/kerala.png",
             "name": "Kerala",
             "slug": "kerala",
             "style": {
@@ -1035,7 +1035,7 @@
           },
           {
             "id": 1110,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/keto.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/keto.png",
             "name": "Keto",
             "slug": "keto",
             "style": {
@@ -1044,7 +1044,7 @@
           },
           {
             "id": 1150,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/korean.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/korean.png",
             "name": "Korean",
             "slug": "korean",
             "style": {
@@ -1053,7 +1053,7 @@
           },
           {
             "id": 1105,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/koshary.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/koshary.png",
             "name": "Koshary",
             "slug": "koshary",
             "style": {
@@ -1062,7 +1062,7 @@
           },
           {
             "id": 1944,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/kurdish.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/kurdish.png",
             "name": "Kurdish",
             "slug": "kurdish",
             "style": {
@@ -1071,7 +1071,7 @@
           },
           {
             "id": 1115,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/kuwaiti.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/kuwaiti.png",
             "name": "Kuwaiti",
             "slug": "kuwaiti",
             "style": {
@@ -1080,7 +1080,7 @@
           },
           {
             "id": 1172,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/latin-american.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/latin-american.png",
             "name": "Latin american",
             "slug": "latin-american",
             "style": {
@@ -1089,7 +1089,7 @@
           },
           {
             "id": 109,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/lebanese.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/lebanese.png",
             "name": "Lebanese",
             "slug": "lebanese",
             "style": {
@@ -1098,7 +1098,7 @@
           },
           {
             "id": 1934,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/machbouss.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/machbouss.png",
             "name": "Machbouss",
             "slug": "machbouss",
             "style": {
@@ -1107,7 +1107,7 @@
           },
           {
             "id": 1285,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/malaysian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/malaysian.png",
             "name": "Malaysian",
             "slug": "malaysian",
             "style": {
@@ -1116,7 +1116,7 @@
           },
           {
             "id": 1143,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/manaqeesh.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/manaqeesh.png",
             "name": "Manaqeesh",
             "slug": "manaqeesh",
             "style": {
@@ -1125,7 +1125,7 @@
           },
           {
             "id": 211,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mandi.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/mandi.png",
             "name": "Mandi",
             "slug": "mandi",
             "style": {
@@ -1134,7 +1134,7 @@
           },
           {
             "id": 2046,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/matcha.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/matcha.png",
             "name": "Matcha",
             "slug": "matcha",
             "style": {
@@ -1143,7 +1143,7 @@
           },
           {
             "id": 1104,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mediterranean.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/mediterranean.png",
             "name": "Mediterranean",
             "slug": "mediterranean",
             "style": {
@@ -1152,7 +1152,7 @@
           },
           {
             "id": 110,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mexican.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/mexican.png",
             "name": "Mexican",
             "slug": "mexican",
             "style": {
@@ -1161,7 +1161,7 @@
           },
           {
             "id": 1109,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mezze.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/mezze.png",
             "name": "Mezze",
             "slug": "mezze",
             "style": {
@@ -1170,7 +1170,7 @@
           },
           {
             "id": 1134,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/middle-eastern.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/middle-eastern.png",
             "name": "Middle eastern",
             "slug": "middle-eastern",
             "style": {
@@ -1179,7 +1179,7 @@
           },
           {
             "id": 1146,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/milkshakes.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/milkshakes.png",
             "name": "Milkshakes",
             "slug": "milkshakes",
             "style": {
@@ -1188,7 +1188,7 @@
           },
           {
             "id": 1162,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/mongolian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/mongolian.png",
             "name": "Mongolian",
             "slug": "mongolian",
             "style": {
@@ -1197,7 +1197,7 @@
           },
           {
             "id": 1155,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/moroccan.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/moroccan.png",
             "name": "Moroccan",
             "slug": "moroccan",
             "style": {
@@ -1206,7 +1206,7 @@
           },
           {
             "id": 1113,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/nepalese.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/nepalese.png",
             "name": "Nepalese",
             "slug": "nepalese",
             "style": {
@@ -1215,7 +1215,7 @@
           },
           {
             "id": 1092,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/noodles.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/noodles.png",
             "name": "Noodles",
             "slug": "noodles",
             "style": {
@@ -1224,7 +1224,7 @@
           },
           {
             "id": 1169,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/north-indian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/north-indian.png",
             "name": "North indian",
             "slug": "north-indian",
             "style": {
@@ -1233,7 +1233,7 @@
           },
           {
             "id": 1942,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/nuts.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/nuts.png",
             "name": "Nuts",
             "slug": "nuts",
             "style": {
@@ -1242,7 +1242,7 @@
           },
           {
             "id": 1128,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/organic.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/organic.png",
             "name": "Organic",
             "slug": "organic",
             "style": {
@@ -1251,7 +1251,7 @@
           },
           {
             "id": 126,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pakistani.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/pakistani.png",
             "name": "Pakistani",
             "slug": "pakistani",
             "style": {
@@ -1260,7 +1260,7 @@
           },
           {
             "id": 1171,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/palestinian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/palestinian.png",
             "name": "Palestinian",
             "slug": "palestinian",
             "style": {
@@ -1269,7 +1269,7 @@
           },
           {
             "id": 1175,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pancakes.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/pancakes.png",
             "name": "Pancakes",
             "slug": "pancakes",
             "style": {
@@ -1278,7 +1278,7 @@
           },
           {
             "id": 754,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pasta.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/pasta.png",
             "name": "Pasta",
             "slug": "pasta",
             "style": {
@@ -1287,7 +1287,7 @@
           },
           {
             "id": 1118,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pastries.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/pastries.png",
             "name": "Pastries",
             "slug": "pastries",
             "style": {
@@ -1296,7 +1296,7 @@
           },
           {
             "id": 1173,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/peruvian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/peruvian.png",
             "name": "Peruvian",
             "slug": "peruvian",
             "style": {
@@ -1305,7 +1305,7 @@
           },
           {
             "id": 1149,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pies.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/pies.png",
             "name": "Pies",
             "slug": "pies",
             "style": {
@@ -1314,7 +1314,7 @@
           },
           {
             "id": 112,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pizza.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/pizza.png",
             "name": "Pizza",
             "slug": "pizza",
             "style": {
@@ -1323,7 +1323,7 @@
           },
           {
             "id": 1148,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/poke.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/poke.png",
             "name": "Poke",
             "slug": "poke",
             "style": {
@@ -1332,7 +1332,7 @@
           },
           {
             "id": 1984,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/popcorn.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/popcorn.png",
             "name": "Popcorn",
             "slug": "popcorn",
             "style": {
@@ -1341,7 +1341,7 @@
           },
           {
             "id": 1137,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/portuguese.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/portuguese.png",
             "name": "Portuguese",
             "slug": "portuguese",
             "style": {
@@ -1350,7 +1350,7 @@
           },
           {
             "id": 1091,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/ramen.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/ramen.png",
             "name": "Ramen",
             "slug": "ramen",
             "style": {
@@ -1359,7 +1359,7 @@
           },
           {
             "id": 1164,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/russian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/russian.png",
             "name": "Russian",
             "slug": "russian",
             "style": {
@@ -1368,7 +1368,7 @@
           },
           {
             "id": 1147,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/saj.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/saj.png",
             "name": "Saj",
             "slug": "saj",
             "style": {
@@ -1377,7 +1377,7 @@
           },
           {
             "id": 1144,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/salad.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/salad.png",
             "name": "Salad",
             "slug": "salad",
             "style": {
@@ -1386,7 +1386,7 @@
           },
           {
             "id": 115,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sandwiches.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/sandwiches.png",
             "name": "Sandwiches",
             "slug": "sandwiches",
             "style": {
@@ -1395,7 +1395,7 @@
           },
           {
             "id": 1112,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/saudi.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/saudi.png",
             "name": "Saudi",
             "slug": "saudi",
             "style": {
@@ -1404,7 +1404,7 @@
           },
           {
             "id": 116,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/seafood.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/seafood.png",
             "name": "Seafood",
             "slug": "seafood",
             "style": {
@@ -1413,7 +1413,7 @@
           },
           {
             "id": 1096,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/shawarma.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/shawarma.png",
             "name": "Shawarma",
             "slug": "shawarma",
             "style": {
@@ -1422,7 +1422,7 @@
           },
           {
             "id": 1156,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/singaporean.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/singaporean.png",
             "name": "Singaporean",
             "slug": "singaporean",
             "style": {
@@ -1431,7 +1431,7 @@
           },
           {
             "id": 765,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sliders.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/sliders.png",
             "name": "Sliders",
             "slug": "sliders",
             "style": {
@@ -1440,7 +1440,7 @@
           },
           {
             "id": 761,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/smoothies.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/smoothies.png",
             "name": "Smoothies",
             "slug": "smoothies",
             "style": {
@@ -1449,7 +1449,7 @@
           },
           {
             "id": 569,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/snacks.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/snacks.png",
             "name": "Snacks ",
             "slug": "snacks",
             "style": {
@@ -1458,7 +1458,7 @@
           },
           {
             "id": 1099,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/soup.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/soup.png",
             "name": "Soup",
             "slug": "soup",
             "style": {
@@ -1467,7 +1467,7 @@
           },
           {
             "id": 1130,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/south-indian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/south-indian.png",
             "name": "South indian",
             "slug": "south-indian",
             "style": {
@@ -1476,7 +1476,7 @@
           },
           {
             "id": 1136,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/spanish.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/spanish.png",
             "name": "Spanish",
             "slug": "spanish",
             "style": {
@@ -1485,7 +1485,7 @@
           },
           {
             "id": 1153,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/steaks.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/steaks.png",
             "name": "Steaks",
             "slug": "steaks",
             "style": {
@@ -1494,7 +1494,7 @@
           },
           {
             "id": 1167,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/street-food.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/street-food.png",
             "name": "Street food",
             "slug": "street-food",
             "style": {
@@ -1503,7 +1503,7 @@
           },
           {
             "id": 1938,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sudanese.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/sudanese.png",
             "name": "Sudanese",
             "slug": "sudanese",
             "style": {
@@ -1512,7 +1512,7 @@
           },
           {
             "id": 1163,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sushi.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/sushi.png",
             "name": "Sushi",
             "slug": "sushi",
             "style": {
@@ -1521,7 +1521,7 @@
           },
           {
             "id": 1935,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/swedish.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/swedish.png",
             "name": "Swedish",
             "slug": "swedish",
             "style": {
@@ -1530,7 +1530,7 @@
           },
           {
             "id": 1123,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/syrian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/syrian.png",
             "name": "Syrian",
             "slug": "syrian",
             "style": {
@@ -1539,7 +1539,7 @@
           },
           {
             "id": 1093,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/tacos.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/tacos.png",
             "name": "Tacos",
             "slug": "tacos",
             "style": {
@@ -1548,7 +1548,7 @@
           },
           {
             "id": 1165,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/tea.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/tea.png",
             "name": "Tea",
             "slug": "tea",
             "style": {
@@ -1557,7 +1557,7 @@
           },
           {
             "id": 117,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/thai.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/thai.png",
             "name": "Thai",
             "slug": "thai",
             "style": {
@@ -1566,7 +1566,7 @@
           },
           {
             "id": 1124,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/tunisian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/tunisian.png",
             "name": "Tunisian",
             "slug": "tunisian",
             "style": {
@@ -1575,7 +1575,7 @@
           },
           {
             "id": 118,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/turkish.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/turkish.png",
             "name": "Turkish",
             "slug": "turkish",
             "style": {
@@ -1584,7 +1584,7 @@
           },
           {
             "id": 2028,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/ukrainian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/ukrainian.png",
             "name": "Ukrainian",
             "slug": "ukrainian",
             "style": {
@@ -1593,7 +1593,7 @@
           },
           {
             "id": 1943,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/uzbek.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/uzbek.png",
             "name": "Uzbek",
             "slug": "uzbek",
             "style": {
@@ -1602,7 +1602,7 @@
           },
           {
             "id": 2013,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/veg-only.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/veg-only.png",
             "name": "Veg only",
             "slug": "veg-only",
             "style": {
@@ -1611,7 +1611,7 @@
           },
           {
             "id": 1126,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/vegan.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/vegan.png",
             "name": "Vegan",
             "slug": "vegan",
             "style": {
@@ -1620,7 +1620,7 @@
           },
           {
             "id": 171,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/vegetarian.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/vegetarian.png",
             "name": "Vegetarian",
             "slug": "vegetarian",
             "style": {
@@ -1629,7 +1629,7 @@
           },
           {
             "id": 1018,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/vietnamese.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/vietnamese.png",
             "name": "Vietnamese",
             "slug": "vietnamese",
             "style": {
@@ -1638,7 +1638,7 @@
           },
           {
             "id": 1107,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/waffles.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/waffles.png",
             "name": "Waffles",
             "slug": "waffles",
             "style": {
@@ -1647,7 +1647,7 @@
           },
           {
             "id": 762,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/wings.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/wings.png",
             "name": "Wings",
             "slug": "wings",
             "style": {
@@ -1656,7 +1656,7 @@
           },
           {
             "id": 772,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/wraps.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/wraps.png",
             "name": "Wraps",
             "slug": "wraps",
             "style": {
@@ -1665,7 +1665,7 @@
           },
           {
             "id": 1135,
-            "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/yemeni.png",
+            "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/yemeni.png",
             "name": "Yemeni",
             "slug": "yemeni",
             "style": {
@@ -1815,7 +1815,7 @@
     "vendor_count": null
   },
   "has_more": true,
-  "imageBaseUrl": "https://images.deliveryhero.io/image/talabat/",
+  "imageBaseUrl": "https://images.deliveryhero.io/image/sanad/",
   "ipm_component": {
     "content": [
       {
@@ -1825,7 +1825,7 @@
           "tracking": {
             "on_click_events": [
               {
-                "action": "talabat://?s=rewards/dashboard",
+                "action": "sanad://?s=rewards/dashboard",
                 "attributes": {
                   "bannerId": "UAE_Rewards_FB_MAY25",
                   "bannerName": "rewards_benefits_page",
@@ -1855,8 +1855,8 @@
         "properties": {
           "background_color": "@neutralWhite",
           "background_image_aspect_ratio": 5.72,
-          "background_image_url": "https://images.deliveryhero.io/image/talabat/ipm/vendorlist-primary/en-US/516d1db7-d73c-4215-8975-f721d9d7ec9d.png",
-          "deep_link": "talabat://?s=rewards/dashboard"
+          "background_image_url": "https://images.deliveryhero.io/image/sanad/ipm/vendorlist-primary/en-US/516d1db7-d73c-4215-8975-f721d9d7ec9d.png",
+          "deep_link": "sanad://?s=rewards/dashboard"
         },
         "template_id": "ipm-adcb-banner-vl",
         "type": "loyaltyRewards"
@@ -1983,7 +1983,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -2103,7 +2103,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -2226,7 +2226,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": false,
@@ -2361,7 +2361,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": true,
@@ -2499,7 +2499,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": true,
@@ -2633,7 +2633,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": true,
@@ -2758,17 +2758,17 @@
             2904,
             952
           ],
-          "gtl": "BK_TALABAT_BANNER_63_637678332888717414.jpg",
+          "gtl": "BK_SANAD_BANNER_63_637678332888717414.jpg",
           "id": 620116,
           "ida": false,
           "images": {
-            "heroBanner": "BK_TALABAT_BANNER_63_637678332888717414.jpg",
+            "heroBanner": "BK_SANAD_BANNER_63_637678332888717414.jpg",
             "logo": "2021-burger-king-new_637824133667426299.jpg"
           },
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": true,
           "is_tpro": true,
@@ -2788,7 +2788,7 @@
           "mna": 20,
           "na": "Burger King, Business Bay",
           "offerTag": "AED 90 off select items",
-          "only_on_talabat": true,
+          "only_on_sanad": true,
           "otxt": null,
           "pickupDistance": "100km",
           "pickupTime": "10 min",
@@ -2903,7 +2903,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -3036,7 +3036,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": true,
@@ -3169,7 +3169,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -3291,17 +3291,17 @@
             100003,
             569
           ],
-          "gtl": "Talabat_1_1638956725459744600.jpg",
+          "gtl": "Sanad_1_1638956725459744600.jpg",
           "id": 25817,
           "ida": false,
           "images": {
-            "heroBanner": "Talabat_1_1638956725459744600.jpg",
+            "heroBanner": "Sanad_1_1638956725459744600.jpg",
             "logo": "logooo638961193437611435.jpg"
           },
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": true,
@@ -3435,7 +3435,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -3570,7 +3570,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -3694,17 +3694,17 @@
             2904,
             954
           ],
-          "gtl": "Talabat_Banner_2638821969783808142.jpg",
+          "gtl": "Sanad_Banner_2638821969783808142.jpg",
           "id": 11698,
           "ida": false,
           "images": {
-            "heroBanner": "Talabat_Banner_2638821969783808142.jpg",
+            "heroBanner": "Sanad_Banner_2638821969783808142.jpg",
             "logo": "Jollibee_Logo637934943289466083.jpg"
           },
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -3851,7 +3851,7 @@
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -3985,7 +3985,7 @@
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": true,
           "is_tpro": true,
@@ -4037,7 +4037,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -4124,18 +4124,18 @@
             100003,
             2904
           ],
-          "gtl": "Zaroob_New_Hero__Talabat_638977774117145846.jpg",
+          "gtl": "Zaroob_New_Hero__Sanad_638977774117145846.jpg",
           "id": 1979,
           "ida": false,
           "images": {
-            "heroBanner": "Zaroob_New_Hero__Talabat_638977774117145846.jpg",
+            "heroBanner": "Zaroob_New_Hero__Sanad_638977774117145846.jpg",
             "logo": "logo637866495208133607.jpg"
           },
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": true,
@@ -4283,7 +4283,7 @@
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": true,
@@ -4424,7 +4424,7 @@
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -4559,7 +4559,7 @@
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": true,
@@ -4681,7 +4681,7 @@
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": false,
@@ -4827,7 +4827,7 @@
           "isEnrolledInStampCard": true,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": true,
@@ -4848,7 +4848,7 @@
           "mna": 20,
           "na": "Mama'esh Al Bad'a",
           "offerTag": "AED 10 off select items",
-          "only_on_talabat": true,
+          "only_on_sanad": true,
           "otxt": null,
           "pickupDistance": "100km",
           "pickupTime": "10 min",
@@ -4881,7 +4881,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -4998,7 +4998,7 @@
           "isEnrolledInStampCard": true,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_fast_delivery": true,
           "is_pickup": true,
@@ -5051,7 +5051,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -5147,7 +5147,7 @@
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "isVegOnly": false,
           "is_pickup": false,
           "is_tpro": false,
@@ -5285,7 +5285,7 @@
           "isEnrolledInStampCard": true,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": true,
           "is_tpro": true,
@@ -5329,7 +5329,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -5439,7 +5439,7 @@
           "isEnrolledInStampCard": false,
           "isFavorite": false,
           "isSnap": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "isVegOnly": false,
           "is_pickup": true,
           "is_tpro": true,
@@ -5459,7 +5459,7 @@
           "mna": 20,
           "na": "Caesars Restaurant",
           "offerTag": "50% off select items",
-          "only_on_talabat": true,
+          "only_on_sanad": true,
           "otxt": null,
           "pickupDistance": "100km",
           "pickupTime": "14 min",
@@ -5614,7 +5614,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -5748,13 +5748,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "talabat_8_1_1638971658490778809.jpg",
+          "gtl": "sanad_8_1_1638971658490778809.jpg",
           "id": 1863,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -5853,7 +5853,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_fast_delivery": true,
           "is_tstar": true,
           "isds": false,
@@ -5949,7 +5949,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -6049,7 +6049,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -6145,7 +6145,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -6189,7 +6189,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -6277,7 +6277,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -6320,7 +6320,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -6417,7 +6417,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -6524,7 +6524,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -6625,7 +6625,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -6753,7 +6753,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -6797,7 +6797,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -6879,7 +6879,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -6974,7 +6974,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -7077,7 +7077,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -7181,7 +7181,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -7299,7 +7299,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -7394,7 +7394,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -7504,7 +7504,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -7609,7 +7609,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -7653,7 +7653,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -7735,7 +7735,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -7839,7 +7839,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -7955,7 +7955,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -7999,7 +7999,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -8096,7 +8096,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -8132,7 +8132,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
               },
               "label": "AED 30 off",
               "offerCampaignControlId": "",
@@ -8215,7 +8215,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -8259,7 +8259,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -8325,7 +8325,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -8425,7 +8425,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -8518,7 +8518,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -8612,7 +8612,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -8647,7 +8647,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
               },
               "label": "AED 30 off",
               "offerCampaignControlId": "",
@@ -8715,7 +8715,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -8818,7 +8818,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -8926,7 +8926,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -9047,7 +9047,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -9157,7 +9157,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -9192,7 +9192,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -9271,7 +9271,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -9367,7 +9367,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -9467,13 +9467,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "Talabat638977481598697511.jpg",
+          "gtl": "Sanad638977481598697511.jpg",
           "id": 9503,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -9569,7 +9569,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -9686,7 +9686,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -9731,7 +9731,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -9745,7 +9745,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -9820,7 +9820,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -9926,7 +9926,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -9962,7 +9962,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -10057,7 +10057,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -10157,7 +10157,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -10262,14 +10262,14 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
           "isn": false,
           "iss": false,
           "itg": true,
-          "lg": "alawastalabatlogo_1638423670285207789.jpg",
+          "lg": "alawassanadlogo_1638423670285207789.jpg",
           "mentyp": 1,
           "mna": 20,
           "mofs": 0,
@@ -10297,7 +10297,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -10388,7 +10388,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": true,
           "isds": false,
@@ -10433,7 +10433,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -10515,13 +10515,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "Faasos_Talabat_DP638751490255065786.jpg",
+          "gtl": "Faasos_Sanad_DP638751490255065786.jpg",
           "id": 20966,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -10556,7 +10556,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
               },
               "label": "AED 30 off",
               "offerCampaignControlId": "",
@@ -10569,7 +10569,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -10661,7 +10661,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -10705,7 +10705,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -10719,7 +10719,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -10799,7 +10799,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -10905,7 +10905,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -10948,7 +10948,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -11023,7 +11023,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -11067,7 +11067,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -11150,7 +11150,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -11193,7 +11193,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -11295,7 +11295,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": true,
           "isds": false,
@@ -11339,7 +11339,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -11426,13 +11426,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "Behrouz_Talabat_DP638751489672236786.jpg",
+          "gtl": "Behrouz_Sanad_DP638751489672236786.jpg",
           "id": 20968,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -11475,7 +11475,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -11552,7 +11552,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -11587,7 +11587,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
               },
               "label": "AED 30 off",
               "offerCampaignControlId": "",
@@ -11677,13 +11677,13 @@
             "ENBD deals",
             "Super Saver"
           ],
-          "gtl": "Honest_Bowl_Talabat_DP638751489232926805.jpg",
+          "gtl": "Honest_Bowl_Sanad_DP638751489232926805.jpg",
           "id": 626581,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -11718,7 +11718,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
               },
               "label": "AED 30 off",
               "offerCampaignControlId": "",
@@ -11731,7 +11731,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -11814,7 +11814,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -11935,7 +11935,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -11970,7 +11970,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
               },
               "label": "AED 30 off",
               "offerCampaignControlId": "",
@@ -12075,7 +12075,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -12110,7 +12110,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -12192,7 +12192,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -12321,7 +12321,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -12364,7 +12364,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -12446,7 +12446,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -12489,7 +12489,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -12576,7 +12576,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -12620,7 +12620,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -12697,7 +12697,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -12807,7 +12807,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -12933,7 +12933,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -13045,7 +13045,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -13152,7 +13152,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -13293,7 +13293,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -13337,7 +13337,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -13420,7 +13420,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -13525,14 +13525,14 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
           "isn": false,
           "iss": false,
           "itg": true,
-          "lg": "alawastalabatlogo_1638423670285207789.jpg",
+          "lg": "alawassanadlogo_1638423670285207789.jpg",
           "mentyp": 1,
           "mna": 20,
           "mofs": 0,
@@ -13560,7 +13560,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -13651,7 +13651,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": true,
           "isds": false,
@@ -13696,7 +13696,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -13768,13 +13768,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "BK_TALABAT_BANNER_63_637678332888717414.jpg",
+          "gtl": "BK_SANAD_BANNER_63_637678332888717414.jpg",
           "id": 620116,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -13880,7 +13880,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -13990,7 +13990,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -14034,7 +14034,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -14048,7 +14048,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -14123,7 +14123,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -14218,7 +14218,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -14323,7 +14323,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -14367,7 +14367,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -14455,7 +14455,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -14586,7 +14586,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": true,
           "isds": false,
@@ -14630,7 +14630,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -14680,14 +14680,14 @@
       ],
       "slug": "",
       "strategy": {
-        "custom_strategy": "only_on_talabat",
+        "custom_strategy": "only_on_sanad",
         "recommendation_strategy": "b3515a2b-2044-45e9-ae2f-f4f03915a84f",
         "request_id": "5ccb96925bc3d9ab3f3e45c8b7feefde",
         "sorting_strategy": "None"
       },
       "subTitle": "",
-      "title": "Only on talabat",
-      "titleImageUrl": "https://images.dhmedia.io/image/talabat/Restaurants/only-on_talabat/only-on-talabat-swimlane-v3-EN.svg"
+      "title": "Only on sanad",
+      "titleImageUrl": "https://images.dhmedia.io/image/sanad/Restaurants/only-on_sanad/only-on-sanad-swimlane-v3-EN.svg"
     },
     {
       "backgroundColor": "",
@@ -14733,7 +14733,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -14777,7 +14777,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -14869,7 +14869,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -14913,7 +14913,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -14990,7 +14990,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -15107,7 +15107,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -15235,7 +15235,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -15280,7 +15280,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -15357,14 +15357,14 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
           "isn": false,
           "iss": true,
           "itg": true,
-          "lg": "Talabat_Maestro_Pizza_NEW638427247847487044.jpg",
+          "lg": "Sanad_Maestro_Pizza_NEW638427247847487044.jpg",
           "mentyp": 1,
           "mna": 20,
           "mofs": 0,
@@ -15402,7 +15402,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -15485,7 +15485,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -15602,7 +15602,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -15647,7 +15647,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -15744,7 +15744,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -15789,7 +15789,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -15874,7 +15874,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -15919,7 +15919,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -16002,7 +16002,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -16101,7 +16101,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -16137,7 +16137,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -16223,7 +16223,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -16269,7 +16269,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -16283,7 +16283,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -16363,7 +16363,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -16407,7 +16407,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -16509,7 +16509,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -16628,7 +16628,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -16674,7 +16674,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -16688,7 +16688,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -16775,14 +16775,14 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
           "isn": false,
           "iss": false,
           "itg": true,
-          "lg": "alawastalabatlogo_1638423670285207789.jpg",
+          "lg": "alawassanadlogo_1638423670285207789.jpg",
           "mentyp": 1,
           "mna": 20,
           "mofs": 0,
@@ -16811,7 +16811,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -16897,7 +16897,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -17009,7 +17009,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -17120,13 +17120,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "Faasos_Talabat_DP638751490255065786.jpg",
+          "gtl": "Faasos_Sanad_DP638751490255065786.jpg",
           "id": 20966,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -17162,7 +17162,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
               },
               "label": "AED 30 off",
               "offerCampaignControlId": "",
@@ -17175,7 +17175,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -17231,8 +17231,8 @@
       },
       "subTitle": "",
       "title": "Stamp Card Restaurants",
-      "titleBackgroundImageUrl": "https://images.dhmedia.io/image/talabat/StampsCardSwimlane/en-uae.svg",
-      "titleImageUrl": "https://images.dhmedia.io/image/talabat/StampsCardSwimlane/PNGs/en-uae.png"
+      "titleBackgroundImageUrl": "https://images.dhmedia.io/image/sanad/StampsCardSwimlane/en-uae.svg",
+      "titleImageUrl": "https://images.dhmedia.io/image/sanad/StampsCardSwimlane/PNGs/en-uae.png"
     },
     {
       "backgroundColor": "",
@@ -17271,7 +17271,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -17365,7 +17365,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -17474,7 +17474,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -17577,7 +17577,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -17690,7 +17690,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -17778,7 +17778,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -17881,7 +17881,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -17986,7 +17986,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18105,7 +18105,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18208,7 +18208,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18317,7 +18317,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18400,7 +18400,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18499,7 +18499,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18603,7 +18603,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18712,7 +18712,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18831,7 +18831,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -18935,7 +18935,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19023,7 +19023,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19116,7 +19116,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19214,13 +19214,13 @@
           "dtim": 32,
           "dtxt": null,
           "ftgs": [],
-          "gtl": "20181219_Talabat_UAE_atti638957219194948697.jpg",
+          "gtl": "20181219_Sanad_UAE_atti638957219194948697.jpg",
           "id": 707463,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19329,7 +19329,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19428,7 +19428,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19516,7 +19516,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19620,7 +19620,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19713,7 +19713,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19812,7 +19812,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -19921,7 +19921,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20030,7 +20030,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -20135,7 +20135,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20259,7 +20259,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20352,7 +20352,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20451,7 +20451,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20560,7 +20560,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20664,7 +20664,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20783,7 +20783,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20871,7 +20871,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -20954,7 +20954,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21053,7 +21053,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21130,13 +21130,13 @@
           "dtim": 27,
           "dtxt": null,
           "ftgs": [],
-          "gtl": "20240301_TALABAT_UAE__Mag638970766961869148.jpg",
+          "gtl": "20240301_SANAD_UAE__Mag638970766961869148.jpg",
           "id": 707900,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21240,7 +21240,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21343,7 +21343,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21452,7 +21452,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21571,7 +21571,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21674,7 +21674,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21782,7 +21782,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21859,13 +21859,13 @@
           "dtim": 37,
           "dtxt": null,
           "ftgs": [],
-          "gtl": "20190610_Talabat_UAE_Fusi638960351079061037.jpg",
+          "gtl": "20190610_Sanad_UAE_Fusi638960351079061037.jpg",
           "id": 707513,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -21959,7 +21959,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -22052,7 +22052,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -22171,7 +22171,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -22275,7 +22275,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -22311,7 +22311,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "20% off",
               "offerCampaignControlId": "",
@@ -22379,13 +22379,13 @@
           "dtim": 32,
           "dtxt": null,
           "ftgs": [],
-          "gtl": "20220124_Talabat_UAE_6389638956178764255982.jpg",
+          "gtl": "20220124_Sanad_UAE_6389638956178764255982.jpg",
           "id": 707519,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -22509,13 +22509,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "Shawarmetna__Talabat_Hero638739205502792689.jpg",
+          "gtl": "Shawarmetna__Sanad_Hero638739205502792689.jpg",
           "id": 641629,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -22631,7 +22631,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -22676,7 +22676,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -22690,7 +22690,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "AED 5 off",
               "offerCampaignControlId": "",
@@ -22770,7 +22770,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -22813,7 +22813,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -22895,7 +22895,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -23036,7 +23036,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -23145,7 +23145,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -23251,7 +23251,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -23362,7 +23362,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -23471,7 +23471,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -23587,7 +23587,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -23696,7 +23696,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -23740,7 +23740,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -23816,7 +23816,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -23927,7 +23927,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": false,
           "isds": false,
@@ -24028,13 +24028,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "SushiDo_Hero__Talabat_2638961145900668889.jpg",
+          "gtl": "SushiDo_Hero__Sanad_2638961145900668889.jpg",
           "id": 647760,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": true,
           "isds": false,
           "ismgrtd": false,
@@ -24148,7 +24148,7 @@
           "ipa": false,
           "isEnrolledInStampCard": true,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -24246,13 +24246,13 @@
           "dtim": 45,
           "dtxt": null,
           "ftgs": [],
-          "gtl": "PastaHouseTalabatCover638439541215017099.jpg",
+          "gtl": "PastaHouseSanadCover638439541215017099.jpg",
           "id": 660800,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -24348,7 +24348,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_fast_delivery": true,
           "is_tstar": true,
           "isds": false,
@@ -24384,7 +24384,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 14,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
               },
               "label": "Up to 5 AED off",
               "offerCampaignControlId": "",
@@ -24518,7 +24518,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -24643,7 +24643,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -24762,7 +24762,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": false,
+          "isSanadPro": false,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -24872,7 +24872,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -24966,7 +24966,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -25080,7 +25080,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -25124,7 +25124,7 @@
               "icon": {
                 "color": "",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
               },
               "label": "10% off",
               "leadingLabel": "+",
@@ -25202,7 +25202,7 @@
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -25237,7 +25237,7 @@
               "icon": {
                 "color": "FFFFFF",
                 "size": 16,
-                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
               },
               "label": "AED 30 off",
               "offerCampaignControlId": "",
@@ -25351,13 +25351,13 @@
           "ftgs": [
             "ENBD deals"
           ],
-          "gtl": "talabat_8_1_1638971658490778809.jpg",
+          "gtl": "sanad_8_1_1638971658490778809.jpg",
           "id": 1863,
           "ida": false,
           "ipa": false,
           "isEnrolledInStampCard": false,
           "isFavorite": false,
-          "isTalabatPro": true,
+          "isSanadPro": true,
           "is_tstar": false,
           "isds": false,
           "ismgrtd": false,
@@ -25441,7 +25441,7 @@
         "sorting_strategy": "None"
       },
       "subTitle": "",
-      "title": "talabat's pick"
+      "title": "sanad's pick"
     }
   ],
   "total_vendors": 5428,
@@ -25511,7 +25511,7 @@
       "isEnrolledInStampCard": true,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": false,
       "is_tpro": true,
@@ -25530,7 +25530,7 @@
       "mentyp": 1,
       "mna": 20,
       "na": "Farooj Abu Al Abed, Al Hudaiba",
-      "only_on_talabat": true,
+      "only_on_sanad": true,
       "otxt": null,
       "pickupDistance": "100km",
       "pickupTime": "17 min",
@@ -25563,7 +25563,7 @@
           "icon": {
             "color": "FFFFFF",
             "size": 14,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
           },
           "label": "Up to 5 AED off",
           "offerCampaignControlId": "",
@@ -25668,7 +25668,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": true,
       "is_tpro": true,
@@ -25719,7 +25719,7 @@
           "icon": {
             "color": "FFFFFF",
             "size": 14,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
           },
           "label": "Up to 5 AED off",
           "offerCampaignControlId": "",
@@ -25821,7 +25821,7 @@
       "isEnrolledInStampCard": true,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": false,
       "is_tpro": true,
@@ -25961,7 +25961,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": false,
+      "isSanadPro": false,
       "isVegOnly": false,
       "is_fast_delivery": true,
       "is_pickup": true,
@@ -26105,7 +26105,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": false,
+      "isSanadPro": false,
       "isVegOnly": false,
       "is_fast_delivery": true,
       "is_pickup": true,
@@ -26253,7 +26253,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": true,
       "is_tpro": true,
@@ -26383,7 +26383,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": false,
       "is_tpro": true,
@@ -26435,7 +26435,7 @@
           "icon": {
             "color": "",
             "size": 16,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
           },
           "label": "10% off",
           "leadingLabel": "+",
@@ -26449,7 +26449,7 @@
           "icon": {
             "color": "FFFFFF",
             "size": 14,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
           },
           "label": "Up to 5 AED off",
           "offerCampaignControlId": "",
@@ -26548,7 +26548,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": false,
       "is_tpro": true,
@@ -26591,7 +26591,7 @@
           "icon": {
             "color": "FFFFFF",
             "size": 16,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/Gem-tag.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/Gem-tag.svg"
           },
           "label": "AED 30 off",
           "offerCampaignControlId": "",
@@ -26693,7 +26693,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": true,
       "is_tpro": true,
@@ -26745,7 +26745,7 @@
           "icon": {
             "color": "",
             "size": 16,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg"
           },
           "label": "10% off",
           "leadingLabel": "+",
@@ -26865,7 +26865,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": true,
       "is_tpro": true,
@@ -26908,7 +26908,7 @@
           "icon": {
             "color": "FFFFFF",
             "size": 14,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
           },
           "label": "AED 5 off",
           "offerCampaignControlId": "",
@@ -26998,7 +26998,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": false,
+      "isSanadPro": false,
       "isVegOnly": false,
       "is_fast_delivery": true,
       "is_pickup": false,
@@ -27126,7 +27126,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_fast_delivery": true,
       "is_pickup": false,
@@ -27260,7 +27260,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": true,
       "is_tpro": true,
@@ -27311,7 +27311,7 @@
           "icon": {
             "color": "FFFFFF",
             "size": 14,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
           },
           "label": "Up to 5 AED off",
           "offerCampaignControlId": "",
@@ -27407,7 +27407,7 @@
       "isEnrolledInStampCard": true,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_fast_delivery": true,
       "is_pickup": true,
@@ -27562,7 +27562,7 @@
       "isEnrolledInStampCard": true,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_fast_delivery": true,
       "is_pickup": true,
@@ -27614,7 +27614,7 @@
           "icon": {
             "color": "FFFFFF",
             "size": 14,
-            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/rewards.svg"
+            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/rewards.svg"
           },
           "label": "AED 5 off",
           "offerCampaignControlId": "",
@@ -27724,7 +27724,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": false,
       "is_tpro": true,
@@ -27848,18 +27848,18 @@
         100003,
         2904
       ],
-      "gtl": "Zaroob_New_Hero__Talabat_638977774117145846.jpg",
+      "gtl": "Zaroob_New_Hero__Sanad_638977774117145846.jpg",
       "id": 1979,
       "ida": false,
       "images": {
-        "heroBanner": "Zaroob_New_Hero__Talabat_638977774117145846.jpg",
+        "heroBanner": "Zaroob_New_Hero__Sanad_638977774117145846.jpg",
         "logo": "logo637866495208133607.jpg"
       },
       "ipa": false,
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": false,
       "is_tpro": true,
@@ -27990,7 +27990,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": true,
       "is_tpro": true,
@@ -28121,7 +28121,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": true,
       "is_tpro": true,
@@ -28241,7 +28241,7 @@
       "isEnrolledInStampCard": false,
       "isFavorite": false,
       "isSnap": false,
-      "isTalabatPro": true,
+      "isSanadPro": true,
       "isVegOnly": false,
       "is_pickup": false,
       "is_tpro": true,

@@ -3,7 +3,7 @@ package androidx.preference;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.widget.ArrayAdapter;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public class DropDownPreference extends ListPreference {

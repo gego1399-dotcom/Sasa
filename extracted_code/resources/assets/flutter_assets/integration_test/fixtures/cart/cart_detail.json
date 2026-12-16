@@ -23,13 +23,13 @@
         "id": 3474555885,
         "menuItemId": 2284005455,
         "name": "Café Americano",
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/0F2FAC1647F75956A3EC15EFC0D3B3C5?height=600&webp=1",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/0F2FAC1647F75956A3EC15EFC0D3B3C5?height=600&webp=1",
         "quantity": 1,
         "price": "AED 16.00",
         "priceValue": 16,
         "originalUnitPrice": 16,
         "discountedUnitPrice": 16,
-        "thumbnail": "https://images.deliveryhero.io/image/talabat/MenuItems/thumb/0F2FAC1647F75956A3EC15EFC0D3B3C5",
+        "thumbnail": "https://images.deliveryhero.io/image/sanad/MenuItems/thumb/0F2FAC1647F75956A3EC15EFC0D3B3C5",
         "localeNames": [
           {
             "locale": "en",
@@ -236,20 +236,20 @@
           "linkDescription": "Read more about fees",
           "title": "Our fees explained",
           "description": "",
-          "url": "https://blog.talabat.com/feesfaqs",
+          "url": "https://blog.sanad.com/feesfaqs",
           "urlText": "Read about fees",
           "gotItCta": "Got it",
           "fees": [
             {
               "icon": "delivery_fee.svg",
-              "icon_marshmallow": "dsDeliveryBikeTalabat",
+              "icon_marshmallow": "dsDeliveryBikeSanad",
               "description": "This is based on how far you are from the store or restaurant. The closer you are, the lower the fee.",
               "title": "Delivery fee",
               "feeType": "DeliveryFee"
             },
             {
               "icon": "service_fee.svg",
-              "icon_marshmallow": "dsOnlyOnTalabatSpotIcon",
+              "icon_marshmallow": "dsOnlyOnSanadSpotIcon",
               "description": "This is 5% of the total order before discounts, and is capped at AED 3.90 with a minimum of AED 0.90. This fee helps to continue to provide a great experience.",
               "title": "Service fee",
               "feeType": "ServiceFee"
@@ -262,7 +262,7 @@
       },
       "tProBanner": null,
       "topBanner": {
-        "url": "https://api.talabat.com/pro/v1/bff/AE/banners/dynamic-banner/topPaymentSummary",
+        "url": "https://api.sanad.com/pro/v1/bff/AE/banners/dynamic-banner/topPaymentSummary",
         "data": {
           "source": "FOOD_CART",
           "vendor_id": 661062,
@@ -339,7 +339,7 @@
           "highlight": null,
           "tProQuickSubscribeBanner": null,
           "entryPointBanner": {
-            "url": "https://api.talabat.com/pro/v1/bff/AE/banners/dynamic-banner/paymentSummaryItem",
+            "url": "https://api.sanad.com/pro/v1/bff/AE/banners/dynamic-banner/paymentSummaryItem",
             "data": {
               "source": "FOOD_CART",
               "vendor_id": 661062,
@@ -371,20 +371,20 @@
               "linkDescription": "Read more about fees",
               "title": "Our fees explained",
               "description": "",
-              "url": "https://blog.talabat.com/feesfaqs",
+              "url": "https://blog.sanad.com/feesfaqs",
               "urlText": "Read about fees",
               "gotItCta": "Got it",
               "fees": [
                 {
                   "icon": "delivery_fee.svg",
-                  "icon_marshmallow": "dsDeliveryBikeTalabat",
+                  "icon_marshmallow": "dsDeliveryBikeSanad",
                   "description": "This is based on how far you are from the store or restaurant. The closer you are, the lower the fee.",
                   "title": "Delivery fee",
                   "feeType": "DeliveryFee"
                 },
                 {
                   "icon": "service_fee.svg",
-                  "icon_marshmallow": "dsOnlyOnTalabatSpotIcon",
+                  "icon_marshmallow": "dsOnlyOnSanadSpotIcon",
                   "description": "This is 5% of the total order before discounts, and is capped at AED 3.90 with a minimum of AED 0.90. This fee helps to continue to provide a great experience.",
                   "title": "Service fee",
                   "feeType": "ServiceFee"
@@ -426,20 +426,20 @@
               "linkDescription": "Read more about fees",
               "title": "Our fees explained",
               "description": "",
-              "url": "https://blog.talabat.com/feesfaqs",
+              "url": "https://blog.sanad.com/feesfaqs",
               "urlText": "Read about fees",
               "gotItCta": "Got it",
               "fees": [
                 {
                   "icon": "delivery_fee.svg",
-                  "icon_marshmallow": "dsDeliveryBikeTalabat",
+                  "icon_marshmallow": "dsDeliveryBikeSanad",
                   "description": "This is based on how far you are from the store or restaurant. The closer you are, the lower the fee.",
                   "title": "Delivery fee",
                   "feeType": "DeliveryFee"
                 },
                 {
                   "icon": "service_fee.svg",
-                  "icon_marshmallow": "dsOnlyOnTalabatSpotIcon",
+                  "icon_marshmallow": "dsOnlyOnSanadSpotIcon",
                   "description": "This is 5% of the total order before discounts, and is capped at AED 3.90 with a minimum of AED 0.90. This fee helps to continue to provide a great experience.",
                   "title": "Service fee",
                   "feeType": "ServiceFee"
@@ -483,7 +483,7 @@
       "title": "Payment summary",
       "tProBanner": null,
       "topBanner": {
-        "url": "https://api.talabat.com/pro/v1/bff/AE/banners/dynamic-banner/topPaymentSummary",
+        "url": "https://api.sanad.com/pro/v1/bff/AE/banners/dynamic-banner/topPaymentSummary",
         "data": {
           "source": "FOOD_CART",
           "vendor_id": 661062,
@@ -569,7 +569,7 @@
               "highlight": null,
               "tProQuickSubscribeBanner": null,
               "entryPointBanner": {
-                "url": "https://api.talabat.com/pro/v1/bff/AE/banners/dynamic-banner/paymentSummaryItem",
+                "url": "https://api.sanad.com/pro/v1/bff/AE/banners/dynamic-banner/paymentSummaryItem",
                 "data": {
                   "source": "FOOD_CART",
                   "vendor_id": 661062,
@@ -601,20 +601,20 @@
                   "linkDescription": "Read more about fees",
                   "title": "Our fees explained",
                   "description": "",
-                  "url": "https://blog.talabat.com/feesfaqs",
+                  "url": "https://blog.sanad.com/feesfaqs",
                   "urlText": "Read about fees",
                   "gotItCta": "Got it",
                   "fees": [
                     {
                       "icon": "delivery_fee.svg",
-                      "icon_marshmallow": "dsDeliveryBikeTalabat",
+                      "icon_marshmallow": "dsDeliveryBikeSanad",
                       "description": "This is based on how far you are from the store or restaurant. The closer you are, the lower the fee.",
                       "title": "Delivery fee",
                       "feeType": "DeliveryFee"
                     },
                     {
                       "icon": "service_fee.svg",
-                      "icon_marshmallow": "dsOnlyOnTalabatSpotIcon",
+                      "icon_marshmallow": "dsOnlyOnSanadSpotIcon",
                       "description": "This is 5% of the total order before discounts, and is capped at AED 3.90 with a minimum of AED 0.90. This fee helps to continue to provide a great experience.",
                       "title": "Service fee",
                       "feeType": "ServiceFee"
@@ -656,20 +656,20 @@
                   "linkDescription": "Read more about fees",
                   "title": "Our fees explained",
                   "description": "",
-                  "url": "https://blog.talabat.com/feesfaqs",
+                  "url": "https://blog.sanad.com/feesfaqs",
                   "urlText": "Read about fees",
                   "gotItCta": "Got it",
                   "fees": [
                     {
                       "icon": "delivery_fee.svg",
-                      "icon_marshmallow": "dsDeliveryBikeTalabat",
+                      "icon_marshmallow": "dsDeliveryBikeSanad",
                       "description": "This is based on how far you are from the store or restaurant. The closer you are, the lower the fee.",
                       "title": "Delivery fee",
                       "feeType": "DeliveryFee"
                     },
                     {
                       "icon": "service_fee.svg",
-                      "icon_marshmallow": "dsOnlyOnTalabatSpotIcon",
+                      "icon_marshmallow": "dsOnlyOnSanadSpotIcon",
                       "description": "This is 5% of the total order before discounts, and is capped at AED 3.90 with a minimum of AED 0.90. This fee helps to continue to provide a great experience.",
                       "title": "Service fee",
                       "feeType": "ServiceFee"
@@ -878,8 +878,8 @@
       "isCheckoutEnabled": true,
       "checkoutText": "Checkout",
       "addMoreItemsText": "Add items",
-      "proCheckoutDeeplink": "talabat://subscription/quick?eventOrigin=cart&flow=paymentSummary&shouldShowCheckoutButton=true&cartId=1881164992",
-      "proCheckoutText": "Checkout with talabat pro",
+      "proCheckoutDeeplink": "sanad://subscription/quick?eventOrigin=cart&flow=paymentSummary&shouldShowCheckoutButton=true&cartId=1881164992",
+      "proCheckoutText": "Checkout with sanad pro",
       "stickyBanner": null
     },
     "emptyState": {
@@ -915,7 +915,7 @@
       },
       "items": [
         {
-          "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/030ABF0C13CD18C1622FDCADCF02D208?height=600&webp=1",
+          "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/030ABF0C13CD18C1622FDCADCF02D208?height=600&webp=1",
           "menuItemId": 2284006038,
           "name": "Nadec Chocolate Milk 125ml",
           "nameStyle": {
@@ -945,7 +945,7 @@
           "priceValue": 3
         },
         {
-          "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/83741F7F366C0E49695AD085B3D4A7AA?height=600&webp=1",
+          "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/83741F7F366C0E49695AD085B3D4A7AA?height=600&webp=1",
           "menuItemId": 2284006041,
           "name": "Nadec Strawberry Milk 125ml",
           "nameStyle": {
@@ -975,7 +975,7 @@
           "priceValue": 3
         },
         {
-          "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/1EA163FAEE24757209EBE2BE42CD0F07?height=600&webp=1",
+          "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/1EA163FAEE24757209EBE2BE42CD0F07?height=600&webp=1",
           "menuItemId": 2284005992,
           "name": "Banana",
           "nameStyle": {
@@ -1005,7 +1005,7 @@
           "priceValue": 5
         },
         {
-          "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/A8246CE1DBAEBEC1C288621526A4F3A4?height=600&webp=1",
+          "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/A8246CE1DBAEBEC1C288621526A4F3A4?height=600&webp=1",
           "menuItemId": 2284006229,
           "name": "Mineral Water",
           "nameStyle": {
@@ -1035,7 +1035,7 @@
           "priceValue": 7
         },
         {
-          "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/491FEA4CAA1C27EA52A3B4472935D760?height=600&webp=1",
+          "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/491FEA4CAA1C27EA52A3B4472935D760?height=600&webp=1",
           "menuItemId": 2284006027,
           "name": "Starbucks� Peanuts",
           "nameStyle": {
@@ -1065,7 +1065,7 @@
           "priceValue": 7
         },
         {
-          "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/86A443692B77F21F01FEC2BA11A4F742?height=600&webp=1",
+          "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/86A443692B77F21F01FEC2BA11A4F742?height=600&webp=1",
           "menuItemId": 2284006024,
           "name": "Starbucks� Healthy Mixed Nuts",
           "nameStyle": {
@@ -1095,7 +1095,7 @@
           "priceValue": 10
         },
         {
-          "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/A486C614430256A35C4EC3388E755195?height=600&webp=1",
+          "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/A486C614430256A35C4EC3388E755195?height=600&webp=1",
           "menuItemId": 2284006008,
           "name": "Vanilla Cake Pop",
           "nameStyle": {
@@ -1125,7 +1125,7 @@
           "priceValue": 10
         },
         {
-          "imageUrl": "https://images.deliveryhero.io/image/talabat/MenuItems/5251513490F04D6B8226C6462B4EE2A5?height=600&webp=1",
+          "imageUrl": "https://images.deliveryhero.io/image/sanad/MenuItems/5251513490F04D6B8226C6462B4EE2A5?height=600&webp=1",
           "menuItemId": 2359869467,
           "name": "RED HOLIDAY CAKE POP",
           "nameStyle": {
@@ -1240,14 +1240,14 @@
         "Cash",
         "CreditCard"
       ],
-      "isTalabatGo": true,
+      "isSanadGo": true,
       "disclaimerSummary": "",
       "latitude": "25.156944",
       "longitude": "55.205716",
       "branchSlug": "starbucks-beach-road-dt",
       "supportsProPayment": true,
       "verticalId": 0,
-      "logoUrl": "https://images.deliveryhero.io/image/talabat/restaurants/Starbucks-_ResizedLo_637732865227946100.jpg?height=600&webp=1",
+      "logoUrl": "https://images.deliveryhero.io/image/sanad/restaurants/Starbucks-_ResizedLo_637732865227946100.jpg?height=600&webp=1",
       "cuisineNames": "Coffee, Breakfast, Bakery",
       "cuisines": [
         {
@@ -1269,7 +1269,7 @@
       "isCouponAvailable": true,
       "rateQuantity": "1000",
       "rateQuality": 4.3,
-      "isTalabatPro": false,
+      "isSanadPro": false,
       "acceptsCashPayment": true,
       "status": "OPEN",
       "isBusyDueToShrinkage": false
@@ -1394,7 +1394,7 @@
     }
   },
   "fluid_footer_checkbox": {
-    "url": "https://tpay.talabat.com/api/v1/bff/cart-banner/countries/4?shopId=661062&eventOrigin=cart_checkbox_footer_banner&subtotal=25.90",
+    "url": "https://tpay.sanad.com/api/v1/bff/cart-banner/countries/4?shopId=661062&eventOrigin=cart_checkbox_footer_banner&subtotal=25.90",
     "action": "GET",
     "data": {
       "source": "FOOD_CART"
@@ -1402,6 +1402,6 @@
   },
   "topBanner": {
     "bannerType": "STAMP_CARD",
-    "url": "https://api.talabat.com/incentives-discovery/bff"
+    "url": "https://api.sanad.com/incentives-discovery/bff"
   }
 }

@@ -38,7 +38,7 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.customview.view.AbsSavedState;
 import com.google.android.material.appbar.AppBarLayout;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Iterator;

@@ -56,7 +56,7 @@
             "data": {
               "name": "ImageBanner",
               "background": {
-                "url": "https://images.dhmedia.io/image/talabat/poh/remix/headers/otp-remix-header-bg-food-orange-ltr.png",
+                "url": "https://images.dhmedia.io/image/sanad/poh/remix/headers/otp-remix-header-bg-food-orange-ltr.png",
                 "style": {
                   "text_color": null,
                   "background_color": "primary100",
@@ -85,12 +85,12 @@
                             "deeplink": null,
                             "width": "379",
                             "description": null,
-                            "leading_icon": "https://images.deliveryhero.io/image/talabat/restaurants/KK_Talabat_Logo637956765090656340.jpg",
+                            "leading_icon": "https://images.deliveryhero.io/image/sanad/restaurants/KK_Sanad_Logo637956765090656340.jpg",
                             "sub_title": "Order cancelled",
                             "sub_title_color": "@danger100",
                             "title": "Krispy Kreme",
                             "lottie_animation_offstage": false,
-                            "lottie_animation_url": "https://images.dhmedia.io/image/talabat/poh/order-status/cancelled_v2.json",
+                            "lottie_animation_url": "https://images.dhmedia.io/image/sanad/poh/order-status/cancelled_v2.json",
                             "choose_replacement_button_title": null,
                             "choose_replacement_button_deeplink": null,
                             "choose_replacement_button_leading_icon": null,
@@ -656,7 +656,7 @@
         "title": "Krispy Kreme",
         "subtitle": "New Cairo",
         "text": null,
-        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/KK_Talabat_Logo637956765090656340.jpg",
+        "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/KK_Sanad_Logo637956765090656340.jpg",
         "items": [
           {
             "text": "Original Glazed Dozen",
@@ -708,7 +708,7 @@
             "type": "DeepLink",
             "text": "Help Center",
             "args": {
-              "link": "talabat://?s=ghc&i=3608616632",
+              "link": "sanad://?s=ghc&i=3608616632",
               "tracking_event_name": "helpcentre_link_clicked",
               "feature_name": null,
               "tracking_event_attributes": {}

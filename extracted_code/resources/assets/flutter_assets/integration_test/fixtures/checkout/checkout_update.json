@@ -31,7 +31,7 @@
             "feeDetails": null,
             "tProBanner": null,
             "topBanner": {
-                "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dineout",
+                "url": "https://api.sanad.com/pro/v1/bff/ae/banners/dineout",
                 "data": {
                     "discountPercentage": 5,
                     "discountType": "booster",
@@ -231,7 +231,7 @@
         "orderScheduling": null,
         "subscription": null,
         "subscriptionBanner": {
-            "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dineout",
+            "url": "https://api.sanad.com/pro/v1/bff/ae/banners/dineout",
             "data": {
                 "discountPercentage": 5,
                 "discountType": "booster",

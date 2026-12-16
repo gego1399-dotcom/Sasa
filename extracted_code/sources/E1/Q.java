@@ -9,7 +9,7 @@ import android.os.Bundle;
 import android.text.TextUtils;
 import android.widget.RemoteViews;
 import androidx.core.graphics.drawable.IconCompat;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Iterator;

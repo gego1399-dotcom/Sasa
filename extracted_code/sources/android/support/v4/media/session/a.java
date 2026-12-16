@@ -85,7 +85,7 @@ import com.google.firebase.messaging.ServiceStarter;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.oppwa.mobile.connect.checkout.dialog.CheckoutConstants;
 import com.oppwa.mobile.connect.payment.bankaccount.IdealPaymentParams;
-import com.talabat.live_activity_plugin.LiveNotificationService;
+import com.sanad.live_activity_plugin.LiveNotificationService;
 import d1.D;
 import d1.L;
 import d1.y;
@@ -429,7 +429,7 @@ public abstract class a {
         }
         LiveNotificationService.f41525c.add(dVar);
         Intent intent = new Intent(context, (Class<?>) LiveNotificationService.class);
-        intent.setAction("com.talabat.live_activity_plugin.SHOW");
+        intent.setAction("com.sanad.live_activity_plugin.SHOW");
         try {
             if (LiveNotificationService.f41526d != null) {
                 context.startService(intent);
@@ -930,7 +930,7 @@ public abstract class a {
         /*
             java.lang.String r0 = "context"
             kotlin.jvm.internal.Intrinsics.d(r8, r0)
-            com.talabat.live_activity_plugin.LiveNotificationService r0 = com.talabat.live_activity_plugin.LiveNotificationService.f41526d
+            com.sanad.live_activity_plugin.LiveNotificationService r0 = com.sanad.live_activity_plugin.LiveNotificationService.f41526d
             if (r0 == 0) goto L7b
             Yg.i r0 = r0.f41527a
             if (r0 == 0) goto L7b
@@ -996,7 +996,7 @@ public abstract class a {
             r1.apply()     // Catch: java.lang.Throwable -> Lb0
             monitor-exit(r0)
             android.content.Intent r0 = new android.content.Intent     // Catch: java.lang.Exception -> La7
-            java.lang.Class<com.talabat.live_activity_plugin.LiveNotificationService> r1 = com.talabat.live_activity_plugin.LiveNotificationService.class
+            java.lang.Class<com.sanad.live_activity_plugin.LiveNotificationService> r1 = com.sanad.live_activity_plugin.LiveNotificationService.class
             r0.<init>(r8, r1)     // Catch: java.lang.Exception -> La7
             r8.stopService(r0)     // Catch: java.lang.Exception -> La7
             return r2

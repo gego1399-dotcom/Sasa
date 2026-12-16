@@ -296,8 +296,8 @@ com.squareup.retrofit2:converter-gson:2.9.0
 com.squareup.retrofit2:converter-moshi:2.11.0
 com.squareup.retrofit2:retrofit:2.11.0
 com.squareup:javawriter:2.1.1
-com.talabat:benefit-pay:1.0.25
-com.talabat:hyper-pay:6.16.6
+com.sanad:benefit-pay:1.0.25
+com.sanad:hyper-pay:6.16.6
 io.coil-kt:coil-base:2.0.0
 io.coil-kt:coil:2.0.0
 io.flutter:arm64_v8a_release:1.0.0-425cfb54d01a9472b3e81d9e76fd63a4a44cfbcb

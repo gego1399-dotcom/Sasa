@@ -9,7 +9,7 @@ import android.view.View;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.shakebugs.shake.internal.V;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3474b;
 import h0.C3498n;
 import h0.C3507s;

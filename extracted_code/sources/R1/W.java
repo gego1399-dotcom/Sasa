@@ -10,7 +10,7 @@ import android.view.WindowInsets;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityManager;
 import androidx.appcompat.widget.C1259w;
-import com.talabat.R;
+import com.sanad.R;
 import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.Objects;

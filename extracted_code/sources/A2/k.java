@@ -28,7 +28,7 @@ import androidx.room.O;
 import b2.InterfaceC1445h;
 import com.adjust.sdk.Constants;
 import com.google.crypto.tink.shaded.protobuf.F;
-import com.talabat.R;
+import com.sanad.R;
 import dl.C3056n;
 import f2.C3253c;
 import hd.C3569b0;

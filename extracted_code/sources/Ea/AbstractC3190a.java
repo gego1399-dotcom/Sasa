@@ -1,7 +1,7 @@
 package ea;
 
 import com.checkout.components.interfaces.uicustomisation.font.FontFamily;
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: ea.a, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

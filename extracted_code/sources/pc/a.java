@@ -19,9 +19,9 @@ public final class a extends E {
 
     private ColorStateList getMaterialThemeColorsTintList() {
         if (this.f12438e == null) {
-            int z5 = AbstractC5192a.z(this, com.talabat.R.attr.colorControlActivated);
-            int z6 = AbstractC5192a.z(this, com.talabat.R.attr.colorOnSurface);
-            int z10 = AbstractC5192a.z(this, com.talabat.R.attr.colorSurface);
+            int z5 = AbstractC5192a.z(this, com.sanad.R.attr.colorControlActivated);
+            int z6 = AbstractC5192a.z(this, com.sanad.R.attr.colorOnSurface);
+            int z10 = AbstractC5192a.z(this, com.sanad.R.attr.colorSurface);
             this.f12438e = new ColorStateList(f12437g, new int[]{AbstractC5192a.I(1.0f, z10, z5), AbstractC5192a.I(0.54f, z10, z6), AbstractC5192a.I(0.38f, z10, z6), AbstractC5192a.I(0.38f, z10, z6)});
         }
         return this.f12438e;

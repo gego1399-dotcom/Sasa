@@ -57,7 +57,7 @@ import com.huawei.hms.android.SystemUtils;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.incognia.PaymentMethod;
 import com.pichillilorenzo.flutter_inappwebview_android.credential_database.URLCredentialContract;
-import com.talabat.R;
+import com.sanad.R;
 import dk.S;
 import fa.AbstractC3286a;
 import h0.C3474b;

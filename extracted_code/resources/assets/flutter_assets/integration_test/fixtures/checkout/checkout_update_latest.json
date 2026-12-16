@@ -10,7 +10,7 @@
             "total": null,
             "stickyBanner": null,
             "lazyFooter": {
-                "url": "https://api.talabat.com/incentives-discovery/bff/v1/footer/cart",
+                "url": "https://api.sanad.com/incentives-discovery/bff/v1/footer/cart",
                 "data": {
                     "appliedDiscount": "0.00",
                     "areaId": 1244,
@@ -35,20 +35,20 @@
                     "linkDescription": "Read more about fees",
                     "title": "Our fees explained",
                     "description": "",
-                    "url": "https://blog.talabat.com/feesfaqs",
+                    "url": "https://blog.sanad.com/feesfaqs",
                     "urlText": "Read about fees",
                     "gotItCta": "Got it",
                     "fees": [
                         {
                             "icon": "delivery_fee.svg",
-                            "icon_marshmallow": "dsDeliveryBikeTalabat",
+                            "icon_marshmallow": "dsDeliveryBikeSanad",
                             "description": "This is based on how far you are from the store or restaurant. The closer you are, the lower the fee.",
                             "title": "Delivery fee",
                             "feeType": "DeliveryFee"
                         },
                         {
                             "icon": "service_fee.svg",
-                            "icon_marshmallow": "dsOnlyOnTalabatSpotIcon",
+                            "icon_marshmallow": "dsOnlyOnSanadSpotIcon",
                             "description": "This is 5% of the total order before discounts, and is capped at AED 3.90 with a minimum of AED 0.90. This fee helps to continue to provide a great experience.",
                             "title": "Service fee",
                             "feeType": "ServiceFee"
@@ -61,7 +61,7 @@
             },
             "tProBanner": null,
             "topBanner": {
-                "url": "https://api.talabat.com/pro/v1/bff/AE/banners/dynamic-banner/topPaymentSummary",
+                "url": "https://api.sanad.com/pro/v1/bff/AE/banners/dynamic-banner/topPaymentSummary",
                 "data": {
                     "pro_benefits": {
                         "booster_deal": {
@@ -1249,9 +1249,9 @@
         "orderConfirmation": {
             "timer": 6,
             "sectionTitle": "One last check...",
-            "icon": "dsTalabatMobileAppSpotIcon",
+            "icon": "dsSanadMobileAppSpotIcon",
             "sectionLoadingTitle": "Placing your order...",
-            "loadingIcon": "dsTalabatMobileAppSpotIcon",
+            "loadingIcon": "dsSanadMobileAppSpotIcon",
             "modifyTextStr": "Edit order",
             "proceedTextStr": "Looks good"
         }
@@ -1262,7 +1262,7 @@
             "slug": "",
             "status": "OPEN",
             "vendorName": "Starbucks",
-            "vendorLogo": "https://images.deliveryhero.io/image/talabat/restaurants/Starbucks-_ResizedLo_637732815247385665.jpg?height=600\u0026webp=1",
+            "vendorLogo": "https://images.deliveryhero.io/image/sanad/restaurants/Starbucks-_ResizedLo_637732815247385665.jpg?height=600\u0026webp=1",
             "shopType": "restaurants",
             "chainId": "637907",
             "verticalId": 0,

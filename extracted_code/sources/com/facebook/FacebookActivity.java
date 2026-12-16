@@ -11,7 +11,7 @@ import androidx.fragment.app.C1292a;
 import androidx.fragment.app.I;
 import androidx.fragment.app.N;
 import androidx.fragment.app.k0;
-import com.talabat.R;
+import com.sanad.R;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
 import java.util.ArrayList;

@@ -3,7 +3,7 @@ package d0;
 import android.content.Context;
 import android.view.ViewGroup;
 import com.google.android.recaptcha.internal.I7;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import kotlin.collections.CollectionsKt;

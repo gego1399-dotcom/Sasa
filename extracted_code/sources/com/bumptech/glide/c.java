@@ -58,7 +58,7 @@ import com.checkout.components.ui.utils.extensions.Utils;
 import com.google.firebase.messaging.C2634d;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.huawei.hms.push.constant.RemoteMessageConst;
-import com.talabat.R;
+import com.sanad.R;
 import d1.L;
 import d9.AbstractC2870b;
 import e0.AbstractC3100d1;

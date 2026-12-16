@@ -38,7 +38,7 @@ public final class C3600d implements Oh.b, io.flutter.plugin.common.d {
     @Override // Oh.b
     public final void onAttachedToEngine(FlutterPlugin$FlutterPluginBinding binding) {
         Intrinsics.d(binding, "binding");
-        this.f46382c = new MethodChannel(binding.f47278c, "com.talabat.flutter/shield_service");
+        this.f46382c = new MethodChannel(binding.f47278c, "com.sanad.flutter/shield_service");
         Context context = binding.f47276a;
         Intrinsics.c(context, "getApplicationContext(...)");
         this.f46381b = context;

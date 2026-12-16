@@ -5,7 +5,7 @@ import android.content.Context;
 import android.view.View;
 import android.view.animation.PathInterpolator;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import e.C3080a;
 
 /* loaded from: classes3.dex */

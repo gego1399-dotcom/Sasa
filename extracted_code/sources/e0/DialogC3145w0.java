@@ -8,7 +8,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
 import android.view.WindowManager;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.UUID;
 import kotlin.NoWhenBranchMatchedException;
 import kotlin.jvm.functions.Function0;

@@ -28,7 +28,7 @@ public final class g0 {
         g0 g0Var2 = new g0("Copy", 1, S.e.f14624b, R.string.copy, R.attr.actionModeCopyDrawable);
         g0 g0Var3 = new g0("Paste", 2, S.e.f14625c, R.string.paste, R.attr.actionModePasteDrawable);
         g0 g0Var4 = new g0("SelectAll", 3, S.e.f14626d, R.string.selectAll, R.attr.actionModeSelectAllDrawable);
-        g0 g0Var5 = new g0("Autofill", 4, S.e.f14627e, Build.VERSION.SDK_INT <= 26 ? com.talabat.R.string.autofill : R.string.autofill, 0);
+        g0 g0Var5 = new g0("Autofill", 4, S.e.f14627e, Build.VERSION.SDK_INT <= 26 ? com.sanad.R.string.autofill : R.string.autofill, 0);
         f11822d = g0Var5;
         g0[] g0VarArr = {g0Var, g0Var2, g0Var3, g0Var4, g0Var5};
         f11823e = g0VarArr;

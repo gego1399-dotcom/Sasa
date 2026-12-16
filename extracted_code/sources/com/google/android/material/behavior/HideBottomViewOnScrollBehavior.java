@@ -11,7 +11,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewPropertyAnimator;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 import zc.AbstractC5415a;

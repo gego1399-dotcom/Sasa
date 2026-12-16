@@ -41,7 +41,7 @@ import com.google.common.util.concurrent.ListenableFuture;
 import com.huawei.hms.adapter.internal.AvailableCode;
 import com.huawei.hms.android.SystemUtils;
 import com.huawei.hms.framework.common.ContainerUtils;
-import com.talabat.R;
+import com.sanad.R;
 import i2.C3655b;
 import j$.net.URLDecoder;
 import java.io.BufferedInputStream;

@@ -6,7 +6,7 @@ import androidx.lifecycle.f0;
 import androidx.lifecycle.i0;
 import ca.C1599a;
 import com.checkout.components.interfaces.uicustomisation.designtoken.DesignTokens;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.jvm.internal.Intrinsics;
 import n7.InterfaceC4343a;
 import n7.InterfaceC4344b;

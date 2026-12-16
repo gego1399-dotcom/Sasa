@@ -10,10 +10,10 @@ import p.C4546d;
 public abstract class a {
 
     /* renamed from: a, reason: collision with root package name */
-    public static final int[] f18711a = {R.attr.theme, com.talabat.R.attr.theme};
+    public static final int[] f18711a = {R.attr.theme, com.sanad.R.attr.theme};
 
     /* renamed from: b, reason: collision with root package name */
-    public static final int[] f18712b = {com.talabat.R.attr.materialThemeOverlay};
+    public static final int[] f18712b = {com.sanad.R.attr.materialThemeOverlay};
 
     public static Context a(Context context, AttributeSet attributeSet, int i10, int i11) {
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f18712b, i10, i11);

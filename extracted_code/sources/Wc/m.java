@@ -22,7 +22,7 @@ import android.widget.LinearLayout;
 import androidx.appcompat.widget.AppCompatTextView;
 import com.google.android.material.internal.CheckableImageButton;
 import com.google.android.material.textfield.TextInputLayout;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 import java.util.WeakHashMap;

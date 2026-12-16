@@ -16,7 +16,7 @@ import android.widget.LinearLayout;
 import android.widget.RadioButton;
 import android.widget.TextView;
 import com.google.android.gms.auth.api.signin.internal.i;
-import com.talabat.R;
+import com.sanad.R;
 import k.AbstractC3997a;
 import q.m;
 import q.x;

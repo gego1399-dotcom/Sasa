@@ -23,7 +23,7 @@ import android.webkit.WebSettings;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
-import com.talabat.R;
+import com.sanad.R;
 import io.sentry.SentryBaseEvent;
 import java.util.Arrays;
 import java.util.HashSet;

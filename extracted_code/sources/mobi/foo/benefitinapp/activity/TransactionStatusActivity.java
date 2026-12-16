@@ -8,7 +8,7 @@ import android.content.Context;
 import android.os.Bundle;
 import android.widget.ImageView;
 import android.widget.TextView;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes4.dex */
 public class TransactionStatusActivity extends Activity {

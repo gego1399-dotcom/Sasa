@@ -42,7 +42,7 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import com.google.firebase.messaging.ServiceStarter;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import e.C3080a;
 import j0.f;
 import java.lang.ref.WeakReference;

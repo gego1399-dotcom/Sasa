@@ -18,7 +18,7 @@ import com.checkout.components.interfaces.model.rememberme.HintType;
 import com.huawei.hms.adapter.internal.AvailableCode;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.oppwa.mobile.connect.BuildConfig;
-import com.talabat.R;
+import com.sanad.R;
 import d1.C2836g;
 import java.util.Iterator;
 import kotlin.Unit;

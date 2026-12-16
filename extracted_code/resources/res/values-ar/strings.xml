@@ -520,9 +520,9 @@
     <string name="tagmanager_preview_dialog_button">متابعة</string>
     <string name="tagmanager_preview_dialog_message">تم تحديث وضع المعاينة.</string>
     <string name="tagmanager_preview_dialog_title">معاينة</string>
-    <string name="talabat_app_name">طلبات</string>
-    <string name="talabatgo_channel_desc">تتبع طلبك مع خدمة التوصيل الأسرع.</string>
-    <string name="talabatgo_channel_name">طلبات جو</string>
+    <string name="sanad_app_name">طلبات</string>
+    <string name="sanadgo_channel_desc">تتبع طلبك مع خدمة التوصيل الأسرع.</string>
+    <string name="sanadgo_channel_name">طلبات جو</string>
     <string name="template_percent">%1$d في المئة.</string>
     <string name="tooltip_description">تلميح</string>
     <string name="tooltip_label">إظهار التلميح</string>

@@ -61,7 +61,7 @@ import com.google.android.gms.internal.measurement.J2;
 import com.google.android.gms.internal.measurement.K2;
 import com.google.android.gms.internal.measurement.P2;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3474b;
 import h0.C3497m0;
 import h0.C3498n;

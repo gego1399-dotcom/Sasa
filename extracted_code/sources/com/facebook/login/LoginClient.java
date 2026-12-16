@@ -20,7 +20,7 @@ import com.facebook.AccessToken;
 import com.facebook.AuthenticationToken;
 import com.facebook.CustomTabMainActivity;
 import com.oppwa.mobile.connect.checkout.uicomponent.UiComponentContainer;
-import com.talabat.R;
+import com.sanad.R;
 import io.sentry.util.g;
 import java.util.ArrayList;
 import java.util.Date;

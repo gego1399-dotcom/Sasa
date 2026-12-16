@@ -8,7 +8,7 @@ import com.deliveryhero.perseus.data.local.PerseusUserLocalDataStoreImpl;
 import com.google.android.gms.common.internal.Preconditions;
 import com.oppwa.mobile.connect.checkout.uicomponent.UiComponentContainer;
 import com.shakebugs.shake.chat.ChatNotification;
-import com.talabat.R;
+import com.sanad.R;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.File;

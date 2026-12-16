@@ -41,7 +41,7 @@ public class d implements Oh.b, io.flutter.plugin.common.d, Ph.a {
 
     @Override // Oh.b
     public final void onAttachedToEngine(FlutterPlugin$FlutterPluginBinding flutterPlugin$FlutterPluginBinding) {
-        MethodChannel methodChannel = new MethodChannel(flutterPlugin$FlutterPluginBinding.f47278c, "com.talabat.sign_in_with_facebook");
+        MethodChannel methodChannel = new MethodChannel(flutterPlugin$FlutterPluginBinding.f47278c, "com.sanad.sign_in_with_facebook");
         this.f50712c = methodChannel;
         methodChannel.b(this);
     }

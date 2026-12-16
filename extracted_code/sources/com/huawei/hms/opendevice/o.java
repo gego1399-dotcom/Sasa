@@ -7,7 +7,7 @@ import android.util.Log;
 import com.adjust.sdk.Constants;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.IOUtils;
-import com.talabat.R;
+import com.sanad.R;
 import java.io.BufferedWriter;
 import java.io.File;
 import java.io.FileOutputStream;

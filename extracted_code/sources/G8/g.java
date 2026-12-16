@@ -32,7 +32,7 @@ public final class g implements AcceptedCardSchemes, AcceptedCardTypes {
     public g(CardholderNamePosition displayCardholderName, DisplayCvvConfiguration displayCvvConfiguration, int i10) {
         displayCardholderName = (i10 & 1) != 0 ? CardholderNamePosition.TOP : displayCardholderName;
         displayCvvConfiguration = (i10 & 2) != 0 ? DisplayCvvConfiguration.SHOW : displayCvvConfiguration;
-        String str = (i10 & 32) != 0 ? null : "Talabat";
+        String str = (i10 & 32) != 0 ? null : "Sanad";
         Intrinsics.d(displayCardholderName, "displayCardholderName");
         Intrinsics.d(displayCvvConfiguration, "displayCvvConfiguration");
         this.f5602a = displayCardholderName;

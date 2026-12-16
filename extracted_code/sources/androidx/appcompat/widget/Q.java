@@ -6,7 +6,7 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.ViewTreeObserver;
 import android.widget.ListAdapter;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public final class Q extends J0 implements T {

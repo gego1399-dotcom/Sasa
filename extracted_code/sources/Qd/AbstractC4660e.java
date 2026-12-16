@@ -43,7 +43,7 @@ import com.checkout.components.ui.model.CardScheme;
 import com.checkout.components.ui.utils.extensions.Utils;
 import com.google.android.recaptcha.internal.C2565v3;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3474b;
 import h0.C3497m0;
 import h0.C3498n;

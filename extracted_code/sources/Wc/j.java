@@ -14,7 +14,7 @@ import android.widget.EditText;
 import android.widget.Spinner;
 import com.google.android.material.textfield.TextInputLayout;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 import zc.AbstractC5415a;
 

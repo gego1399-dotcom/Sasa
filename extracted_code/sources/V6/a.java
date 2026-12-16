@@ -8,7 +8,7 @@ import android.graphics.drawable.Drawable;
 import android.view.ViewGroup;
 import android.view.ViewTreeObserver;
 import android.widget.ImageView;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 
 /* loaded from: classes3.dex */

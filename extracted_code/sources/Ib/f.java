@@ -8,7 +8,7 @@ import android.util.Log;
 import com.google.android.gms.common.GooglePlayServicesUtil;
 import com.google.android.gms.common.util.DeviceProperties;
 import com.google.android.gms.common.wrappers.Wrappers;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Locale;
 import y.U;
 

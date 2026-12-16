@@ -12,7 +12,7 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.lifecycle.InterfaceC1349x;
-import com.talabat.R;
+import com.sanad.R;
 import dl.C3049j0;
 import h0.AbstractC3510v;
 import h0.C3505q0;

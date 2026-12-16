@@ -53,7 +53,7 @@ import com.google.android.gms.internal.auth.AbstractC2083t;
 import com.google.android.gms.internal.measurement.AbstractC2205j0;
 import com.huawei.hms.adapter.internal.BaseCode;
 import com.huawei.hms.android.SystemUtils;
-import com.talabat.R;
+import com.sanad.R;
 import d1.AbstractC2837h;
 import d1.AbstractC2842m;
 import d1.C2834e;

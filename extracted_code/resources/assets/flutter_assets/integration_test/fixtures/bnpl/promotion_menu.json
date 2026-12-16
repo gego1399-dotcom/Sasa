@@ -172,14 +172,14 @@
         "text": "Order today, pay in 30 days",
         "amount": "200",
         "currency": "AED",
-        "leading": "https://images.dhmedia.io/image/talabat/fintech/lending/payLaterWithCardHourglass.svg",
+        "leading": "https://images.dhmedia.io/image/sanad/fintech/lending/payLaterWithCardHourglass.svg",
         "trailing": "@dsChevronForward",
         "color": "@secondary100",
-        "background": "https://images.dhmedia.io/image/talabat/fintech/lending/back_imperfect_background.svg",
-        "url": "talabat://bnpl-campaign?eventOrigin=menu_footer_banner&shopId=661062"
+        "background": "https://images.dhmedia.io/image/sanad/fintech/lending/back_imperfect_background.svg",
+        "url": "sanad://bnpl-campaign?eventOrigin=menu_footer_banner&shopId=661062"
       },
       "metadata": {
-        "url": "talabat://bnpl-campaign?eventOrigin=menu_footer_banner&shopId=661062",
+        "url": "sanad://bnpl-campaign?eventOrigin=menu_footer_banner&shopId=661062",
         "tracking": {
           "on_load_events": [
             {

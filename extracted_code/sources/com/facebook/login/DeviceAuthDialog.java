@@ -33,7 +33,7 @@ import com.facebook.FacebookRequestError;
 import com.facebook.login.DeviceAuthDialog;
 import com.facebook.login.LoginClient;
 import com.google.android.gms.auth.api.signin.internal.i;
-import com.talabat.R;
+import com.sanad.R;
 import de.C2960k;
 import gf.EnumC3373a;
 import io.sentry.protocol.User;

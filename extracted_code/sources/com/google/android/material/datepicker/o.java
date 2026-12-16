@@ -6,7 +6,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Calendar;
 
 /* loaded from: classes3.dex */

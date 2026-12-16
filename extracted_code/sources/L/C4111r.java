@@ -24,7 +24,7 @@ import androidx.appcompat.widget.ActionBarContextView;
 import androidx.appcompat.widget.InterfaceC1237k0;
 import androidx.appcompat.widget.o1;
 import androidx.appcompat.widget.p1;
-import com.talabat.R;
+import com.sanad.R;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
 import org.chromium.net.impl.JavaUploadDataSinkBase;

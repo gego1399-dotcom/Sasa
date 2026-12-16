@@ -5,7 +5,7 @@ import android.graphics.Bitmap;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.RatingBar;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public final class F extends RatingBar {

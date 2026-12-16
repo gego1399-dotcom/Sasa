@@ -8,7 +8,7 @@ import android.view.Gravity;
 import android.view.View;
 import android.view.WindowManager;
 import android.widget.PopupWindow;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public class u {

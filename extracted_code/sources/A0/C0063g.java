@@ -3,7 +3,7 @@ package A0;
 import android.content.Context;
 import android.os.Build;
 import androidx.compose.ui.platform.AndroidComposeView;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.Unit;
 
 /* renamed from: A0.g, reason: case insensitive filesystem */

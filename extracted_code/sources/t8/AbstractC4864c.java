@@ -12,7 +12,7 @@ import com.checkout.components.interfaces.localisation.ComponentTranslationKey;
 import com.checkout.components.interfaces.localisation.Locale;
 import com.checkout.components.interfaces.model.PaymentMethodName;
 import com.checkout.components.interfaces.model.Phone;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.List;
 import java.util.Map;
 import kotlin.Lazy;

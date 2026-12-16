@@ -6,7 +6,7 @@
     android:compileSdkVersionCodename="16"
     android:requiredSplitTypes="base__abi,base__density"
     android:splitTypes=""
-    package="com.talabat"
+    package="com.sanad"
     platformBuildVersionCode="36"
     platformBuildVersionName="16">
     <uses-sdk
@@ -238,22 +238,22 @@
     <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <permission
-        android:name="com.talabat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:name="com.sanad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature"/>
-    <uses-permission android:name="com.talabat.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.sanad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <permission
-        android:name="com.talabat.permission.PROCESS_PUSH_MSG"
-        android:protectionLevel="signature"/>
-    <permission
-        android:name="com.talabat.permission.PUSH_PROVIDER"
+        android:name="com.sanad.permission.PROCESS_PUSH_MSG"
         android:protectionLevel="signature"/>
     <permission
-        android:name="com.talabat.permission.PUSH_WRITE_PROVIDER"
+        android:name="com.sanad.permission.PUSH_PROVIDER"
         android:protectionLevel="signature"/>
-    <uses-permission android:name="com.talabat.permission.PROCESS_PUSH_MSG"/>
-    <uses-permission android:name="com.talabat.permission.PUSH_PROVIDER"/>
+    <permission
+        android:name="com.sanad.permission.PUSH_WRITE_PROVIDER"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.sanad.permission.PROCESS_PUSH_MSG"/>
+    <uses-permission android:name="com.sanad.permission.PUSH_PROVIDER"/>
     <application
-        android:label="@string/talabat_app_name"
+        android:label="@string/sanad_app_name"
         android:icon="@mipmap/ic_launcher"
         android:name="com.pairip.application.Application"
         android:noHistory="true"
@@ -266,7 +266,7 @@
         android:requestLegacyExternalStorage="false">
         <activity
             android:theme="@style/FlutterSplashTheme"
-            android:name="com.talabat.FlutterLandingScreen"
+            android:name="com.sanad.FlutterLandingScreen"
             android:exported="true"
             android:taskAffinity=""
             android:launchMode="singleTop"
@@ -281,10 +281,10 @@
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data
-                    android:scheme="talabat"
+                    android:scheme="sanad"
                     android:host="*"/>
                 <data
-                    android:scheme="talabatweb"
+                    android:scheme="sanadweb"
                     android:host="*"/>
             </intent-filter>
             <intent-filter android:autoVerify="true">
@@ -293,71 +293,71 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/kuwait"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/bahrain"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ksa"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/oman"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/uae"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/qatar"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/egypt"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/jordan"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/iraq"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ar/kuwait"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ar/bahrain"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ar/ksa"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ar/oman"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ar/qatar"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ar/uae"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ar/egypt"/>
                 <data
                     android:scheme="https"
-                    android:host="www.talabat.com"
+                    android:host="www.sanad.com"
                     android:pathPrefix="/ar/jordan"/>
             </intent-filter>
             <intent-filter android:autoVerify="true">
@@ -366,7 +366,7 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data
                     android:scheme="https"
-                    android:host="talabat.go.link"/>
+                    android:host="sanad.go.link"/>
             </intent-filter>
             <meta-data
                 android:name="flutter_deeplinking_enabled"
@@ -374,12 +374,12 @@
         </activity>
         <activity-alias
             android:theme="@style/FlutterSplashTheme"
-            android:label="@string/talabat_app_name"
+            android:label="@string/sanad_app_name"
             android:icon="@mipmap/ic_launcher_kuwait"
-            android:name="com.talabat.MainActivityKuwait"
+            android:name="com.sanad.MainActivityKuwait"
             android:enabled="false"
             android:exported="true"
-            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:targetActivity="com.sanad.FlutterLandingScreen"
             android:roundIcon="@mipmap/ic_launcher_kuwait_round">
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
@@ -391,12 +391,12 @@
         </activity-alias>
         <activity-alias
             android:theme="@style/FlutterSplashTheme"
-            android:label="@string/talabat_app_name"
+            android:label="@string/sanad_app_name"
             android:icon="@mipmap/ic_launcher_uae"
-            android:name="com.talabat.MainActivityUae"
+            android:name="com.sanad.MainActivityUae"
             android:enabled="false"
             android:exported="true"
-            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:targetActivity="com.sanad.FlutterLandingScreen"
             android:roundIcon="@mipmap/ic_launcher_uae_round">
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
@@ -408,12 +408,12 @@
         </activity-alias>
         <activity-alias
             android:theme="@style/FlutterSplashTheme"
-            android:label="@string/talabat_app_name"
+            android:label="@string/sanad_app_name"
             android:icon="@mipmap/ic_launcher_bahrain"
-            android:name="com.talabat.MainActivityBahrain"
+            android:name="com.sanad.MainActivityBahrain"
             android:enabled="false"
             android:exported="true"
-            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:targetActivity="com.sanad.FlutterLandingScreen"
             android:roundIcon="@mipmap/ic_launcher_bahrain_round">
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
@@ -425,12 +425,12 @@
         </activity-alias>
         <activity-alias
             android:theme="@style/FlutterSplashTheme"
-            android:label="@string/talabat_app_name"
+            android:label="@string/sanad_app_name"
             android:icon="@mipmap/ic_launcher_qatar"
-            android:name="com.talabat.MainActivityQatar"
+            android:name="com.sanad.MainActivityQatar"
             android:enabled="false"
             android:exported="true"
-            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:targetActivity="com.sanad.FlutterLandingScreen"
             android:roundIcon="@mipmap/ic_launcher_qatar_round">
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
@@ -442,12 +442,12 @@
         </activity-alias>
         <activity-alias
             android:theme="@style/FlutterSplashTheme"
-            android:label="@string/talabat_app_name"
+            android:label="@string/sanad_app_name"
             android:icon="@mipmap/ic_launcher_ramadan"
-            android:name="com.talabat.MainActivityRamadan"
+            android:name="com.sanad.MainActivityRamadan"
             android:enabled="false"
             android:exported="true"
-            android:targetActivity="com.talabat.FlutterLandingScreen"
+            android:targetActivity="com.sanad.FlutterLandingScreen"
             android:roundIcon="@mipmap/ic_launcher_ramadan_round">
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
@@ -459,12 +459,12 @@
         </activity-alias>
         <activity-alias
             android:theme="@style/FlutterSplashTheme"
-            android:label="@string/talabat_app_name"
+            android:label="@string/sanad_app_name"
             android:icon="@mipmap/ic_launcher"
-            android:name="com.talabat.MainActivityDefault"
+            android:name="com.sanad.MainActivityDefault"
             android:enabled="true"
             android:exported="true"
-            android:targetActivity="com.talabat.FlutterLandingScreen">
+            android:targetActivity="com.sanad.FlutterLandingScreen">
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
                 android:resource="@style/FlutterNormalTheme"/>
@@ -500,7 +500,7 @@
             </intent-filter>
         </receiver>
         <service
-            android:name="com.talabat.TalabatFirebaseMessagingService"
+            android:name="com.sanad.SanadFirebaseMessagingService"
             android:exported="false">
             <intent-filter>
                 <action android:name="com.google.firebase.MESSAGING_EVENT"/>
@@ -536,7 +536,7 @@
         <provider
             android:name="com.pichillilorenzo.flutter_inappwebview_android.InAppWebViewFileProvider"
             android:exported="false"
-            android:authorities="com.talabat.flutter_inappwebview_android.fileprovider"
+            android:authorities="com.sanad.flutter_inappwebview_android.fileprovider"
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
@@ -562,12 +562,12 @@
         <provider
             android:name="androidx.startup.InitializationProvider"
             android:exported="false"
-            android:authorities="com.talabat.androidx-startup">
+            android:authorities="com.sanad.androidx-startup">
             <meta-data
                 android:name="com.deliveryhero.adtechsdk.video.VideoModuleInitializer"
                 android:value="androidx.startup"/>
             <meta-data
-                android:name="com.talabat.performance.kit.appstartup.AppStartupInitializer"
+                android:name="com.sanad.performance.kit.appstartup.AppStartupInitializer"
                 android:value="androidx.startup"/>
             <meta-data
                 android:name="com.google.maps.android.utils.attribution.AttributionIdInitializer"
@@ -647,7 +647,7 @@
         <provider
             android:name="io.flutter.plugins.imagepicker.ImagePickerFileProvider"
             android:exported="false"
-            android:authorities="com.talabat.flutter.image_provider"
+            android:authorities="com.sanad.flutter.image_provider"
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
@@ -665,7 +665,7 @@
                 android:value=""/>
         </service>
         <service
-            android:name="com.talabat.live_activity_plugin.LiveNotificationService"
+            android:name="com.sanad.live_activity_plugin.LiveNotificationService"
             android:exported="false"
             android:foregroundServiceType="specialUse">
             <property
@@ -674,14 +674,14 @@
         </service>
         <activity
             android:theme="@style/Base.Theme"
-            android:name="com.talabat.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity"
+            android:name="com.sanad.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity"
             android:exported="false"
             android:taskAffinity=""
             android:launchMode="singleTop"/>
         <provider
             android:name="dev.fluttercommunity.plus.share.ShareFileProvider"
             android:exported="false"
-            android:authorities="com.talabat.flutter.share_provider"
+            android:authorities="com.sanad.flutter.share_provider"
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
@@ -758,7 +758,7 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data
                     android:scheme="fbconnect"
-                    android:host="cct.com.talabat"/>
+                    android:host="cct.com.sanad"/>
             </intent-filter>
         </activity>
         <service
@@ -770,7 +770,7 @@
             android:exported="true"
             android:noHistory="true">
             <intent-filter>
-                <data android:scheme="tagmanager.c.com.talabat"/>
+                <data android:scheme="tagmanager.c.com.sanad"/>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
@@ -785,7 +785,7 @@
             <intent-filter>
                 <data
                     android:scheme="@string/oppwa_scheme"
-                    android:host="com.talabat.result"/>
+                    android:host="com.sanad.result"/>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
@@ -808,7 +808,7 @@
             <intent-filter>
                 <data
                     android:scheme="@string/oppwa_scheme"
-                    android:host="com.talabat.cashapppay.result"/>
+                    android:host="com.sanad.cashapppay.result"/>
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
@@ -822,7 +822,7 @@
         <provider
             android:name="com.oppwa.mobile.connect.provider.OppwaInitProvider"
             android:exported="false"
-            android:authorities="com.talabat.oppwa.init.provider"/>
+            android:authorities="com.sanad.oppwa.init.provider"/>
         <activity
             android:theme="@android:style/Theme.Translucent.NoTitleBar"
             android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
@@ -881,7 +881,7 @@
                 <data
                     android:scheme="cko-redirect"
                     android:host="redirect-callback"
-                    android:pathPrefix="/com.talabat"/>
+                    android:pathPrefix="/com.sanad"/>
             </intent-filter>
         </activity>
         <activity
@@ -918,7 +918,7 @@
         <provider
             android:name="com.shakebugs.shake.internal.utils.FileProvider"
             android:exported="false"
-            android:authorities="com.talabat.com.shakebugs.shake"
+            android:authorities="com.sanad.com.shakebugs.shake"
             android:grantUriPermissions="true">
             <meta-data
                 android:name="android.support.FILE_PROVIDER_PATHS"
@@ -937,7 +937,7 @@
         <provider
             android:name="com.google.firebase.provider.FirebaseInitProvider"
             android:exported="false"
-            android:authorities="com.talabat.firebaseinitprovider"
+            android:authorities="com.sanad.firebaseinitprovider"
             android:initOrder="100"
             android:directBootAware="true"/>
         <service
@@ -983,11 +983,11 @@
             android:name="org.jetbrains.compose.resources.AndroidContextProvider"
             android:enabled="true"
             android:exported="false"
-            android:authorities="com.talabat.resources.AndroidContextProvider"/>
+            android:authorities="com.sanad.resources.AndroidContextProvider"/>
         <provider
             android:name="com.facebook.internal.FacebookInitProvider"
             android:exported="false"
-            android:authorities="com.talabat.FacebookInitProvider"/>
+            android:authorities="com.sanad.FacebookInitProvider"/>
         <receiver
             android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
             android:exported="false">
@@ -1005,7 +1005,7 @@
         <provider
             android:name="io.sentry.android.core.SentryPerformanceProvider"
             android:exported="false"
-            android:authorities="com.talabat.SentryPerformanceProvider"
+            android:authorities="com.sanad.SentryPerformanceProvider"
             android:initOrder="200"/>
         <activity
             android:name="androidx.compose.ui.tooling.PreviewActivity"
@@ -1048,7 +1048,7 @@
             android:exported="false"/>
         <receiver
             android:name="com.huawei.hms.support.api.push.PushMsgReceiver"
-            android:permission="com.talabat.permission.PROCESS_PUSH_MSG"
+            android:permission="com.sanad.permission.PROCESS_PUSH_MSG"
             android:exported="true"
             android:directBootAware="true">
             <intent-filter>
@@ -1058,7 +1058,7 @@
         </receiver>
         <receiver
             android:name="com.huawei.hms.support.api.push.PushReceiver"
-            android:permission="com.talabat.permission.PROCESS_PUSH_MSG"
+            android:permission="com.sanad.permission.PROCESS_PUSH_MSG"
             android:exported="true"
             android:directBootAware="true">
             <intent-filter>
@@ -1079,10 +1079,10 @@
         </service>
         <provider
             android:name="com.huawei.hms.support.api.push.PushProvider"
-            android:readPermission="com.talabat.permission.PUSH_PROVIDER"
-            android:writePermission="com.talabat.permission.PUSH_WRITE_PROVIDER"
+            android:readPermission="com.sanad.permission.PUSH_PROVIDER"
+            android:writePermission="com.sanad.permission.PUSH_WRITE_PROVIDER"
             android:exported="true"
-            android:authorities="com.talabat.huawei.push.provider"/>
+            android:authorities="com.sanad.huawei.push.provider"/>
         <meta-data
             android:name="com.huawei.hms.client.service.name:push"
             android:value="push:6.7.0.300"/>
@@ -1098,7 +1098,7 @@
         <provider
             android:name="com.huawei.hms.aaid.InitProvider"
             android:exported="false"
-            android:authorities="com.talabat.aaidinitprovider"
+            android:authorities="com.sanad.aaidinitprovider"
             android:initOrder="500"/>
         <meta-data
             android:name="com.huawei.hms.client.service.name:opendevice"
@@ -1109,7 +1109,7 @@
         <provider
             android:name="com.adjust.sdk.SystemLifecycleContentProvider"
             android:exported="false"
-            android:authorities="com.talabat.adjust-lifecycle-provider"/>
+            android:authorities="com.sanad.adjust-lifecycle-provider"/>
         <activity
             android:name="mobi.foo.benefitinapp.activity.TransactionStatusActivity"
             android:screenOrientation="portrait"/>
@@ -1161,14 +1161,14 @@
         <provider
             android:name="com.huawei.agconnect.core.provider.AGConnectInitializeProvider"
             android:exported="false"
-            android:authorities="com.talabat.AGCInitializeProvider"/>
+            android:authorities="com.sanad.AGCInitializeProvider"/>
         <service
             android:name="com.huawei.agconnect.core.ServiceDiscovery"
             android:exported="false"/>
         <provider
             android:name="io.sentry.ndk.SentryNdkPreloadProvider"
             android:exported="false"
-            android:authorities="com.talabat.SentryNdkPreloadProvider"
+            android:authorities="com.sanad.SentryNdkPreloadProvider"
             android:initOrder="2000000000"/>
         <activity
             android:name="com.pairip.licensecheck.LicenseActivity"

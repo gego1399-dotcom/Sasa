@@ -2,7 +2,7 @@ package B9;
 
 import android.content.Context;
 import com.checkout.components.interfaces.localisation.ComponentTranslationKey;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Map;
 
 /* loaded from: classes3.dex */

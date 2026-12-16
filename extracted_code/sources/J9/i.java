@@ -2,7 +2,7 @@ package J9;
 
 import aa.C1138d;
 import com.checkout.components.rememberme.di.DiComponent;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3507s;
 import h0.InterfaceC3500o;
 import kotlin.Lazy;

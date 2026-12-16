@@ -15,7 +15,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 import x8.AbstractC5192a;
 import yc.AbstractC5339a;

@@ -3,7 +3,7 @@
     "cuisines": [
       {
         "id": 102,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/healthy.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/healthy.png",
         "name": "Healthy",
         "slug": "healthy",
         "style": {
@@ -12,7 +12,7 @@
       },
       {
         "id": 351,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/arabic.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/arabic.png",
         "name": "Arabic",
         "slug": "arabic",
         "style": {
@@ -21,7 +21,7 @@
       },
       {
         "id": 1096,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/shawarma.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/shawarma.png",
         "name": "Shawarma",
         "slug": "shawarma",
         "style": {
@@ -30,7 +30,7 @@
       },
       {
         "id": 101,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/grills.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/grills.png",
         "name": "Grills",
         "slug": "grills",
         "style": {
@@ -39,7 +39,7 @@
       },
       {
         "id": 104,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/indian.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/indian.png",
         "name": "Indian",
         "slug": "indian",
         "style": {
@@ -48,7 +48,7 @@
       },
       {
         "id": 89,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/american.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/american.png",
         "name": "American",
         "slug": "american",
         "style": {
@@ -57,7 +57,7 @@
       },
       {
         "id": 763,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fried-chicken.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/fried-chicken.png",
         "name": "Fried Chicken",
         "slug": "fried-chicken",
         "style": {
@@ -66,7 +66,7 @@
       },
       {
         "id": 1116,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/coffee.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/coffee.png",
         "name": "Coffee",
         "slug": "coffee",
         "style": {
@@ -75,7 +75,7 @@
       },
       {
         "id": 112,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/pizza.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/pizza.png",
         "name": "Pizza",
         "slug": "pizza",
         "style": {
@@ -84,7 +84,7 @@
       },
       {
         "id": 93,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/burgers.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/burgers.png",
         "name": "Burgers",
         "slug": "burgers",
         "style": {
@@ -93,7 +93,7 @@
       },
       {
         "id": 115,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/sandwiches.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/sandwiches.png",
         "name": "Sandwiches",
         "slug": "sandwiches",
         "style": {
@@ -102,7 +102,7 @@
       },
       {
         "id": 91,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/breakfast.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/breakfast.png",
         "name": "Breakfast",
         "slug": "breakfast",
         "style": {
@@ -111,7 +111,7 @@
       },
       {
         "id": 109,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/lebanese.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/lebanese.png",
         "name": "Lebanese",
         "slug": "lebanese",
         "style": {
@@ -120,7 +120,7 @@
       },
       {
         "id": 97,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/desserts.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/desserts.png",
         "name": "Desserts",
         "slug": "desserts",
         "style": {
@@ -129,7 +129,7 @@
       },
       {
         "id": 99,
-        "imageUrl": "https://images.deliveryhero.io/image/talabat/vendor-list/cuisines/fast-food.png",
+        "imageUrl": "https://images.deliveryhero.io/image/sanad/vendor-list/cuisines/fast-food.png",
         "name": "Fast Food",
         "slug": "fast-food",
         "style": {

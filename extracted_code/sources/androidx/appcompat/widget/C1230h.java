@@ -2,7 +2,7 @@ package androidx.appcompat.widget;
 
 import android.content.Context;
 import android.view.View;
-import com.talabat.R;
+import com.sanad.R;
 import q.SubMenuC4614C;
 
 /* renamed from: androidx.appcompat.widget.h, reason: case insensitive filesystem */

@@ -36,7 +36,7 @@ public class a extends AppCompatTextView {
     @Override // androidx.appcompat.widget.AppCompatTextView, android.widget.TextView
     public void setTextAppearance(Context context, int i10) {
         super.setTextAppearance(context, i10);
-        if (d.J(context, com.talabat.R.attr.textAppearanceLineHeightEnabled, true)) {
+        if (d.J(context, com.sanad.R.attr.textAppearanceLineHeightEnabled, true)) {
             TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(i10, AbstractC5339a.u);
             int a2 = a(getContext(), obtainStyledAttributes, 1, 2);
             obtainStyledAttributes.recycle();
@@ -49,7 +49,7 @@ public class a extends AppCompatTextView {
     public a(Context context, AttributeSet attributeSet, int i10) {
         super(Yc.a.a(context, attributeSet, i10, 0), attributeSet, i10);
         Context context2 = getContext();
-        if (d.J(context2, com.talabat.R.attr.textAppearanceLineHeightEnabled, true)) {
+        if (d.J(context2, com.sanad.R.attr.textAppearanceLineHeightEnabled, true)) {
             Resources.Theme theme = context2.getTheme();
             int[] iArr = AbstractC5339a.f58512v;
             TypedArray obtainStyledAttributes = theme.obtainStyledAttributes(attributeSet, iArr, i10, 0);

@@ -17,7 +17,7 @@ import ci.C1624g;
 import ci.C1632k;
 import com.google.firebase.messaging.ServiceStarter;
 import com.google.maps.android.ui.RotationLayout;
-import com.talabat.R;
+import com.sanad.R;
 import dc.C2914i0;
 import de.C2959j;
 import ef.C3210b;

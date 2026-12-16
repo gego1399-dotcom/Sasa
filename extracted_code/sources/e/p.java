@@ -12,7 +12,7 @@ import androidx.lifecycle.C1351z;
 import androidx.lifecycle.EnumC1342p;
 import androidx.lifecycle.InterfaceC1349x;
 import androidx.lifecycle.Z;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.Lazy;
 import kotlin.LazyKt;
 import kotlin.jvm.functions.Function0;

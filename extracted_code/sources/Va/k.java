@@ -21,7 +21,7 @@ import com.facebook.login.KatanaProxyLoginMethodHandler;
 import com.facebook.login.LoginClient;
 import com.facebook.login.LoginMethodHandler;
 import com.facebook.login.WebViewLoginMethodHandler;
-import com.talabat.R;
+import com.sanad.R;
 import i.AbstractC3615b;
 import io.sentry.SentryBaseEvent;
 import java.util.ArrayList;

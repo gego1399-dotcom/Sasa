@@ -58,7 +58,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new a());
         } catch (Exception e11) {
-            Log.e(TAG, "Error registering plugin app_icon_switcher, com.talabat.app_icon_switcher.AppIconSwitcherPlugin", e11);
+            Log.e(TAG, "Error registering plugin app_icon_switcher, com.sanad.app_icon_switcher.AppIconSwitcherPlugin", e11);
         }
         try {
             cVar.f8091d.a(new C3376a());
@@ -78,7 +78,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new Og.c());
         } catch (Exception e15) {
-            Log.e(TAG, "Error registering plugin benefit_pay, com.talabat.benefit_pay.BenefitPayPlugin", e15);
+            Log.e(TAG, "Error registering plugin benefit_pay, com.sanad.benefit_pay.BenefitPayPlugin", e15);
         }
         try {
             cVar.f8091d.a(new BrazePlugin());
@@ -88,7 +88,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new Pg.a());
         } catch (Exception e17) {
-            Log.e(TAG, "Error registering plugin card_tokenization, com.talabat.card_tokenization.CardTokenizationPlugin", e17);
+            Log.e(TAG, "Error registering plugin card_tokenization, com.sanad.card_tokenization.CardTokenizationPlugin", e17);
         }
         try {
             cVar.f8091d.a(new d());
@@ -103,7 +103,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new i());
         } catch (Exception e20) {
-            Log.e(TAG, "Error registering plugin device_info_plugin, com.talabat.device_info_plugin.DeviceInfoPlugin", e20);
+            Log.e(TAG, "Error registering plugin device_info_plugin, com.sanad.device_info_plugin.DeviceInfoPlugin", e20);
         }
         try {
             cVar.f8091d.a(new C5113a());
@@ -178,7 +178,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new b());
         } catch (Exception e35) {
-            Log.e(TAG, "Error registering plugin google_pay, com.talabat.googlepay.GooglePayPlugin", e35);
+            Log.e(TAG, "Error registering plugin google_pay, com.sanad.googlepay.GooglePayPlugin", e35);
         }
         try {
             cVar.f8091d.a(new di.c());
@@ -193,7 +193,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new Xg.b());
         } catch (Exception e38) {
-            Log.e(TAG, "Error registering plugin hyper_pay, com.talabat.hyper_pay.HyperPayPlugin", e38);
+            Log.e(TAG, "Error registering plugin hyper_pay, com.sanad.hyper_pay.HyperPayPlugin", e38);
         }
         try {
             cVar.f8091d.a(new p());
@@ -228,7 +228,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new Yg.e());
         } catch (Exception e45) {
-            Log.e(TAG, "Error registering plugin live_activity_plugin, com.talabat.live_activity_plugin.LiveNotificationPlugin", e45);
+            Log.e(TAG, "Error registering plugin live_activity_plugin, com.sanad.live_activity_plugin.LiveNotificationPlugin", e45);
         }
         try {
             cVar.f8091d.a(new Bh.a());
@@ -243,7 +243,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new Zg.b());
         } catch (Exception e48) {
-            Log.e(TAG, "Error registering plugin mobile_services_type, com.talabat.mobile_services_type.MobileServicesTypePlugin", e48);
+            Log.e(TAG, "Error registering plugin mobile_services_type, com.sanad.mobile_services_type.MobileServicesTypePlugin", e48);
         }
         try {
             cVar.f8091d.a(new C5207c());
@@ -263,12 +263,12 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new C1153b());
         } catch (Exception e52) {
-            Log.e(TAG, "Error registering plugin payment_native_storage, com.talabat.payment_native_storage.PaymentNativeStoragePlugin", e52);
+            Log.e(TAG, "Error registering plugin payment_native_storage, com.sanad.payment_native_storage.PaymentNativeStoragePlugin", e52);
         }
         try {
             cVar.f8091d.a(new g());
         } catch (Exception e53) {
-            Log.e(TAG, "Error registering plugin performance_flutter_kit, com.talabat.performance.kit.PerformanceFlutterKitPlugin", e53);
+            Log.e(TAG, "Error registering plugin performance_flutter_kit, com.sanad.performance.kit.PerformanceFlutterKitPlugin", e53);
         }
         try {
             cVar.f8091d.a(new A5.c());
@@ -278,7 +278,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new fh.i());
         } catch (Exception e55) {
-            Log.e(TAG, "Error registering plugin perseus_analytics, com.talabat.perseus.PerseusAnalyticsPlugin", e55);
+            Log.e(TAG, "Error registering plugin perseus_analytics, com.sanad.perseus.PerseusAnalyticsPlugin", e55);
         }
         try {
             cVar.f8091d.a(new fg.a());
@@ -303,7 +303,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new gh.d());
         } catch (Exception e60) {
-            Log.e(TAG, "Error registering plugin secure_payment_redirection, com.talabat.secure_payment_redirection.SecurePaymentRedirectionPlugin", e60);
+            Log.e(TAG, "Error registering plugin secure_payment_redirection, com.sanad.secure_payment_redirection.SecurePaymentRedirectionPlugin", e60);
         }
         try {
             cVar.f8091d.a(new SentryFlutterPlugin());
@@ -328,7 +328,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new C3600d());
         } catch (Exception e65) {
-            Log.e(TAG, "Error registering plugin shield_service_plugin, com.talabat.shield.ShieldServicePlugin", e65);
+            Log.e(TAG, "Error registering plugin shield_service_plugin, com.sanad.shield.ShieldServicePlugin", e65);
         }
         try {
             cVar.f8091d.a(new C4489a());
@@ -338,7 +338,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new kh.d());
         } catch (Exception e67) {
-            Log.e(TAG, "Error registering plugin sign_in_with_facebook, com.talabat.sign_in_with_facebook.SignInWithFacebookPlugin", e67);
+            Log.e(TAG, "Error registering plugin sign_in_with_facebook, com.sanad.sign_in_with_facebook.SignInWithFacebookPlugin", e67);
         }
         try {
             cVar.f8091d.a(new eg.g());
@@ -353,12 +353,12 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new r());
         } catch (Exception e70) {
-            Log.e(TAG, "Error registering plugin talabat_video_player_android, io.flutter.plugins.talabatvideoplayer.TlbVideoPlayerPlugin", e70);
+            Log.e(TAG, "Error registering plugin sanad_video_player_android, io.flutter.plugins.sanadvideoplayer.TlbVideoPlayerPlugin", e70);
         }
         try {
             cVar.f8091d.a(new j());
         } catch (Exception e71) {
-            Log.e(TAG, "Error registering plugin token_secure_storage, com.talabat.token_secure_storage.TokenSecureStoragePlugin", e71);
+            Log.e(TAG, "Error registering plugin token_secure_storage, com.sanad.token_secure_storage.TokenSecureStoragePlugin", e71);
         }
         try {
             cVar.f8091d.a(new v0());
@@ -388,7 +388,7 @@ public final class GeneratedPluginRegistrant {
         try {
             cVar.f8091d.a(new C4257a());
         } catch (Exception e77) {
-            Log.e(TAG, "Error registering plugin zaincash, com.talabat.zaincash.ZaincashPlugin", e77);
+            Log.e(TAG, "Error registering plugin zaincash, com.sanad.zaincash.ZaincashPlugin", e77);
         }
     }
 }

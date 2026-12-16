@@ -226,7 +226,7 @@ public abstract class AbstractActivityC4104k extends N implements InterfaceC4105
                 }
             }
             Configuration t9 = LayoutInflaterFactory2C4082A.t(context, C9, p10, configuration, true);
-            C4546d c4546d = new C4546d(context, com.talabat.R.style.Theme_AppCompat_Empty);
+            C4546d c4546d = new C4546d(context, com.sanad.R.style.Theme_AppCompat_Empty);
             c4546d.a(t9);
             try {
                 if (context.getTheme() != null) {

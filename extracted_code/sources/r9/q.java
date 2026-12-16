@@ -9,7 +9,7 @@ import com.checkout.components.interfaces.uicustomisation.designtoken.DesignToke
 import com.checkout.components.paymentmethods.core.savedcard.model.SavedCardRowItem;
 import com.checkout.components.paymentmethods.core.savedcard.model.SchemeImageStyle;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 import dl.AbstractC3026C;
 import dl.J;
 import dl.W;

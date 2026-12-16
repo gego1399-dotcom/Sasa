@@ -25,7 +25,7 @@ public final class j {
         jVar.getClass();
         Intrinsics.d(binaryMessenger, "binaryMessenger");
         String concat = "".length() > 0 ? ".".concat("") : "";
-        String p10 = C.p("dev.flutter.pigeon.com.talabat.performance.kit.StabilityApi.isCrashedLastRun", concat);
+        String p10 = C.p("dev.flutter.pigeon.com.sanad.performance.kit.StabilityApi.isCrashedLastRun", concat);
         Lazy lazy = f23148b;
         Object obj = null;
         X x10 = new X(binaryMessenger, p10, (n) lazy.getValue(), obj, 3);
@@ -81,7 +81,7 @@ public final class j {
         } else {
             x10.q(null);
         }
-        X x11 = new X(binaryMessenger, C.p("dev.flutter.pigeon.com.talabat.performance.kit.StabilityApi.startWatchdog", concat), (n) lazy.getValue(), obj, 3);
+        X x11 = new X(binaryMessenger, C.p("dev.flutter.pigeon.com.sanad.performance.kit.StabilityApi.startWatchdog", concat), (n) lazy.getValue(), obj, 3);
         if (kVar != null) {
             final int i11 = 1;
             x11.q(new Sh.b() { // from class: bh.i
@@ -134,7 +134,7 @@ public final class j {
         } else {
             x11.q(null);
         }
-        X x12 = new X(binaryMessenger, C.p("dev.flutter.pigeon.com.talabat.performance.kit.StabilityApi.stopWatchdog", concat), (n) lazy.getValue(), obj, 3);
+        X x12 = new X(binaryMessenger, C.p("dev.flutter.pigeon.com.sanad.performance.kit.StabilityApi.stopWatchdog", concat), (n) lazy.getValue(), obj, 3);
         if (kVar == null) {
             x12.q(null);
         } else {

@@ -46,7 +46,7 @@ public class CheckableImageButton extends C1265z implements Checkable {
     }
 
     public CheckableImageButton(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, com.talabat.R.attr.imageButtonStyle);
+        super(context, attributeSet, com.sanad.R.attr.imageButtonStyle);
         this.f31345b = true;
         this.f31346c = true;
         W.l(this, new i(2, this));

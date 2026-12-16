@@ -11,7 +11,7 @@ import com.checkout.components.interfaces.api.PaymentMethodComponent;
 import com.checkout.components.interfaces.error.CheckoutError;
 import com.checkout.components.interfaces.error.CheckoutErrorCode;
 import com.checkout.components.rememberme.di.DiComponent;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3474b;
 import h0.C3507s;
 import h0.InterfaceC3489i0;

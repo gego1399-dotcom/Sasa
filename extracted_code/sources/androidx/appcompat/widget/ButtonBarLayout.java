@@ -6,7 +6,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.LinearLayout;
 import androidx.recyclerview.widget.LinearLayoutManager;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 import k.AbstractC3997a;
 

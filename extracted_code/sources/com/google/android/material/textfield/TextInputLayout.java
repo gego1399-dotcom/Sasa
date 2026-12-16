@@ -334,7 +334,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     }
 
     public TextInputLayout(Context context, AttributeSet attributeSet) {
-        super(Yc.a.a(context, attributeSet, com.talabat.R.attr.textInputStyle, com.talabat.R.style.Widget_Design_TextInputLayout), attributeSet, com.talabat.R.attr.textInputStyle);
+        super(Yc.a.a(context, attributeSet, com.sanad.R.attr.textInputStyle, com.sanad.R.style.Widget_Design_TextInputLayout), attributeSet, com.sanad.R.attr.textInputStyle);
         this.f31431f = -1;
         this.f31433g = -1;
         this.f31435h = -1;
@@ -364,10 +364,10 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             aVar.f10781g = MaterialCardView.CHECKED_ICON_GRAVITY_TOP_START;
             aVar.h(false);
         }
-        Nc.j.a(context2, attributeSet, com.talabat.R.attr.textInputStyle, com.talabat.R.style.Widget_Design_TextInputLayout);
+        Nc.j.a(context2, attributeSet, com.sanad.R.attr.textInputStyle, com.sanad.R.style.Widget_Design_TextInputLayout);
         int[] iArr = AbstractC5339a.f58492E;
-        Nc.j.b(context2, attributeSet, iArr, com.talabat.R.attr.textInputStyle, com.talabat.R.style.Widget_Design_TextInputLayout, 22, 20, 40, 45, 49);
-        TypedArray obtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.talabat.R.attr.textInputStyle, com.talabat.R.style.Widget_Design_TextInputLayout);
+        Nc.j.b(context2, attributeSet, iArr, com.sanad.R.attr.textInputStyle, com.sanad.R.style.Widget_Design_TextInputLayout, 22, 20, 40, 45, 49);
+        TypedArray obtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.sanad.R.attr.textInputStyle, com.sanad.R.style.Widget_Design_TextInputLayout);
         i iVar = new i(context2, obtainStyledAttributes);
         v vVar = new v(this, iVar);
         this.f31423b = vVar;
@@ -385,11 +385,11 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         } else if (obtainStyledAttributes.hasValue(2)) {
             setMaxWidth(obtainStyledAttributes.getDimensionPixelSize(2, -1));
         }
-        this.f31399L = j.b(context2, attributeSet, com.talabat.R.attr.textInputStyle, com.talabat.R.style.Widget_Design_TextInputLayout).a();
-        this.f31401N = context2.getResources().getDimensionPixelOffset(com.talabat.R.dimen.mtrl_textinput_box_label_cutout_padding);
+        this.f31399L = j.b(context2, attributeSet, com.sanad.R.attr.textInputStyle, com.sanad.R.style.Widget_Design_TextInputLayout).a();
+        this.f31401N = context2.getResources().getDimensionPixelOffset(com.sanad.R.dimen.mtrl_textinput_box_label_cutout_padding);
         this.f31404P = obtainStyledAttributes.getDimensionPixelOffset(9, 0);
-        this.f31408R = obtainStyledAttributes.getDimensionPixelSize(16, context2.getResources().getDimensionPixelSize(com.talabat.R.dimen.mtrl_textinput_box_stroke_width_default));
-        this.f31410S = obtainStyledAttributes.getDimensionPixelSize(17, context2.getResources().getDimensionPixelSize(com.talabat.R.dimen.mtrl_textinput_box_stroke_width_focused));
+        this.f31408R = obtainStyledAttributes.getDimensionPixelSize(16, context2.getResources().getDimensionPixelSize(com.sanad.R.dimen.mtrl_textinput_box_stroke_width_default));
+        this.f31410S = obtainStyledAttributes.getDimensionPixelSize(17, context2.getResources().getDimensionPixelSize(com.sanad.R.dimen.mtrl_textinput_box_stroke_width_focused));
         this.f31406Q = this.f31408R;
         float dimension = obtainStyledAttributes.getDimension(13, -1.0f);
         float dimension2 = obtainStyledAttributes.getDimension(12, -1.0f);
@@ -420,7 +420,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
                 this.f31434g1 = H4.getColorForState(new int[]{R.attr.state_hovered, R.attr.state_enabled}, -1);
             } else {
                 this.f31432f1 = this.f31428d1;
-                ColorStateList a2 = l.a(context2.getResources(), com.talabat.R.color.mtrl_filled_background_color, context2.getTheme());
+                ColorStateList a2 = l.a(context2.getResources(), com.sanad.R.color.mtrl_filled_background_color, context2.getTheme());
                 this.f31430e1 = a2.getColorForState(new int[]{-16842910}, -1);
                 this.f31434g1 = a2.getColorForState(new int[]{R.attr.state_hovered}, -1);
             }
@@ -438,9 +438,9 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         }
         ColorStateList H10 = kotlin.jvm.internal.j.H(context2, iVar, 14);
         this.f31424b1 = obtainStyledAttributes.getColor(14, 0);
-        this.f31420Z0 = context2.getColor(com.talabat.R.color.mtrl_textinput_default_box_stroke_color);
-        this.f31436h1 = context2.getColor(com.talabat.R.color.mtrl_textinput_disabled_color);
-        this.f31422a1 = context2.getColor(com.talabat.R.color.mtrl_textinput_hovered_box_stroke_color);
+        this.f31420Z0 = context2.getColor(com.sanad.R.color.mtrl_textinput_default_box_stroke_color);
+        this.f31436h1 = context2.getColor(com.sanad.R.color.mtrl_textinput_disabled_color);
+        this.f31422a1 = context2.getColor(com.sanad.R.color.mtrl_textinput_hovered_box_stroke_color);
         if (H10 != null) {
             setBoxStrokeColorStateList(H10);
         }
@@ -514,7 +514,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         if (!(editText instanceof AutoCompleteTextView) || editText.getInputType() != 0) {
             return this.f31393F;
         }
-        int z5 = AbstractC5192a.z(this.f31427d, com.talabat.R.attr.colorControlHighlight);
+        int z5 = AbstractC5192a.z(this.f31427d, com.sanad.R.attr.colorControlHighlight);
         int i10 = this.f31402O;
         int[][] iArr = f31387r1;
         if (i10 != 2) {
@@ -527,7 +527,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         }
         Context context = getContext();
         g gVar2 = this.f31393F;
-        TypedValue K5 = d.K(context, com.talabat.R.attr.colorSurface, "TextInputLayout");
+        TypedValue K5 = d.K(context, com.sanad.R.attr.colorSurface, "TextInputLayout");
         int i12 = K5.resourceId;
         int color = i12 != 0 ? context.getColor(i12) : K5.data;
         g gVar3 = new g(gVar2.f15743a.f15728a);
@@ -701,8 +701,8 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         if (this.f31446n1 == null) {
             ValueAnimator valueAnimator = new ValueAnimator();
             this.f31446n1 = valueAnimator;
-            valueAnimator.setInterpolator(Ol.d.M(getContext(), com.talabat.R.attr.motionEasingEmphasizedInterpolator, AbstractC5415a.f59144b));
-            this.f31446n1.setDuration(Ol.d.L(getContext(), com.talabat.R.attr.motionDurationMedium4, 167));
+            valueAnimator.setInterpolator(Ol.d.M(getContext(), com.sanad.R.attr.motionEasingEmphasizedInterpolator, AbstractC5415a.f59144b));
+            this.f31446n1.setDuration(Ol.d.L(getContext(), com.sanad.R.attr.motionDurationMedium4, 167));
             this.f31446n1.addUpdateListener(new b(i10, this));
         }
         this.f31446n1.setFloatValues(aVar.f10773b, f6);
@@ -749,7 +749,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         }
         int i12 = this.f31415V;
         if (this.f31402O == 1) {
-            i12 = I1.a.b(this.f31415V, AbstractC5192a.y(getContext(), com.talabat.R.attr.colorSurface, 0));
+            i12 = I1.a.b(this.f31415V, AbstractC5192a.y(getContext(), com.sanad.R.attr.colorSurface, 0));
         }
         this.f31415V = i12;
         this.f31393F.k(ColorStateList.valueOf(i12));
@@ -784,8 +784,8 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
 
     public final C5315h d() {
         C5315h c5315h = new C5315h();
-        c5315h.f58325c = Ol.d.L(getContext(), com.talabat.R.attr.motionDurationShort2, 87);
-        c5315h.f58326d = Ol.d.M(getContext(), com.talabat.R.attr.motionEasingLinearInterpolator, AbstractC5415a.f59143a);
+        c5315h.f58325c = Ol.d.L(getContext(), com.sanad.R.attr.motionDurationShort2, 87);
+        c5315h.f58326d = Ol.d.M(getContext(), com.sanad.R.attr.motionEasingLinearInterpolator, AbstractC5415a.f59143a);
         return c5315h;
     }
 
@@ -977,11 +977,11 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     }
 
     public final g f(boolean z5) {
-        float dimensionPixelOffset = getResources().getDimensionPixelOffset(com.talabat.R.dimen.mtrl_shape_corner_size_small_component);
+        float dimensionPixelOffset = getResources().getDimensionPixelOffset(com.sanad.R.dimen.mtrl_shape_corner_size_small_component);
         float f6 = z5 ? dimensionPixelOffset : BitmapDescriptorFactory.HUE_RED;
         EditText editText = this.f31427d;
-        float popupElevation = editText instanceof t ? ((t) editText).getPopupElevation() : getResources().getDimensionPixelOffset(com.talabat.R.dimen.m3_comp_outlined_autocomplete_menu_container_elevation);
-        int dimensionPixelOffset2 = getResources().getDimensionPixelOffset(com.talabat.R.dimen.mtrl_exposed_dropdown_menu_popup_vertical_padding);
+        float popupElevation = editText instanceof t ? ((t) editText).getPopupElevation() : getResources().getDimensionPixelOffset(com.sanad.R.dimen.m3_comp_outlined_autocomplete_menu_container_elevation);
+        int dimensionPixelOffset2 = getResources().getDimensionPixelOffset(com.sanad.R.dimen.mtrl_exposed_dropdown_menu_popup_vertical_padding);
         Tc.i iVar = new Tc.i();
         Tc.i iVar2 = new Tc.i();
         Tc.i iVar3 = new Tc.i();
@@ -1013,7 +1013,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         Context context = getContext();
         if (dropDownBackgroundTintList == null) {
             Paint paint = g.f15742x;
-            TypedValue K5 = d.K(context, com.talabat.R.attr.colorSurface, g.class.getSimpleName());
+            TypedValue K5 = d.K(context, com.sanad.R.attr.colorSurface, g.class.getSimpleName());
             int i11 = K5.resourceId;
             dropDownBackgroundTintList = ColorStateList.valueOf(i11 != 0 ? context.getColor(i11) : K5.data);
         }
@@ -1359,20 +1359,20 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         x();
         if (this.f31402O == 1) {
             if (getContext().getResources().getConfiguration().fontScale >= 2.0f) {
-                this.f31404P = getResources().getDimensionPixelSize(com.talabat.R.dimen.material_font_2_0_box_collapsed_padding_top);
+                this.f31404P = getResources().getDimensionPixelSize(com.sanad.R.dimen.material_font_2_0_box_collapsed_padding_top);
             } else if (kotlin.jvm.internal.j.V(getContext())) {
-                this.f31404P = getResources().getDimensionPixelSize(com.talabat.R.dimen.material_font_1_3_box_collapsed_padding_top);
+                this.f31404P = getResources().getDimensionPixelSize(com.sanad.R.dimen.material_font_1_3_box_collapsed_padding_top);
             }
         }
         if (this.f31427d != null && this.f31402O == 1) {
             if (getContext().getResources().getConfiguration().fontScale >= 2.0f) {
                 EditText editText = this.f31427d;
                 WeakHashMap weakHashMap = W.f13115a;
-                editText.setPaddingRelative(editText.getPaddingStart(), getResources().getDimensionPixelSize(com.talabat.R.dimen.material_filled_edittext_font_2_0_padding_top), this.f31427d.getPaddingEnd(), getResources().getDimensionPixelSize(com.talabat.R.dimen.material_filled_edittext_font_2_0_padding_bottom));
+                editText.setPaddingRelative(editText.getPaddingStart(), getResources().getDimensionPixelSize(com.sanad.R.dimen.material_filled_edittext_font_2_0_padding_top), this.f31427d.getPaddingEnd(), getResources().getDimensionPixelSize(com.sanad.R.dimen.material_filled_edittext_font_2_0_padding_bottom));
             } else if (kotlin.jvm.internal.j.V(getContext())) {
                 EditText editText2 = this.f31427d;
                 WeakHashMap weakHashMap2 = W.f13115a;
-                editText2.setPaddingRelative(editText2.getPaddingStart(), getResources().getDimensionPixelSize(com.talabat.R.dimen.material_filled_edittext_font_1_3_padding_top), this.f31427d.getPaddingEnd(), getResources().getDimensionPixelSize(com.talabat.R.dimen.material_filled_edittext_font_1_3_padding_bottom));
+                editText2.setPaddingRelative(editText2.getPaddingStart(), getResources().getDimensionPixelSize(com.sanad.R.dimen.material_filled_edittext_font_1_3_padding_top), this.f31427d.getPaddingEnd(), getResources().getDimensionPixelSize(com.sanad.R.dimen.material_filled_edittext_font_1_3_padding_bottom));
             }
         }
         if (this.f31402O != 0) {
@@ -1484,8 +1484,8 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             }
         } catch (Exception unused) {
         }
-        appCompatTextView.setTextAppearance(com.talabat.R.style.TextAppearance_AppCompat_Caption);
-        appCompatTextView.setTextColor(getContext().getColor(com.talabat.R.color.design_error));
+        appCompatTextView.setTextAppearance(com.sanad.R.style.TextAppearance_AppCompat_Caption);
+        appCompatTextView.setTextColor(getContext().getColor(com.sanad.R.color.design_error));
     }
 
     public final boolean m() {
@@ -1505,13 +1505,13 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         } else {
             this.m = length > i10;
             Context context = getContext();
-            this.f31447o.setContentDescription(context.getString(this.m ? com.talabat.R.string.character_counter_overflowed_content_description : com.talabat.R.string.character_counter_content_description, Integer.valueOf(length), Integer.valueOf(this.f31443l)));
+            this.f31447o.setContentDescription(context.getString(this.m ? com.sanad.R.string.character_counter_overflowed_content_description : com.sanad.R.string.character_counter_content_description, Integer.valueOf(length), Integer.valueOf(this.f31443l)));
             if (z5 != this.m) {
                 o();
             }
             P1.b c2 = P1.b.c();
             AppCompatTextView appCompatTextView = this.f31447o;
-            String string = getContext().getString(com.talabat.R.string.character_counter_pattern, Integer.valueOf(length), Integer.valueOf(this.f31443l));
+            String string = getContext().getString(com.sanad.R.string.character_counter_pattern, Integer.valueOf(length), Integer.valueOf(this.f31443l));
             c2.getClass();
             Dc.c cVar = P1.f.f12023a;
             appCompatTextView.setText(string != null ? c2.d(string).toString() : null);
@@ -1768,7 +1768,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         ColorStateList colorStateList2 = this.f31388A;
         if (colorStateList2 == null) {
             Context context = getContext();
-            TypedValue I10 = d.I(context, com.talabat.R.attr.colorControlActivated);
+            TypedValue I10 = d.I(context, com.sanad.R.attr.colorControlActivated);
             if (I10 != null) {
                 int i10 = I10.resourceId;
                 if (i10 != 0) {
@@ -1951,14 +1951,14 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             if (z5) {
                 AppCompatTextView appCompatTextView = new AppCompatTextView(getContext(), null);
                 this.f31447o = appCompatTextView;
-                appCompatTextView.setId(com.talabat.R.id.textinput_counter);
+                appCompatTextView.setId(com.sanad.R.id.textinput_counter);
                 Typeface typeface = this.f31407Q0;
                 if (typeface != null) {
                     this.f31447o.setTypeface(typeface);
                 }
                 this.f31447o.setMaxLines(1);
                 qVar.a(this.f31447o, 2);
-                ((ViewGroup.MarginLayoutParams) this.f31447o.getLayoutParams()).setMarginStart(getResources().getDimensionPixelOffset(com.talabat.R.dimen.mtrl_textinput_counter_margin_start));
+                ((ViewGroup.MarginLayoutParams) this.f31447o.getLayoutParams()).setMarginStart(getResources().getDimensionPixelOffset(com.sanad.R.dimen.mtrl_textinput_counter_margin_start));
                 o();
                 if (this.f31447o != null) {
                     EditText editText = this.f31427d;
@@ -2190,7 +2190,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         if (z5) {
             AppCompatTextView appCompatTextView = new AppCompatTextView(qVar.f17930g, null);
             qVar.f17939r = appCompatTextView;
-            appCompatTextView.setId(com.talabat.R.id.textinput_error);
+            appCompatTextView.setId(com.sanad.R.id.textinput_error);
             qVar.f17939r.setTextAlignment(5);
             Typeface typeface = qVar.f17923B;
             if (typeface != null) {
@@ -2340,7 +2340,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         if (z5) {
             AppCompatTextView appCompatTextView = new AppCompatTextView(qVar.f17930g, null);
             qVar.f17945y = appCompatTextView;
-            appCompatTextView.setId(com.talabat.R.id.textinput_helper_text);
+            appCompatTextView.setId(com.sanad.R.id.textinput_helper_text);
             qVar.f17945y.setTextAlignment(5);
             Typeface typeface = qVar.f17923B;
             if (typeface != null) {
@@ -2566,7 +2566,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         if (this.f31454t == null) {
             AppCompatTextView appCompatTextView = new AppCompatTextView(getContext(), null);
             this.f31454t = appCompatTextView;
-            appCompatTextView.setId(com.talabat.R.id.textinput_placeholder);
+            appCompatTextView.setId(com.sanad.R.id.textinput_placeholder);
             AppCompatTextView appCompatTextView2 = this.f31454t;
             WeakHashMap weakHashMap = W.f13115a;
             appCompatTextView2.setImportantForAccessibility(2);

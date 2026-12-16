@@ -11,7 +11,7 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import com.huawei.hms.android.SystemUtils;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import g0.AbstractC3328c;
 import java.util.ArrayList;
 import java.util.Iterator;

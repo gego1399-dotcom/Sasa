@@ -22,7 +22,7 @@ import android.os.Bundle;
 import android.view.View;
 import androidx.compose.runtime.d;
 import androidx.compose.runtime.e;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C;
 import h0.C3474b;
 import h0.C3497m0;

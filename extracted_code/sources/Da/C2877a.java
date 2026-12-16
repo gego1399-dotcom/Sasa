@@ -1,7 +1,7 @@
 package da;
 
 import com.checkout.components.interfaces.localisation.ComponentTranslationKey;
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: da.a, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

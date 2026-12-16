@@ -16,7 +16,7 @@ import android.widget.ListAdapter;
 import android.widget.TextView;
 import androidx.appcompat.app.AlertController$RecycleListView;
 import androidx.core.widget.NestedScrollView;
-import com.talabat.R;
+import com.sanad.R;
 import java.lang.ref.WeakReference;
 import k.AbstractC3997a;
 

@@ -82,7 +82,7 @@ public final /* synthetic */ class p implements Runnable {
         bh.m mVar = (bh.m) x10.f4419c;
         d1.y yVar = new d1.y(13);
         String str = mVar.f23154b;
-        String p10 = C.p("dev.flutter.pigeon.com.talabat.performance.kit.StabilityCallbackApi.onAppUnresponsive", str.length() > 0 ? ".".concat(str) : "");
+        String p10 = C.p("dev.flutter.pigeon.com.sanad.performance.kit.StabilityCallbackApi.onAppUnresponsive", str.length() > 0 ? ".".concat(str) : "");
         new X(mVar.f23153a, p10, (Sh.n) bh.m.f23152c.getValue(), null, 3).p(kotlin.collections.o.h(c1524b), new bh.l(yVar, p10, 0));
     }
 

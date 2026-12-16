@@ -38,7 +38,7 @@ import java.util.WeakHashMap;
 public class MaterialButton extends AppCompatButton implements Checkable, u {
     private static final int[] CHECKABLE_STATE_SET = {R.attr.state_checkable};
     private static final int[] CHECKED_STATE_SET = {R.attr.state_checked};
-    private static final int DEF_STYLE_RES = com.talabat.R.style.Widget_MaterialComponents_Button;
+    private static final int DEF_STYLE_RES = com.sanad.R.style.Widget_MaterialComponents_Button;
     public static final int ICON_GRAVITY_END = 3;
     public static final int ICON_GRAVITY_START = 1;
     public static final int ICON_GRAVITY_TEXT_END = 4;
@@ -83,7 +83,7 @@ public class MaterialButton extends AppCompatButton implements Checkable, u {
     }
 
     public MaterialButton(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.talabat.R.attr.materialButtonStyle);
+        this(context, attributeSet, com.sanad.R.attr.materialButtonStyle);
     }
 
     private Layout.Alignment getActualTextAlignment() {

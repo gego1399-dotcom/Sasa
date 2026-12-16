@@ -24,7 +24,7 @@ import com.checkout.components.interfaces.uicustomisation.font.FontWeight;
 import com.checkout.components.ui.model.CardScheme;
 import com.checkout.components.ui.utils.extensions.Utils;
 import com.google.android.gms.auth.api.signin.internal.i;
-import com.talabat.R;
+import com.sanad.R;
 import dl.J;
 import ea.AbstractC3190a;
 import hh.C3598b;

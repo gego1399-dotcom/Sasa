@@ -10,7 +10,7 @@ import com.checkout.components.interfaces.uicustomisation.font.Font;
 import com.checkout.components.ui.utils.extensions.Utils;
 import com.huawei.hms.adapter.internal.AvailableCode;
 import com.oppwa.mobile.connect.BuildConfig;
-import com.talabat.R;
+import com.sanad.R;
 import d1.M;
 import kotlin.Lazy;
 import kotlin.LazyKt;

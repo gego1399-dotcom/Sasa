@@ -27,7 +27,7 @@ import androidx.appcompat.widget.AppCompatCheckBox;
 import com.checkout.components.wallet.BuildConfig;
 import com.google.android.gms.auth.api.signin.internal.i;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Iterator;

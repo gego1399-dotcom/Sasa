@@ -10,7 +10,7 @@ import android.net.Uri;
 import android.util.AttributeSet;
 import android.widget.ImageButton;
 import android.widget.ImageView;
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: androidx.appcompat.widget.z, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

@@ -14,7 +14,7 @@ import android.widget.FrameLayout;
 import android.widget.TextView;
 import com.google.android.material.chip.Chip;
 import com.google.android.material.textfield.TextInputLayout;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 
 /* loaded from: classes3.dex */

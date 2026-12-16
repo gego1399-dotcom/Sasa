@@ -13,7 +13,7 @@ import androidx.appcompat.widget.E;
 import androidx.appcompat.widget.r;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.checkbox.b;
-import com.talabat.R;
+import com.sanad.R;
 import l.C4086E;
 import yc.AbstractC5339a;
 

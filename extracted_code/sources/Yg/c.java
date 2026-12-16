@@ -12,7 +12,7 @@ import android.net.Uri;
 import android.util.Log;
 import android.widget.RemoteViews;
 import com.oppwa.mobile.connect.checkout.uicomponent.UiComponentContainer;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.Pair;
 import kotlin.collections.y;
 import kotlin.jvm.internal.Intrinsics;
@@ -163,7 +163,7 @@ public final class c {
         }
         C0280u c0280u = new C0280u(context, "live_activity_high");
         String packageName = context.getPackageName();
-        int identifier = context.getResources().getIdentifier("talabat_notification_small_white", "mipmap", packageName);
+        int identifier = context.getResources().getIdentifier("sanad_notification_small_white", "mipmap", packageName);
         if (identifier == 0 && (identifier = context.getResources().getIdentifier("ic_launcher", "mipmap", packageName)) == 0) {
             identifier = 2131231096;
         }
@@ -179,7 +179,7 @@ public final class c {
         c0280u.f3742j = 1;
         c0280u.f3754y = 1;
         String str9 = data.f18851a;
-        Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("talabat:///order-tracking?orderId=" + str9 + "&eventOrigin=LiveActivity&shouldClearNavigationStack=true&utm_source=talabat_app&utm_medium=live_activity"));
+        Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("sanad:///order-tracking?orderId=" + str9 + "&eventOrigin=LiveActivity&shouldClearNavigationStack=true&utm_source=sanad_app&utm_medium=live_activity"));
         intent.setFlags(335544320);
         PendingIntent activity = PendingIntent.getActivity(context, str9.hashCode(), intent, 201326592);
         Intrinsics.c(activity, "getActivity(...)");

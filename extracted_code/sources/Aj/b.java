@@ -26,7 +26,7 @@ import com.checkout.components.interfaces.uicustomisation.font.Font;
 import com.checkout.components.interfaces.uicustomisation.font.FontWeight;
 import com.google.android.gms.internal.auth.AbstractC2093y;
 import com.shakebugs.shake.internal.O2;
-import com.talabat.R;
+import com.sanad.R;
 import d1.C2836g;
 import d1.D;
 import d1.L;

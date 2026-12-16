@@ -19,7 +19,7 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 import com.google.android.recaptcha.internal.C2546t2;
-import com.talabat.R;
+import com.sanad.R;
 import i.C3620g;
 import io.sentry.Attachment;
 import io.sentry.C3850d1;

@@ -10,7 +10,7 @@ import ca.C1599a;
 import com.checkout.address.model.AddressFieldItem;
 import com.checkout.components.interfaces.model.AddressField;
 import com.checkout.components.interfaces.uicustomisation.designtoken.DesignTokens;
-import com.talabat.R;
+import com.sanad.R;
 import j0.f;
 import kotlin.NoWhenBranchMatchedException;
 import kotlin.jvm.internal.Intrinsics;

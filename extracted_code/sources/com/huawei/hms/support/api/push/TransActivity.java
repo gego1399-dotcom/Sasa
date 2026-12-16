@@ -3,7 +3,7 @@ package com.huawei.hms.support.api.push;
 import android.app.Activity;
 import android.os.Bundle;
 import com.huawei.hms.push.r;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes4.dex */
 public class TransActivity extends Activity {

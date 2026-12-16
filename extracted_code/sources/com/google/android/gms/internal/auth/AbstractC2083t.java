@@ -57,7 +57,7 @@ import com.shakebugs.shake.internal.E2;
 import com.shakebugs.shake.internal.d4;
 import com.shakebugs.shake.internal.domain.models.NetworkRequest;
 import com.shakebugs.shake.internal.domain.models.NotificationEvent;
-import com.talabat.R;
+import com.sanad.R;
 import de.C2959j;
 import dl.C3049j0;
 import e1.AbstractC3169r;

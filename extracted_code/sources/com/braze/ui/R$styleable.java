@@ -1,6 +1,6 @@
 package com.braze.ui;
 
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public abstract class R$styleable {

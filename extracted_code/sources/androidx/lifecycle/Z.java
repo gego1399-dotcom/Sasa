@@ -2,7 +2,7 @@ package androidx.lifecycle;
 
 import android.os.Bundle;
 import android.view.View;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Arrays;
 import java.util.LinkedHashMap;
 import kotlin.Pair;

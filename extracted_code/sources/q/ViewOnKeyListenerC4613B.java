@@ -16,7 +16,7 @@ import android.widget.PopupWindow;
 import android.widget.TextView;
 import androidx.appcompat.widget.C1262x0;
 import androidx.appcompat.widget.O0;
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: q.B, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

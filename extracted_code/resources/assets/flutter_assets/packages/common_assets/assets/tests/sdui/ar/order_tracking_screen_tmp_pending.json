@@ -43,7 +43,7 @@
       "data": {
         "title": "تم توصيل الطلب عن طريق دومينوز بيتزا",
         "text": "اتصال الراكب والدردشة والتتبع المباشر غير متاحين",
-        "image_url": "https://images.deliveryhero.io/image/talabat/poh/RIDER_TMP_IMAGE.png"
+        "image_url": "https://images.deliveryhero.io/image/sanad/poh/RIDER_TMP_IMAGE.png"
       }
     },
     "delivery_address": {
@@ -91,7 +91,7 @@
             "type": "DeepLink",
             "text": "مركز المساعدة",
             "args": {
-              "link": "talabat://?s=ghc&i=12345",
+              "link": "sanad://?s=ghc&i=12345",
               "tracking_event_name": "helpcentre_link_clicked"
             }
           },

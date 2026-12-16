@@ -1,6 +1,6 @@
 package uc;
 
-import com.talabat.R;
+import com.sanad.R;
 
 /* renamed from: uc.b, reason: case insensitive filesystem */
 /* loaded from: classes3.dex */

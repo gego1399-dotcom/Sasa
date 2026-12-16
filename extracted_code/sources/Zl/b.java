@@ -66,7 +66,7 @@ import com.google.android.gms.internal.measurement.InterfaceC2312t8;
 import com.google.android.gms.internal.measurement.W7;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
 import com.shakebugs.shake.internal.O2;
-import com.talabat.R;
+import com.sanad.R;
 import d1.C2830a;
 import d1.C2833d;
 import d1.C2836g;

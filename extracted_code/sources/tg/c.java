@@ -43,7 +43,7 @@ public final class c implements d {
         Activity activity = activityBinding.getActivity();
         Intrinsics.c(activity, "getActivity(...)");
         this.f15822a = activityBinding;
-        MethodChannel methodChannel = new MethodChannel(fVar, "plugins.talabat.com/google_pay");
+        MethodChannel methodChannel = new MethodChannel(fVar, "plugins.sanad.com/google_pay");
         this.f15823b = methodChannel;
         Ug.a aVar = new Ug.a(activity);
         this.f15824c = aVar;

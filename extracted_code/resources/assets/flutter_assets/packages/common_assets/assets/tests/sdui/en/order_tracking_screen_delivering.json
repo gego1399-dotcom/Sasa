@@ -54,7 +54,7 @@
                   "link": null,
                   "link_text": null,
                   "linkText": null,
-                  "icon": "https://images.deliveryhero.io/image/talabat/poh/CUSTOMER_DESTINATION_MAP_IMAGE.png",
+                  "icon": "https://images.deliveryhero.io/image/sanad/poh/CUSTOMER_DESTINATION_MAP_IMAGE.png",
                   "leading_content": {
                     "type": "Icon",
                     "data": {
@@ -83,7 +83,7 @@
                   "link": null,
                   "link_text": null,
                   "linkText": null,
-                  "icon": "https://images.deliveryhero.io/image/talabat/poh/remix/rider-bike-map-remix-padded.png",
+                  "icon": "https://images.deliveryhero.io/image/sanad/poh/remix/rider-bike-map-remix-padded.png",
                   "leading_content": null,
                   "style": null
                 }
@@ -114,11 +114,11 @@
                             "border_color": "@neutral10",
                             "deeplink": null,
                             "description": "Everyday Roastery",
-                            "leading_icon": "https://images.deliveryhero.io/image/talabat/restaurants/logo638060294659966500.jpg",
+                            "leading_icon": "https://images.deliveryhero.io/image/sanad/restaurants/logo638060294659966500.jpg",
                             "sub_title": "Estimated arrival",
                             "is_subtitle_hidden": false,
                             "title": "within 5 minutes",
-                            "animation": "https://images.dhmedia.io/image/talabat/poh/order-status/delivering_v2.json",
+                            "animation": "https://images.dhmedia.io/image/sanad/poh/order-status/delivering_v2.json",
                             "animation_repeat_count": "infinite",
                             "height": "1",
                             "width": "358",
@@ -460,13 +460,13 @@
         "subtitle": null,
         "text": "is your delivery hero for today",
         "image_url": null,
-        "leading_image": "https://images.deliveryhero.io/image/talabat/poh/remix/fast-delivery-spot-icon-ltr.png",
+        "leading_image": "https://images.deliveryhero.io/image/sanad/poh/remix/fast-delivery-spot-icon-ltr.png",
         "trailing_widget": {
           "type": "RatioImage",
           "data": {
-            "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png",
+            "image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/message-call-icon-rider.png",
             "image_ratio": "oneToOne",
-            "placeholder_image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png"
+            "placeholder_image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/message-call-icon-rider.png"
           },
           "style": {
             "height": 36.0,
@@ -484,7 +484,7 @@
                 "data": {
                   "title": "How would you like to get in touch?",
                   "text": "Karim currently on the road. To prioritize their safety, hold off on calling them just now.",
-                  "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/delivery-bike-talabat-orange.png",
+                  "image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/delivery-bike-sanad-orange.png",
                   "alignment": "center",
                   "buttons": [
                     {
@@ -495,7 +495,7 @@
                         "type": "DeepLink",
                         "text": "Chat",
                         "args": {
-                          "link": "talabat://?s=rc&orderId=1803048466",
+                          "link": "sanad://?s=rc&orderId=1803048466",
                           "tracking_event_name": "contact_option_clicked",
                           "feature_name": null,
                           "tracking_event_attributes": {
@@ -557,12 +557,12 @@
         "text": "Redeem them on your faves to save extra on your next order.",
         "link_text": "Redeem now",
         "background_color": "orange10",
-        "image_url": "https://images.deliveryhero.io/image/talabat/ipm/poh-primary/en-US/2a0feaed-0f7d-4993-8bcc-c3f87d098cd5.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/ipm/poh-primary/en-US/2a0feaed-0f7d-4993-8bcc-c3f87d098cd5.png",
         "on_click": {
           "type": "DeepLink",
           "text": null,
           "args": {
-            "link": "talabat://?s=rewards/dashboard",
+            "link": "sanad://?s=rewards/dashboard",
             "tracking_event_name": "banner_clicked",
             "feature_name": null,
             "tracking_event_attributes": {
@@ -631,7 +631,7 @@
         "title": "Everyday Roastery",
         "subtitle": "Tagammoa 5 - Hay 1",
         "text": null,
-        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/logo638060294659966500.jpg",
+        "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/logo638060294659966500.jpg",
         "items": [
           {
             "text": "Americano",
@@ -670,7 +670,7 @@
             "type": "DeepLink",
             "text": "Help Center",
             "args": {
-              "link": "talabat://?s=ghc&i=1803048466",
+              "link": "sanad://?s=ghc&i=1803048466",
               "tracking_event_name": "helpcentre_link_clicked",
               "feature_name": null,
               "tracking_event_attributes": {}

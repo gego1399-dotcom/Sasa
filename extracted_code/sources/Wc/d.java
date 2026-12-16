@@ -8,7 +8,7 @@ import android.view.View;
 import android.widget.EditText;
 import com.google.android.material.internal.CheckableImageButton;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import zc.AbstractC5415a;
 
 /* loaded from: classes3.dex */

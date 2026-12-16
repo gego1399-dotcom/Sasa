@@ -13,7 +13,7 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import androidx.appcompat.widget.C1259w;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Locale;
 import yc.AbstractC5339a;
 

@@ -18,7 +18,7 @@ import com.shakebugs.shake.internal.h3;
 import com.shakebugs.shake.internal.i9;
 import com.shakebugs.shake.internal.t4;
 import com.shakebugs.shake.internal.y2;
-import com.talabat.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity;
+import com.sanad.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity;
 import io.sentry.android.core.A0;
 import kotlin.jvm.internal.Intrinsics;
 

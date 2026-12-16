@@ -7,7 +7,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
-import com.talabat.R;
+import com.sanad.R;
 import k.AbstractC3997a;
 
 /* loaded from: classes3.dex */

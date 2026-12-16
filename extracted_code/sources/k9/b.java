@@ -25,7 +25,7 @@ import com.checkout.components.paymentmethods.core.savedcard.model.SchemeImageSt
 import com.checkout.components.ui.utils.extensions.Utils;
 import com.google.android.gms.internal.auth.AbstractC2083t;
 import com.google.android.gms.internal.measurement.AbstractC2205j0;
-import com.talabat.R;
+import com.sanad.R;
 import dl.E0;
 import gl.C3434V;
 import gl.j0;

@@ -45,9 +45,9 @@
         "fill_width": null
       },
       "data": {
-        "name": "https://images.deliveryhero.io/image/talabat/poh/remix/otp-static-header-default-wide.png",
+        "name": "https://images.deliveryhero.io/image/sanad/poh/remix/otp-static-header-default-wide.png",
         "background": {
-          "url": "https://images.deliveryhero.io/image/talabat/poh/remix/otp-static-header-default-wide.png",
+          "url": "https://images.deliveryhero.io/image/sanad/poh/remix/otp-static-header-default-wide.png",
           "style": {
             "text_color": null,
             "background_color": "primary10",
@@ -82,12 +82,12 @@
         "text": "Redeem them on your faves to save extra on your next order.",
         "link_text": "Redeem now",
         "background_color": "orange10",
-        "image_url": "https://images.deliveryhero.io/image/talabat/ipm/poh-primary/en-US/2a0feaed-0f7d-4993-8bcc-c3f87d098cd5.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/ipm/poh-primary/en-US/2a0feaed-0f7d-4993-8bcc-c3f87d098cd5.png",
         "on_click": {
           "type": "DeepLink",
           "text": null,
           "args": {
-            "link": "talabat://?s=re",
+            "link": "sanad://?s=re",
             "tracking_event_name": "banner_clicked",
             "feature_name": null,
             "tracking_event_attributes": {
@@ -202,7 +202,7 @@
             "type": "DeepLink",
             "text": "Help Center",
             "args": {
-              "link": "talabat://?s=ghc&i=1707313320",
+              "link": "sanad://?s=ghc&i=1707313320",
               "tracking_event_name": "helpcentre_link_clicked",
               "feature_name": null,
               "tracking_event_attributes": {}

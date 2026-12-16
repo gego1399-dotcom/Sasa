@@ -23,7 +23,7 @@ import com.checkout.components.interfaces.uicustomisation.font.FontName;
 import com.checkout.components.interfaces.uicustomisation.font.FontStyle;
 import com.checkout.components.interfaces.uicustomisation.font.FontWeight;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 import ea.AbstractC3190a;
 import java.util.Map;
 import kotlin.jvm.internal.Intrinsics;

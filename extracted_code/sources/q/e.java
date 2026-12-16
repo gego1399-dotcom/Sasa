@@ -14,7 +14,7 @@ import android.widget.PopupWindow;
 import androidx.appcompat.widget.C1262x0;
 import androidx.appcompat.widget.L0;
 import androidx.appcompat.widget.O0;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import o2.C4479d;

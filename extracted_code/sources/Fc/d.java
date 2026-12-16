@@ -20,7 +20,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import com.google.android.material.card.MaterialCardView;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 import yc.AbstractC5339a;
 import zc.AbstractC5415a;

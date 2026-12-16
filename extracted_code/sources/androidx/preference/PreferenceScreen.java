@@ -3,7 +3,7 @@ package androidx.preference;
 import H1.b;
 import android.content.Context;
 import android.util.AttributeSet;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public final class PreferenceScreen extends PreferenceGroup {

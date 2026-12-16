@@ -128,7 +128,7 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import b1.C1427a;
 import com.google.android.gms.measurement.api.AppMeasurementSdk;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import de.C2959j;
 import h0.F;
 import h0.H0;

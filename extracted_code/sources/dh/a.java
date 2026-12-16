@@ -36,7 +36,7 @@ public final class a implements b, d {
         Context context = binding.f47276a;
         Intrinsics.c(context, "getApplicationContext(...)");
         this.f3561b = context;
-        MethodChannel methodChannel = new MethodChannel(binding.f47278c, "plugins.talabat.com/geofence_notifications");
+        MethodChannel methodChannel = new MethodChannel(binding.f47278c, "plugins.sanad.com/geofence_notifications");
         this.f3560a = methodChannel;
         methodChannel.b(this);
         Context context2 = this.f3561b;

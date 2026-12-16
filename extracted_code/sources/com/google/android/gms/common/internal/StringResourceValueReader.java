@@ -2,7 +2,7 @@ package com.google.android.gms.common.internal;
 
 import android.content.Context;
 import android.content.res.Resources;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes.dex */
 public class StringResourceValueReader {

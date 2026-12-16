@@ -20,7 +20,7 @@ import androidx.recyclerview.widget.C1383p0;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.v0;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import j0.f;
 import yc.AbstractC5339a;
 

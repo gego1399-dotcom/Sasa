@@ -72,7 +72,7 @@ public class NfcCardReaderActivity extends AbstractActivityC4104k {
         this.f39465c = inflate;
         inflate.enableNfcButton.setOnClickListener(new Q(9, this));
         m mVar = new m(this, 0);
-        mVar.f3524o = mVar.getContext().getTheme().obtainStyledAttributes(new int[]{com.talabat.R.attr.enableEdgeToEdge}).getBoolean(0, false);
+        mVar.f3524o = mVar.getContext().getTheme().obtainStyledAttributes(new int[]{com.sanad.R.attr.enableEdgeToEdge}).getBoolean(0, false);
         this.f39463a = mVar;
         mVar.setContentView(this.f39465c.getRoot());
         this.f39463a.setOnDismissListener(new b(0, this));

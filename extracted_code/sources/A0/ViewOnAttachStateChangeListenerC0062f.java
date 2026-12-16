@@ -8,7 +8,7 @@ import android.view.ViewParent;
 import android.view.ViewTreeObserver;
 import android.view.accessibility.AccessibilityManager;
 import com.shakebugs.shake.internal.ViewTreeObserverOnDrawListenerC2790s2;
-import com.talabat.R;
+import com.sanad.R;
 import dl.E0;
 import java.util.Iterator;
 import java.util.WeakHashMap;

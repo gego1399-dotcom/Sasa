@@ -61,7 +61,7 @@ public class LicenseClient implements ServiceConnection {
     protected static boolean localCheckEnabled = true;
     private static final Handler mainHandler;
     protected static ImmediateTaskExecutor mainThreadRunner = null;
-    protected static String packageName = "com.talabat";
+    protected static String packageName = "com.sanad";
     protected static boolean repeatedCheckEnabled = true;
     protected static Bundle responsePayload;
     protected static Executor serviceCallbackExecutor;

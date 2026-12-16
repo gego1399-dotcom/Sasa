@@ -19,7 +19,7 @@ import com.google.android.gms.common.util.DeviceProperties;
 import com.google.android.gms.common.util.UidVerifier;
 import com.google.android.gms.common.wrappers.Wrappers;
 import com.huawei.hms.push.constant.RemoteMessageConst;
-import com.talabat.R;
+import com.sanad.R;
 import io.sentry.SentryBaseEvent;
 import java.util.Iterator;
 import java.util.concurrent.atomic.AtomicBoolean;

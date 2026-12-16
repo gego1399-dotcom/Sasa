@@ -9,7 +9,7 @@ import ca.C1599a;
 import com.checkout.components.interfaces.uicustomisation.designtoken.DesignTokens;
 import com.checkout.components.interfaces.uicustomisation.font.Font;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.jvm.internal.Intrinsics;
 import n7.InterfaceC4343a;
 import n7.InterfaceC4344b;

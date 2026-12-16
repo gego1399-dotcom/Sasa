@@ -5,7 +5,7 @@ import androidx.compose.ui.platform.AndroidComposeView;
 import androidx.lifecycle.EnumC1342p;
 import androidx.lifecycle.InterfaceC1347v;
 import androidx.lifecycle.InterfaceC1349x;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3513y;
 import h0.InterfaceC3509u;
 import kotlin.jvm.functions.Function2;

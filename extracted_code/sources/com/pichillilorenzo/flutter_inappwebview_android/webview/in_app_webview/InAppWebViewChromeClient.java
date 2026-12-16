@@ -43,7 +43,7 @@ import com.pichillilorenzo.flutter_inappwebview_android.types.PermissionResponse
 import com.pichillilorenzo.flutter_inappwebview_android.types.URLRequest;
 import com.pichillilorenzo.flutter_inappwebview_android.webview.InAppWebViewManager;
 import com.pichillilorenzo.flutter_inappwebview_android.webview.WebViewChannelDelegate;
-import com.talabat.R;
+import com.sanad.R;
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding;
 import j0.f;
 import java.io.ByteArrayOutputStream;

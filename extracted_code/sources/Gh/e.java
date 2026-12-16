@@ -5,7 +5,7 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.ProgressBar;
-import com.talabat.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity;
+import com.sanad.secure_payment_redirection.SecurePaymentRedirectionWebViewActivity;
 import kotlin.jvm.internal.Intrinsics;
 
 /* loaded from: classes4.dex */

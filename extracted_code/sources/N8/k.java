@@ -8,7 +8,7 @@ import com.checkout.components.card.CardComponent;
 import com.checkout.components.interfaces.localisation.ComponentTranslationKey;
 import com.checkout.components.interfaces.model.PaymentMethodName;
 import com.checkout.components.rememberme.CheckoutRememberMe;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3474b;
 import h0.C3497m0;
 import h0.C3498n;

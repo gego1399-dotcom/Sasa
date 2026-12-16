@@ -8,7 +8,7 @@ import androidx.recyclerview.widget.C0;
 import androidx.recyclerview.widget.RecyclerView;
 import com.google.android.material.carousel.CarouselLayoutManager;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;

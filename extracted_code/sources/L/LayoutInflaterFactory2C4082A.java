@@ -1038,16 +1038,16 @@ public final class LayoutInflaterFactory2C4082A extends AbstractC4109p implement
         this.f50994l.getDecorView();
         LayoutInflater from = LayoutInflater.from(context);
         if (this.f50969J) {
-            viewGroup = this.f50967H ? (ViewGroup) from.inflate(com.talabat.R.layout.abc_screen_simple_overlay_action_mode, (ViewGroup) null) : (ViewGroup) from.inflate(com.talabat.R.layout.abc_screen_simple, (ViewGroup) null);
+            viewGroup = this.f50967H ? (ViewGroup) from.inflate(com.sanad.R.layout.abc_screen_simple_overlay_action_mode, (ViewGroup) null) : (ViewGroup) from.inflate(com.sanad.R.layout.abc_screen_simple, (ViewGroup) null);
         } else if (this.f50968I) {
-            viewGroup = (ViewGroup) from.inflate(com.talabat.R.layout.abc_dialog_title_material, (ViewGroup) null);
+            viewGroup = (ViewGroup) from.inflate(com.sanad.R.layout.abc_dialog_title_material, (ViewGroup) null);
             this.f50966G = false;
             this.f50965F = false;
         } else if (this.f50965F) {
             TypedValue typedValue = new TypedValue();
-            context.getTheme().resolveAttribute(com.talabat.R.attr.actionBarTheme, typedValue, true);
-            viewGroup = (ViewGroup) LayoutInflater.from(typedValue.resourceId != 0 ? new C4546d(context, typedValue.resourceId) : context).inflate(com.talabat.R.layout.abc_screen_toolbar, (ViewGroup) null);
-            InterfaceC1239l0 interfaceC1239l0 = (InterfaceC1239l0) viewGroup.findViewById(com.talabat.R.id.decor_content_parent);
+            context.getTheme().resolveAttribute(com.sanad.R.attr.actionBarTheme, typedValue, true);
+            viewGroup = (ViewGroup) LayoutInflater.from(typedValue.resourceId != 0 ? new C4546d(context, typedValue.resourceId) : context).inflate(com.sanad.R.layout.abc_screen_toolbar, (ViewGroup) null);
+            InterfaceC1239l0 interfaceC1239l0 = (InterfaceC1239l0) viewGroup.findViewById(com.sanad.R.id.decor_content_parent);
             this.f50998r = interfaceC1239l0;
             interfaceC1239l0.setWindowCallback(this.f50994l.getCallback());
             if (this.f50966G) {
@@ -1078,7 +1078,7 @@ public final class LayoutInflaterFactory2C4082A extends AbstractC4109p implement
         WeakHashMap weakHashMap = W.f13115a;
         N.c(viewGroup, c4111r);
         if (this.f50998r == null) {
-            this.f50961B = (TextView) viewGroup.findViewById(com.talabat.R.id.title);
+            this.f50961B = (TextView) viewGroup.findViewById(com.sanad.R.id.title);
         }
         boolean z5 = p1.f20581a;
         try {
@@ -1089,7 +1089,7 @@ public final class LayoutInflaterFactory2C4082A extends AbstractC4109p implement
             method.invoke(viewGroup, null);
         } catch (IllegalAccessException | NoSuchMethodException | InvocationTargetException unused) {
         }
-        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(com.talabat.R.id.action_bar_activity_content);
+        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(com.sanad.R.id.action_bar_activity_content);
         ViewGroup viewGroup2 = (ViewGroup) this.f50994l.findViewById(R.id.content);
         if (viewGroup2 != null) {
             while (viewGroup2.getChildCount() > 0) {

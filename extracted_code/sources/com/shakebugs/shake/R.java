@@ -476,7 +476,7 @@ public final class R {
     }
 
     public static final class styleable {
-        public static int[] shake_sdk_InkView = {com.talabat.R.attr.shake_sdk_inkFlags};
+        public static int[] shake_sdk_InkView = {com.sanad.R.attr.shake_sdk_inkFlags};
         public static int shake_sdk_InkView_shake_sdk_inkFlags;
 
         private styleable() {

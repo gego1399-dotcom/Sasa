@@ -115,32 +115,32 @@ public final class k<S> extends s {
         LayoutInflater cloneInContext = layoutInflater.cloneInContext(contextThemeWrapper);
         Month month = this.f31289F.f31255a;
         if (l.h0(contextThemeWrapper, R.attr.windowFullscreen)) {
-            i10 = com.talabat.R.layout.mtrl_calendar_vertical;
+            i10 = com.sanad.R.layout.mtrl_calendar_vertical;
             i11 = 1;
         } else {
-            i10 = com.talabat.R.layout.mtrl_calendar_horizontal;
+            i10 = com.sanad.R.layout.mtrl_calendar_horizontal;
             i11 = 0;
         }
         View inflate = cloneInContext.inflate(i10, viewGroup, false);
         Resources resources = requireContext().getResources();
-        int dimensionPixelOffset = resources.getDimensionPixelOffset(com.talabat.R.dimen.mtrl_calendar_navigation_bottom_padding) + resources.getDimensionPixelOffset(com.talabat.R.dimen.mtrl_calendar_navigation_top_padding) + resources.getDimensionPixelSize(com.talabat.R.dimen.mtrl_calendar_navigation_height);
-        int dimensionPixelSize = resources.getDimensionPixelSize(com.talabat.R.dimen.mtrl_calendar_days_of_week_height);
+        int dimensionPixelOffset = resources.getDimensionPixelOffset(com.sanad.R.dimen.mtrl_calendar_navigation_bottom_padding) + resources.getDimensionPixelOffset(com.sanad.R.dimen.mtrl_calendar_navigation_top_padding) + resources.getDimensionPixelSize(com.sanad.R.dimen.mtrl_calendar_navigation_height);
+        int dimensionPixelSize = resources.getDimensionPixelSize(com.sanad.R.dimen.mtrl_calendar_days_of_week_height);
         int i12 = o.f31326d;
-        inflate.setMinimumHeight(dimensionPixelOffset + dimensionPixelSize + (resources.getDimensionPixelOffset(com.talabat.R.dimen.mtrl_calendar_month_vertical_padding) * (i12 - 1)) + (resources.getDimensionPixelSize(com.talabat.R.dimen.mtrl_calendar_day_height) * i12) + resources.getDimensionPixelOffset(com.talabat.R.dimen.mtrl_calendar_bottom_padding));
-        GridView gridView = (GridView) inflate.findViewById(com.talabat.R.id.mtrl_calendar_days_of_week);
+        inflate.setMinimumHeight(dimensionPixelOffset + dimensionPixelSize + (resources.getDimensionPixelOffset(com.sanad.R.dimen.mtrl_calendar_month_vertical_padding) * (i12 - 1)) + (resources.getDimensionPixelSize(com.sanad.R.dimen.mtrl_calendar_day_height) * i12) + resources.getDimensionPixelOffset(com.sanad.R.dimen.mtrl_calendar_bottom_padding));
+        GridView gridView = (GridView) inflate.findViewById(com.sanad.R.id.mtrl_calendar_days_of_week);
         W.l(gridView, new W1.d(1));
         int i13 = this.f31289F.f31259e;
         gridView.setAdapter((ListAdapter) (i13 > 0 ? new e(i13) : new e()));
         gridView.setNumColumns(month.f31267d);
         gridView.setEnabled(false);
-        this.f31294K = (RecyclerView) inflate.findViewById(com.talabat.R.id.mtrl_calendar_months);
+        this.f31294K = (RecyclerView) inflate.findViewById(com.sanad.R.id.mtrl_calendar_months);
         getContext();
         this.f31294K.setLayoutManager(new g(this, i11, i11));
         this.f31294K.setTag("MONTHS_VIEW_GROUP_TAG");
         r rVar = new r(contextThemeWrapper, this.f31289F, new h(this));
         this.f31294K.setAdapter(rVar);
-        int integer = contextThemeWrapper.getResources().getInteger(com.talabat.R.integer.mtrl_calendar_year_selector_span);
-        RecyclerView recyclerView3 = (RecyclerView) inflate.findViewById(com.talabat.R.id.mtrl_calendar_year_selector_frame);
+        int integer = contextThemeWrapper.getResources().getInteger(com.sanad.R.integer.mtrl_calendar_year_selector_span);
+        RecyclerView recyclerView3 = (RecyclerView) inflate.findViewById(com.sanad.R.id.mtrl_calendar_year_selector_frame);
         this.f31293J = recyclerView3;
         if (recyclerView3 != null) {
             recyclerView3.setHasFixedSize(true);
@@ -148,18 +148,18 @@ public final class k<S> extends s {
             this.f31293J.setAdapter(new w(this));
             this.f31293J.g(new i(this));
         }
-        if (inflate.findViewById(com.talabat.R.id.month_navigation_fragment_toggle) != null) {
-            MaterialButton materialButton = (MaterialButton) inflate.findViewById(com.talabat.R.id.month_navigation_fragment_toggle);
+        if (inflate.findViewById(com.sanad.R.id.month_navigation_fragment_toggle) != null) {
+            MaterialButton materialButton = (MaterialButton) inflate.findViewById(com.sanad.R.id.month_navigation_fragment_toggle);
             materialButton.setTag("SELECTOR_TOGGLE_TAG");
             W.l(materialButton, new Dc.i(4, this));
-            View findViewById = inflate.findViewById(com.talabat.R.id.month_navigation_previous);
+            View findViewById = inflate.findViewById(com.sanad.R.id.month_navigation_previous);
             this.f31295L = findViewById;
             findViewById.setTag("NAVIGATION_PREV_TAG");
-            View findViewById2 = inflate.findViewById(com.talabat.R.id.month_navigation_next);
+            View findViewById2 = inflate.findViewById(com.sanad.R.id.month_navigation_next);
             this.f31296M = findViewById2;
             findViewById2.setTag("NAVIGATION_NEXT_TAG");
-            this.f31297N = inflate.findViewById(com.talabat.R.id.mtrl_calendar_year_selector_frame);
-            this.f31298O = inflate.findViewById(com.talabat.R.id.mtrl_calendar_day_selector_frame);
+            this.f31297N = inflate.findViewById(com.sanad.R.id.mtrl_calendar_year_selector_frame);
+            this.f31298O = inflate.findViewById(com.sanad.R.id.mtrl_calendar_day_selector_frame);
             f0(1);
             materialButton.setText(this.f31290G.c());
             this.f31294K.h(new j(this, rVar, materialButton));

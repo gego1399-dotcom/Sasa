@@ -34,7 +34,7 @@ import com.checkout.components.core.network.model.response.PaymentAction$ThreeDS
 import com.google.android.gms.common.internal.Preconditions;
 import com.google.android.gms.dynamic.ObjectWrapper;
 import com.google.android.gms.maps.model.PinConfig;
-import com.talabat.R;
+import com.sanad.R;
 import ec.r;
 import ec.s;
 import ec.u;

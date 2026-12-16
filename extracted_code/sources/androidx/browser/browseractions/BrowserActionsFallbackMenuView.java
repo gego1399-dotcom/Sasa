@@ -4,7 +4,7 @@ import android.content.Context;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.LinearLayout;
-import com.talabat.R;
+import com.sanad.R;
 
 @Deprecated
 /* loaded from: classes3.dex */

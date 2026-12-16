@@ -72,7 +72,7 @@ import com.checkout.components.interfaces.model.ComponentName;
 import com.checkout.components.interfaces.model.PaymentMethodName;
 import com.checkout.components.rememberme.di.DiComponent;
 import com.google.android.gms.internal.measurement.AbstractC2205j0;
-import com.talabat.R;
+import com.sanad.R;
 import d1.D;
 import d1.M;
 import d9.AbstractC2870b;

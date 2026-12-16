@@ -219,7 +219,7 @@ public final class f extends g implements Drawable.Callback, Nc.g {
     public ColorStateList f7868z;
 
     public f(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, com.talabat.R.attr.chipStyle, com.talabat.R.style.Widget_MaterialComponents_Chip_Action);
+        super(context, attributeSet, com.sanad.R.attr.chipStyle, com.sanad.R.style.Widget_MaterialComponents_Chip_Action);
         this.f7812B = -1.0f;
         this.V0 = new Paint(1);
         this.f7840W0 = new Paint.FontMetrics();

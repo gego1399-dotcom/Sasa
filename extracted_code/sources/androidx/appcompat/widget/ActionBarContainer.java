@@ -9,7 +9,7 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.widget.FrameLayout;
 import androidx.recyclerview.widget.LinearLayoutManager;
-import com.talabat.R;
+import com.sanad.R;
 import k.AbstractC3997a;
 
 /* loaded from: classes3.dex */

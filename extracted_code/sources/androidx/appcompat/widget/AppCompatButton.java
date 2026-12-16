@@ -10,7 +10,7 @@ import android.view.ActionMode;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Button;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public class AppCompatButton extends Button {

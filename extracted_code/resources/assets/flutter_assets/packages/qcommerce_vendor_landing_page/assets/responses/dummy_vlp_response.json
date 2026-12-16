@@ -53,7 +53,7 @@
       "title": "Shop by Category",
       "tags_overlay": {
         "fresh": {
-          "deeplink": "talabat://generic-onboarding/fresh?overlay=true",
+          "deeplink": "sanad://generic-onboarding/fresh?overlay=true",
           "preferences": "seen_fresh_overlay",
           "show_after_days": "-1"
         }

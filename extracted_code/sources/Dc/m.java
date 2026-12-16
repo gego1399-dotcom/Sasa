@@ -12,7 +12,7 @@ import android.widget.FrameLayout;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
 import l.AbstractDialogC4084C;

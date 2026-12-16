@@ -8,7 +8,7 @@ import android.view.ViewGroup;
 import android.view.animation.AnimationUtils;
 import androidx.fragment.app.C0;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 import java.util.Objects;
 

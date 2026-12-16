@@ -1,7 +1,7 @@
 {
   "tags_overlay": {
     "fresh": {
-      "deeplink": "talabat://generic-onboarding/fresh?overlay=true",
+      "deeplink": "sanad://generic-onboarding/fresh?overlay=true",
       "preferences": "seen_fresh_overlay",
       "show_after_days": "-1"
     }
@@ -59,7 +59,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/d110161e-acbe-4965-80be-3ce7b5e94e15.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/d110161e-acbe-4965-80be-3ce7b5e94e15.png"
         }
       ],
       "count": 546
@@ -101,7 +101,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/4d6507b7-f573-40eb-a95b-ff896cab5924.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/4d6507b7-f573-40eb-a95b-ff896cab5924.png"
         }
       ],
       "count": 442,
@@ -154,7 +154,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/db07ee11-47bf-4b73-a95e-4dc04c20e2e0.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/db07ee11-47bf-4b73-a95e-4dc04c20e2e0.png"
         }
       ],
       "count": 318
@@ -196,7 +196,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/Poultry%20&%20meat%20seaaaaa.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/Tmart%20UAE%20Campaign%20banners%20and%20Icons/Poultry%20&%20meat%20seaaaaa.png"
         }
       ],
       "count": 124
@@ -248,7 +248,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/99b63d79-7595-4f30-8889-ae287f59aaa3.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/99b63d79-7595-4f30-8889-ae287f59aaa3.png"
         }
       ],
       "count": 104
@@ -305,7 +305,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/c72d98c1-37d9-491e-88d8-ab2220ff4c22.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/c72d98c1-37d9-491e-88d8-ab2220ff4c22.png"
         }
       ],
       "count": 317
@@ -372,7 +372,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/ceb9129b-ec1f-4b80-b05e-58947c33f838.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/ceb9129b-ec1f-4b80-b05e-58947c33f838.png"
         }
       ],
       "count": 513
@@ -424,7 +424,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/1e2d2fbb-c553-4a87-85cb-0fcf886339a5.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/1e2d2fbb-c553-4a87-85cb-0fcf886339a5.png"
         }
       ],
       "count": 550
@@ -471,7 +471,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/44987491-eb1e-46c2-93a4-16d6c928451e.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/44987491-eb1e-46c2-93a4-16d6c928451e.png"
         }
       ],
       "count": 548
@@ -513,7 +513,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/0a97fab6-a309-4dae-8d3e-ad530e2f54ee.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/0a97fab6-a309-4dae-8d3e-ad530e2f54ee.png"
         }
       ],
       "count": 1362
@@ -555,7 +555,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/95ae776c-9c83-476e-8237-cede6fe4a6d6.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/95ae776c-9c83-476e-8237-cede6fe4a6d6.png"
         }
       ],
       "count": 331
@@ -612,7 +612,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/db5081df-fde5-428f-939e-9cf6c7e014fe.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/db5081df-fde5-428f-939e-9cf6c7e014fe.png"
         }
       ],
       "count": 389
@@ -649,7 +649,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/fe6e2431-6ac3-4101-97ce-3dcf923fcb27.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/fe6e2431-6ac3-4101-97ce-3dcf923fcb27.png"
         }
       ],
       "count": 219
@@ -686,7 +686,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/product-information-management/69846e35d5d7a9bb76c4cc01.png"
+          "url": "https://sanad.dhmedia.io/image/product-information-management/69846e35d5d7a9bb76c4cc01.png"
         }
       ],
       "count": 193
@@ -723,7 +723,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/c08b8bcc-e1bb-4745-b170-767d38be508c.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/c08b8bcc-e1bb-4745-b170-767d38be508c.png"
         }
       ],
       "count": 353
@@ -790,7 +790,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/f21a3c88-fe39-4841-99fd-285a4bd9d6a6.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/f21a3c88-fe39-4841-99fd-285a4bd9d6a6.png"
         }
       ],
       "count": 487
@@ -827,7 +827,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/product-information-management/696f5dccc6999487aafaf1ed.png"
+          "url": "https://sanad.dhmedia.io/image/product-information-management/696f5dccc6999487aafaf1ed.png"
         }
       ],
       "count": 186
@@ -884,7 +884,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/5c4b73ea-b6db-46b7-8b49-d3814dfb1fec.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/5c4b73ea-b6db-46b7-8b49-d3814dfb1fec.png"
         }
       ],
       "count": 922
@@ -916,7 +916,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/af1d14d0-d79c-4dd2-9971-2290d3bf7281.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/af1d14d0-d79c-4dd2-9971-2290d3bf7281.png"
         }
       ],
       "count": 147
@@ -943,7 +943,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/65a9fc92-dd73-4f3c-a189-79f7448f9a43.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/65a9fc92-dd73-4f3c-a189-79f7448f9a43.png"
         }
       ],
       "count": 212
@@ -995,7 +995,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/58ed2c94-2f6d-4410-8d9c-15c42ab5d66a.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/58ed2c94-2f6d-4410-8d9c-15c42ab5d66a.png"
         }
       ],
       "count": 734
@@ -1022,7 +1022,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/a605495e-f1b0-4e38-bc18-5a2e03268565.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/a605495e-f1b0-4e38-bc18-5a2e03268565.png"
         }
       ],
       "count": 159
@@ -1064,7 +1064,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/5edb30f4-d2f1-409f-a9a9-474dc19a9f49.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/5edb30f4-d2f1-409f-a9a9-474dc19a9f49.png"
         }
       ],
       "count": 132
@@ -1106,7 +1106,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/1e657646-86d4-4c6d-ad5d-ef1b61305849.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/1e657646-86d4-4c6d-ad5d-ef1b61305849.png"
         }
       ],
       "count": 170
@@ -1133,7 +1133,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/dab0891f-e543-4316-8748-c8140cf8462e.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/dab0891f-e543-4316-8748-c8140cf8462e.png"
         }
       ],
       "count": 18
@@ -1165,7 +1165,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/be36d498-a3ab-46f5-a3f4-5595bd9a62f8.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/be36d498-a3ab-46f5-a3f4-5595bd9a62f8.png"
         }
       ],
       "count": 106
@@ -1207,7 +1207,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/01ce4fda-1c08-45a3-9d5e-a6b6c1475cc6.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/01ce4fda-1c08-45a3-9d5e-a6b6c1475cc6.png"
         }
       ],
       "count": 168
@@ -1244,7 +1244,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/product-information-management/69846f7ed42f5e7b0b705b8e.png"
+          "url": "https://sanad.dhmedia.io/image/product-information-management/69846f7ed42f5e7b0b705b8e.png"
         }
       ],
       "count": 137
@@ -1271,7 +1271,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/74726915-3118-46dc-a4cc-e269b1f073ea.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/74726915-3118-46dc-a4cc-e269b1f073ea.png"
         }
       ],
       "count": 58
@@ -1298,7 +1298,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/fac1d1c5-7e8c-45a2-9f50-534fed697df8.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/fac1d1c5-7e8c-45a2-9f50-534fed697df8.png"
         }
       ],
       "count": 47
@@ -1325,7 +1325,7 @@
       ],
       "image_urls": [
         {
-          "url": "https://talabat.dhmedia.io/image/darkstores/nv-global-catalog/ae/907fa81f-2076-42f5-bd2c-8a095d661189.png"
+          "url": "https://sanad.dhmedia.io/image/darkstores/nv-global-catalog/ae/907fa81f-2076-42f5-bd2c-8a095d661189.png"
         }
       ],
       "count": 33

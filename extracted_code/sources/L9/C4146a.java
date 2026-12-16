@@ -12,7 +12,7 @@ import com.checkout.components.paymentmethods.core.savedcard.model.SchemeImageSt
 import com.checkout.components.ui.model.CardScheme;
 import com.checkout.components.ui.utils.extensions.Utils;
 import com.shakebugs.shake.internal.O2;
-import com.talabat.R;
+import com.sanad.R;
 import k9.i;
 import kotlin.jvm.internal.Intrinsics;
 import m9.C4217c;

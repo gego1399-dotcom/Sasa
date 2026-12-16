@@ -91,7 +91,7 @@ public class SwitchCompat extends CompoundButton {
     private static final int[] CHECKED_STATE_SET = {R.attr.state_checked};
 
     public SwitchCompat(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, com.talabat.R.attr.switchStyle);
+        this(context, attributeSet, com.sanad.R.attr.switchStyle);
     }
 
     private C1263y getEmojiTextViewHelper() {
@@ -627,7 +627,7 @@ public class SwitchCompat extends CompoundButton {
             if (Build.VERSION.SDK_INT >= 30) {
                 Object obj = this.mTextOn;
                 if (obj == null) {
-                    obj = getResources().getString(com.talabat.R.string.abc_capital_on);
+                    obj = getResources().getString(com.sanad.R.string.abc_capital_on);
                 }
                 WeakHashMap weakHashMap = R1.W.f13115a;
                 new R1.J(2).b(this, obj);
@@ -635,7 +635,7 @@ public class SwitchCompat extends CompoundButton {
         } else if (Build.VERSION.SDK_INT >= 30) {
             Object obj2 = this.mTextOff;
             if (obj2 == null) {
-                obj2 = getResources().getString(com.talabat.R.string.abc_capital_off);
+                obj2 = getResources().getString(com.sanad.R.string.abc_capital_off);
             }
             WeakHashMap weakHashMap2 = R1.W.f13115a;
             new R1.J(2).b(this, obj2);
@@ -772,7 +772,7 @@ public class SwitchCompat extends CompoundButton {
         }
         Object obj = this.mTextOff;
         if (obj == null) {
-            obj = getResources().getString(com.talabat.R.string.abc_capital_off);
+            obj = getResources().getString(com.sanad.R.string.abc_capital_off);
         }
         WeakHashMap weakHashMap = R1.W.f13115a;
         new R1.J(2).b(this, obj);
@@ -786,7 +786,7 @@ public class SwitchCompat extends CompoundButton {
         }
         Object obj = this.mTextOn;
         if (obj == null) {
-            obj = getResources().getString(com.talabat.R.string.abc_capital_on);
+            obj = getResources().getString(com.sanad.R.string.abc_capital_on);
         }
         WeakHashMap weakHashMap = R1.W.f13115a;
         new R1.J(2).b(this, obj);

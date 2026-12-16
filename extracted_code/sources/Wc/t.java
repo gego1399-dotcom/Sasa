@@ -17,7 +17,7 @@ import android.widget.Filterable;
 import android.widget.ListAdapter;
 import androidx.appcompat.widget.J0;
 import com.google.android.material.textfield.TextInputLayout;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.List;
 import java.util.Locale;
 import yc.AbstractC5339a;

@@ -19,7 +19,7 @@ import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import com.google.android.gms.common.util.PlatformVersion;
 import com.google.android.gms.wallet.button.ButtonOptions;
-import com.talabat.R;
+import com.sanad.R;
 import o2.C4479d;
 import uc.AbstractC4919b;
 

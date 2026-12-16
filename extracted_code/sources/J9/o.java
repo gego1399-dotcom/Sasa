@@ -27,7 +27,7 @@ import com.checkout.components.interfaces.uicustomisation.designtoken.DefaultCol
 import com.checkout.components.rememberme.di.DiComponent;
 import com.checkout.components.ui.utils.extensions.Utils;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import d1.M;
 import d9.AbstractC2870b;
 import e0.AbstractC3101e;

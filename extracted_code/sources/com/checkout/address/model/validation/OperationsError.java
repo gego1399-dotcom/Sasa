@@ -1,7 +1,7 @@
 package com.checkout.address.model.validation;
 
 import I8.a;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.Metadata;
 import kotlin.jvm.internal.DefaultConstructorMarker;
 import kotlin.jvm.internal.Intrinsics;

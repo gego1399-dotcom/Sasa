@@ -31,7 +31,7 @@ import com.google.crypto.tink.shaded.protobuf.e0;
 import com.google.crypto.tink.shaded.protobuf.i0;
 import com.google.crypto.tink.shaded.protobuf.t0;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import dl.AbstractC3024A;
 import dl.C3070w;
 import dl.K0;
@@ -2391,7 +2391,7 @@ public abstract /* synthetic */ class I implements Decoder, InterfaceC5072a {
         boolean z5 = dVar == dVar2 || dVar == Mg.d.f10281c;
         String str2 = (dVar == dVar2 || dVar == Mg.d.f10281c) ? "UA-60087342-12" : "UA-60087342-6";
         boolean z6 = fh.p.f44763a;
-        fh.p.a(context, new PerseusParamsConfig("", "com.talabat", "Talabat", string, "", str2, "talabat", z5, str, 100, 0L, null, null, null, null, null, false, null, null, null, null, null, 0L, 0L, 0L, null, 67107840, null));
+        fh.p.a(context, new PerseusParamsConfig("", "com.sanad", "Sanad", string, "", str2, "sanad", z5, str, 100, 0L, null, null, null, null, null, false, null, null, null, null, null, 0L, 0L, 0L, null, 67107840, null));
     }
 
     public static final Object W0(InterfaceC1417w interfaceC1417w, String str, Cj.c cVar) {

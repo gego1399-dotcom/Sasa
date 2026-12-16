@@ -16,7 +16,7 @@ import Z9.g;
 import aa.C1138d;
 import com.checkout.components.interfaces.uicustomisation.designtoken.DesignTokens;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3497m0;
 import h0.C3498n;
 import h0.C3507s;

@@ -79,7 +79,7 @@ public final class i {
         C0280u c0280u = new C0280u(context, "live_activity_silent");
         Intrinsics.d(context, "context");
         String packageName = context.getPackageName();
-        int identifier = context.getResources().getIdentifier("talabat_notification_small_white", "mipmap", packageName);
+        int identifier = context.getResources().getIdentifier("sanad_notification_small_white", "mipmap", packageName);
         if (identifier == 0 && (identifier = context.getResources().getIdentifier("ic_launcher", "mipmap", packageName)) == 0) {
             identifier = 2131231096;
         }

@@ -33,7 +33,7 @@ import androidx.lifecycle.InterfaceC1349x;
 import androidx.lifecycle.Z;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.room.I;
-import com.talabat.R;
+import com.sanad.R;
 import dl.J;
 import h0.InterfaceC3490j;
 import java.util.LinkedHashMap;

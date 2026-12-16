@@ -66,7 +66,7 @@
         "text": "Rider call, chat, and live tracking unavailable",
         "link_text": null,
         "background_color": "alert30",
-        "image_url": "https://images.deliveryhero.io/image/talabat/poh/RIDER_BANNER_TMP.png",
+        "image_url": "https://images.deliveryhero.io/image/sanad/poh/RIDER_BANNER_TMP.png",
         "on_click": null,
         "on_load": null,
         "on_visible": null
@@ -87,16 +87,16 @@
       "data": {
         "label": "Where is my order?",
         "descriptor": "Call vendor_name_en",
-        "leading_image": "https://images.deliveryhero.io/image/talabat/restaurants/logo_en",
+        "leading_image": "https://images.deliveryhero.io/image/sanad/restaurants/logo_en",
         "image_border_radius": 0.0,
         "display_divider": true
       },
       "trailing_widget": {
         "type": "RatioImage",
         "data": {
-          "image_url": "https://images.deliveryhero.io/image/talabat/poh/TMP_VENDOR_CALL_BUTTON_NEW.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/poh/TMP_VENDOR_CALL_BUTTON_NEW.png",
           "image_ratio": "oneToOne",
-          "placeholder_image_url": "https://images.deliveryhero.io/image/talabat/poh/TMP_VENDOR_CALL_BUTTON_NEW.png"
+          "placeholder_image_url": "https://images.deliveryhero.io/image/sanad/poh/TMP_VENDOR_CALL_BUTTON_NEW.png"
         },
         "style": {
           "height": 36.0,
@@ -124,13 +124,13 @@
         "subtitle": null,
         "text": "is your delivery hero for today",
         "image_url": null,
-        "leading_image": "https://images.deliveryhero.io/image/talabat/poh/remix/fast-delivery-spot-icon.png",
+        "leading_image": "https://images.deliveryhero.io/image/sanad/poh/remix/fast-delivery-spot-icon.png",
         "trailing_widget": {
           "type": "RatioImage",
           "data": {
-            "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png",
+            "image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/message-call-icon-rider.png",
             "image_ratio": "oneToOne",
-            "placeholder_image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/message-call-icon-rider.png"
+            "placeholder_image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/message-call-icon-rider.png"
           },
           "style": {
             "height": 36.0,
@@ -148,7 +148,7 @@
                 "data": {
                   "title": "How would you like to get in touch?",
                   "text": "Romany currently on the road. To prioritize their safety, hold off on calling them just now.",
-                  "image_url": "https://images.deliveryhero.io/image/talabat/poh/remix/delivery-bike-talabat.png",
+                  "image_url": "https://images.deliveryhero.io/image/sanad/poh/remix/delivery-bike-sanad.png",
                   "alignment": "center",
                   "buttons": [
                     {
@@ -159,7 +159,7 @@
                         "type": "DeepLink",
                         "text": "Chat",
                         "args": {
-                          "link": "talabat://?s=rc&orderId=1718151691",
+                          "link": "sanad://?s=rc&orderId=1718151691",
                           "tracking_event_name": "contact_option_clicked",
                           "feature_name": null,
                           "tracking_event_attributes": {
@@ -250,7 +250,7 @@
         "title": "vendor_name_en",
         "subtitle": "area_name_en",
         "text": null,
-        "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/logo_en",
+        "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/logo_en",
         "items": [
           {
             "text": "item_english_name",
@@ -318,7 +318,7 @@
         "type": "DeepLink",
         "text": null,
         "args": {
-          "link": "talabat://?s=ghc&i=485138513",
+          "link": "sanad://?s=ghc&i=485138513",
           "tracking_event_name": "helpcentre_link_clicked",
           "feature_name": null
         }

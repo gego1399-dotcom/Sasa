@@ -48,7 +48,7 @@
             "screenType": "tdine",
             "source": "checkout_screen"
         },
-        "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dineout"
+        "url": "https://api.sanad.com/pro/v1/bff/ae/banners/dineout"
     },
     "pro_banner_attributes_db": {
         "action": "POST",
@@ -58,7 +58,7 @@
             "screenType": "tdine",
             "source": "checkout_screen"
         },
-        "url": "https://api.talabat.com/pro/v1/bff/ae/banners/dineout"
+        "url": "https://api.sanad.com/pro/v1/bff/ae/banners/dineout"
     },
     "pro_benefits": {
         "amount": 1.0,

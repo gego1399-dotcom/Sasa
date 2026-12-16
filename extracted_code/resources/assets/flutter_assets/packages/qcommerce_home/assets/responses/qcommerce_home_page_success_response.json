@@ -93,7 +93,7 @@
       "items": [
         {
           "hero_image_url": "https://images.dhmedia.io/image/darkstores/Remix%20visuals/QC%20home/Frame%2026081087.png",
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/talabat_mart_logo638422835039114476.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/sanad_mart_logo638422835039114476.png",
           "branch_id": 600398,
           "is_migrated": false,
           "is_darkstore": true,
@@ -112,7 +112,7 @@
           "vendor_status": 2
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/talabat_mart_logo638422835039114476.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/sanad_mart_logo638422835039114476.png",
           "branch_id": 600398,
           "is_migrated": false,
           "is_darkstore": true,
@@ -134,7 +134,7 @@
           "vendor_status": 1
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/talabat_mart_logo638422835039114476.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/sanad_mart_logo638422835039114476.png",
           "branch_id": 600398,
           "is_migrated": false,
           "is_darkstore": true,
@@ -150,7 +150,7 @@
           "vendor_status": 1
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/lolo_logo638150069040898863.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/lolo_logo638150069040898863.png",
           "branch_id": 701716,
           "is_migrated": true,
           "is_darkstore": false,
@@ -159,7 +159,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Viva_logo638422842474358539.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Viva_logo638422842474358539.png",
           "branch_id": 656896,
           "is_migrated": true,
           "is_darkstore": false,
@@ -168,7 +168,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Al_Maya_Final_Logo638378738039213150.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Al_Maya_Final_Logo638378738039213150.png",
           "branch_id": 641002,
           "is_migrated": true,
           "is_darkstore": false,
@@ -188,7 +188,7 @@
       "layout_type": "horizontal",
       "items": [
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/talabat_mart_logo638422835039114476.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/sanad_mart_logo638422835039114476.png",
           "branch_id": 600398,
           "is_migrated": false,
           "is_darkstore": true,
@@ -197,7 +197,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/lolo_logo638150069040898863.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/lolo_logo638150069040898863.png",
           "branch_id": 701716,
           "is_migrated": true,
           "is_darkstore": false,
@@ -206,7 +206,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Viva_logo638422842474358539.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Viva_logo638422842474358539.png",
           "branch_id": 656896,
           "is_migrated": true,
           "is_darkstore": false,
@@ -215,7 +215,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Al_Maya_Final_Logo638378738039213150.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Al_Maya_Final_Logo638378738039213150.png",
           "branch_id": 641002,
           "is_migrated": true,
           "is_darkstore": false,
@@ -224,7 +224,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/NWM_LOGO_2638170679346432001.jpg",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/NWM_LOGO_2638170679346432001.jpg",
           "branch_id": 704665,
           "is_migrated": true,
           "is_darkstore": false,
@@ -233,7 +233,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Safestway_signage_2__637496363354035662.jpg",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Safestway_signage_2__637496363354035662.jpg",
           "branch_id": 632165,
           "is_migrated": true,
           "is_darkstore": false,
@@ -242,7 +242,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/MS_Logo638181824777499437.PNG",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/MS_Logo638181824777499437.PNG",
           "branch_id": 702983,
           "is_migrated": true,
           "is_darkstore": false,
@@ -251,7 +251,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Adnoc_Oasis_Logo_OAS_637241860257542014.jpg",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Adnoc_Oasis_Logo_OAS_637241860257542014.jpg",
           "branch_id": 636031,
           "is_migrated": true,
           "is_darkstore": false,
@@ -260,7 +260,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/lifco_image_6380665747345638066574735103384.png",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/lifco_image_6380665747345638066574735103384.png",
           "branch_id": 665687,
           "is_migrated": true,
           "is_darkstore": false,
@@ -269,7 +269,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Allday_Market_200x180600x638217157352694596.jpg",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Allday_Market_200x180600x638217157352694596.jpg",
           "branch_id": 674291,
           "is_migrated": true,
           "is_darkstore": false,
@@ -278,7 +278,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/Layer_1_637028136056583309.jpg",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/Layer_1_637028136056583309.jpg",
           "branch_id": 38692,
           "is_migrated": true,
           "is_darkstore": false,
@@ -287,7 +287,7 @@
           "is_tpro": true
         },
         {
-          "image_url": "https://images.deliveryhero.io/image/talabat/restaurants/logo_637458958434414900.jpg",
+          "image_url": "https://images.deliveryhero.io/image/sanad/restaurants/logo_637458958434414900.jpg",
           "branch_id": 35279,
           "is_migrated": true,
           "is_darkstore": false,

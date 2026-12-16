@@ -10,7 +10,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.widget.RemoteViews;
 import androidx.core.graphics.drawable.IconCompat;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.ArrayList;
 
 /* renamed from: E1.u, reason: case insensitive filesystem */

@@ -7,7 +7,7 @@ import com.checkout.components.interfaces.error.CheckoutErrorDetails;
 import com.checkout.components.interfaces.model.contact.Country;
 import com.checkout.components.rememberme.model.CustomerInfo;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 import gl.C3434V;
 import gl.a0;
 import gl.l0;

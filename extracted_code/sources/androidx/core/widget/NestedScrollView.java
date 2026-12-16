@@ -153,7 +153,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC0777v, In
     }
 
     public NestedScrollView(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, com.talabat.R.attr.nestedScrollViewStyle);
+        super(context, attributeSet, com.sanad.R.attr.nestedScrollViewStyle);
         this.f21176c = new Rect();
         this.f21182i = true;
         this.f21183j = false;
@@ -176,7 +176,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC0777v, In
         this.f21187p = viewConfiguration.getScaledTouchSlop();
         this.f21188q = viewConfiguration.getScaledMinimumFlingVelocity();
         this.f21189r = viewConfiguration.getScaledMaximumFlingVelocity();
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f21171E, com.talabat.R.attr.nestedScrollViewStyle, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f21171E, com.sanad.R.attr.nestedScrollViewStyle, 0);
         setFillViewport(obtainStyledAttributes.getBoolean(0, false));
         obtainStyledAttributes.recycle();
         this.f21195y = new C0778w();

@@ -79,17 +79,17 @@ public class TrackSelectionView extends LinearLayout {
         CheckedTextView checkedTextView = (CheckedTextView) from.inflate(R.layout.simple_list_item_single_choice, (ViewGroup) this, false);
         this.f21885c = checkedTextView;
         checkedTextView.setBackgroundResource(resourceId);
-        checkedTextView.setText(com.talabat.R.string.exo_track_selection_none);
+        checkedTextView.setText(com.sanad.R.string.exo_track_selection_none);
         checkedTextView.setEnabled(false);
         checkedTextView.setFocusable(true);
         checkedTextView.setOnClickListener(hVar);
         checkedTextView.setVisibility(8);
         addView(checkedTextView);
-        addView(from.inflate(com.talabat.R.layout.exo_list_divider, (ViewGroup) this, false));
+        addView(from.inflate(com.sanad.R.layout.exo_list_divider, (ViewGroup) this, false));
         CheckedTextView checkedTextView2 = (CheckedTextView) from.inflate(R.layout.simple_list_item_single_choice, (ViewGroup) this, false);
         this.f21886d = checkedTextView2;
         checkedTextView2.setBackgroundResource(resourceId);
-        checkedTextView2.setText(com.talabat.R.string.exo_track_selection_auto);
+        checkedTextView2.setText(com.sanad.R.string.exo_track_selection_auto);
         checkedTextView2.setEnabled(false);
         checkedTextView2.setFocusable(true);
         checkedTextView2.setOnClickListener(hVar);
@@ -158,7 +158,7 @@ public class TrackSelectionView extends LinearLayout {
             while (i13 < i11) {
                 LayoutInflater layoutInflater = this.f21884b;
                 if (i13 == 0) {
-                    addView(layoutInflater.inflate(com.talabat.R.layout.exo_list_divider, this, z11));
+                    addView(layoutInflater.inflate(com.sanad.R.layout.exo_list_divider, this, z11));
                 }
                 CheckedTextView checkedTextView3 = (CheckedTextView) layoutInflater.inflate((z13 || z14) ? R.layout.simple_list_item_multiple_choice : R.layout.simple_list_item_single_choice, this, z11);
                 checkedTextView3.setBackgroundResource(this.f21883a);
@@ -194,15 +194,15 @@ public class TrackSelectionView extends LinearLayout {
                     i19 = 2;
                 }
                 if (i19 == 2) {
-                    a2 = xVar.c(xVar.b(b7), (i18 == -1 || i16 == -1) ? "" : resources.getString(com.talabat.R.string.exo_track_resolution, Integer.valueOf(i18), Integer.valueOf(i16)), i14 != -1 ? resources2.getString(com.talabat.R.string.exo_track_bitrate, Float.valueOf(i14 / 1000000.0f)) : "");
+                    a2 = xVar.c(xVar.b(b7), (i18 == -1 || i16 == -1) ? "" : resources.getString(com.sanad.R.string.exo_track_resolution, Integer.valueOf(i18), Integer.valueOf(i16)), i14 != -1 ? resources2.getString(com.sanad.R.string.exo_track_bitrate, Float.valueOf(i14 / 1000000.0f)) : "");
                 } else if (i19 == 1) {
-                    a2 = xVar.c(xVar.a(b7), (i15 == -1 || i15 < 1) ? "" : i15 != 1 ? i15 != 2 ? (i15 == 6 || i15 == 7) ? resources.getString(com.talabat.R.string.exo_track_surround_5_point_1) : i15 != 8 ? resources.getString(com.talabat.R.string.exo_track_surround) : resources.getString(com.talabat.R.string.exo_track_surround_7_point_1) : resources.getString(com.talabat.R.string.exo_track_stereo) : resources.getString(com.talabat.R.string.exo_track_mono), i14 != -1 ? resources2.getString(com.talabat.R.string.exo_track_bitrate, Float.valueOf(i14 / 1000000.0f)) : "");
+                    a2 = xVar.c(xVar.a(b7), (i15 == -1 || i15 < 1) ? "" : i15 != 1 ? i15 != 2 ? (i15 == 6 || i15 == 7) ? resources.getString(com.sanad.R.string.exo_track_surround_5_point_1) : i15 != 8 ? resources.getString(com.sanad.R.string.exo_track_surround) : resources.getString(com.sanad.R.string.exo_track_surround_7_point_1) : resources.getString(com.sanad.R.string.exo_track_stereo) : resources.getString(com.sanad.R.string.exo_track_mono), i14 != -1 ? resources2.getString(com.sanad.R.string.exo_track_bitrate, Float.valueOf(i14 / 1000000.0f)) : "");
                 } else {
                     a2 = xVar.a(b7);
                 }
                 if (a2.isEmpty()) {
                     String str3 = b7.f21800d;
-                    a2 = (str3 == null || str3.trim().isEmpty()) ? resources.getString(com.talabat.R.string.exo_track_unknown) : resources.getString(com.talabat.R.string.exo_track_unknown_name, str3);
+                    a2 = (str3 == null || str3.trim().isEmpty()) ? resources.getString(com.sanad.R.string.exo_track_unknown) : resources.getString(com.sanad.R.string.exo_track_unknown_name, str3);
                 }
                 checkedTextView3.setText(a2);
                 checkedTextView3.setTag(lVarArr2[i13]);

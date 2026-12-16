@@ -7,7 +7,7 @@ import android.graphics.drawable.Drawable;
 import android.text.InputFilter;
 import android.util.AttributeSet;
 import android.widget.CheckBox;
-import com.talabat.R;
+import com.sanad.R;
 import oi.C4529e;
 
 /* loaded from: classes3.dex */

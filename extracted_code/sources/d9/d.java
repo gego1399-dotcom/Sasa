@@ -5,7 +5,7 @@ import G0.C0397f;
 import Ol.l;
 import com.checkout.components.interfaces.uicustomisation.designtoken.DesignTokens;
 import com.checkout.components.ui.utils.extensions.Utils;
-import com.talabat.R;
+import com.sanad.R;
 import e0.AbstractC3105f0;
 import h0.C3507s;
 import h0.InterfaceC3500o;

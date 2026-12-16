@@ -90,7 +90,7 @@ public final class e implements Oh.b, io.flutter.plugin.common.d {
         Context context = binding.f47276a;
         Intrinsics.c(context, "getApplicationContext(...)");
         this.f2730b = context;
-        MethodChannel methodChannel = new MethodChannel(binding.f47278c, "plugins.talabat.com/country_geofence_notifications");
+        MethodChannel methodChannel = new MethodChannel(binding.f47278c, "plugins.sanad.com/country_geofence_notifications");
         this.f2729a = methodChannel;
         methodChannel.b(this);
         Context context2 = this.f2730b;

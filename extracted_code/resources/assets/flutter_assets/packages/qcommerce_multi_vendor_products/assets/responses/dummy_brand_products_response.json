@@ -29,9 +29,9 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/643fc1a307a8af56c0926687.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/684fd3f3810598b63f6976c7.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/684fd3f3810598b63f6976c8.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/643fc1a307a8af56c0926687.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/684fd3f3810598b63f6976c7.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/684fd3f3810598b63f6976c8.jpg"
             ],
             "attributes": [
                 {
@@ -210,16 +210,16 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "200 ml",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/643fc1a307a8af56c0926687.JPG",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/643fc1a307a8af56c0926687.JPG",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/643fc1a307a8af56c0926687.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/643fc1a307a8af56c0926687.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/684fd3f3810598b63f6976c7.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/684fd3f3810598b63f6976c7.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/684fd3f3810598b63f6976c8.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/684fd3f3810598b63f6976c8.jpg"
                 }
             ],
             "category_id": "1a8d1a70-0623-4d33-9593-bddc240feed9",
@@ -263,12 +263,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=60db6c99-d77d-4c37-a976-13f1407b56b1&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=60db6c99-d77d-4c37-a976-13f1407b56b1&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "37792b26-df36-4342-bd55-9a6d2b8add2a",
@@ -297,12 +297,12 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v1.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v2.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v3.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v4.jpg",
-                "https://talabat.dhmedia.io/image/darkstores-qatar/Products/QR_902169.jpg"
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v1.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v2.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v3.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v4.jpg",
+                "https://sanad.dhmedia.io/image/darkstores-qatar/Products/QR_902169.jpg"
             ],
             "attributes": [
                 {
@@ -486,33 +486,33 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v1.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v1.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v2.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v2.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v3.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v3.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v4.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731v4.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores-qatar/Products/QR_902169.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores-qatar/Products/QR_902169.jpg"
                 }
             ],
             "category_id": "ebe74201-e046-46a6-be82-c4ac7b3d712b",
@@ -556,12 +556,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=37792b26-df36-4342-bd55-9a6d2b8add2a&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=37792b26-df36-4342-bd55-9a6d2b8add2a&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "6ee87e3b-71ef-4f13-b3e3-c08cf2456f24",
@@ -590,9 +590,9 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e353.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e468.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68c29aef5d9e5c3043f7e509.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e353.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e468.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68c29aef5d9e5c3043f7e509.jpg"
             ],
             "attributes": [
                 {
@@ -771,16 +771,16 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "1 Piece",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e353.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e353.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e353.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e353.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e468.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68c29aee5d9e5c3043f7e468.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68c29aef5d9e5c3043f7e509.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68c29aef5d9e5c3043f7e509.jpg"
                 }
             ],
             "category_id": "ebe74201-e046-46a6-be82-c4ac7b3d712b",
@@ -824,12 +824,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=6ee87e3b-71ef-4f13-b3e3-c08cf2456f24&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=6ee87e3b-71ef-4f13-b3e3-c08cf2456f24&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "191b03c8-c2ac-4172-8ac8-32f2c0b292db",
@@ -858,8 +858,8 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/68df7c9acfef70d93a235438.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68df7c9bcfef70d93a23547d.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/68df7c9acfef70d93a235438.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68df7c9bcfef70d93a23547d.jpg"
             ],
             "attributes": [
                 {
@@ -1033,13 +1033,13 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "75 ml",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7c9acfef70d93a235438.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7c9acfef70d93a235438.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7c9acfef70d93a235438.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7c9acfef70d93a235438.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7c9bcfef70d93a23547d.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7c9bcfef70d93a23547d.jpg"
                 }
             ],
             "category_id": "1a8d1a70-0623-4d33-9593-bddc240feed9",
@@ -1082,12 +1082,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=191b03c8-c2ac-4172-8ac8-32f2c0b292db&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=191b03c8-c2ac-4172-8ac8-32f2c0b292db&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "b8ea8364-f191-48c5-8133-7b0f660136a5",
@@ -1115,10 +1115,10 @@
                 "haircare_vlp"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748v1.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748v2.jpg",
-                "https://talabat.dhmedia.io/image/darkstores-qatar/Products/QR_902168.jpg"
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748v1.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748v2.jpg",
+                "https://sanad.dhmedia.io/image/darkstores-qatar/Products/QR_902168.jpg"
             ],
             "attributes": [
                 {
@@ -1302,23 +1302,23 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748.jpg"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748v1.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748v1.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748v2.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192748v2.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores-qatar/Products/QR_902168.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores-qatar/Products/QR_902168.jpg"
                 }
             ],
             "category_id": "ebe74201-e046-46a6-be82-c4ac7b3d712b",
@@ -1362,12 +1362,12 @@
                     {
                         "vendor_id": "952d48c6-d930-463d-8cb6-6058cbb52b0a",
                         "name": "Hawwaj, Abu Fatira TMP, West Abu Fetera Small Indust",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/HAWWAJ_LOGO_637277563291821040.jpg"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/HAWWAJ_LOGO_637277563291821040.jpg"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/952d48c6-d930-463d-8cb6-6058cbb52b0a/product?eventOrigin=brand_product_listing&productSku=b8ea8364-f191-48c5-8133-7b0f660136a5&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/952d48c6-d930-463d-8cb6-6058cbb52b0a/product?eventOrigin=brand_product_listing&productSku=b8ea8364-f191-48c5-8133-7b0f660136a5&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "33995d6c-5b00-48ef-b6b1-c2f307bc8547",
@@ -1396,11 +1396,11 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/6902387264d3b816f63ace10.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/6902387364d3b816f63ace51.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/6902387364d3b816f63ace9d.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/6902387364d3b816f63aced5.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/6902387264d3b816f63ace10.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/6902387364d3b816f63ace51.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/6902387364d3b816f63ace9d.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/6902387364d3b816f63aced5.jpg"
             ],
             "attributes": [
                 {
@@ -1579,30 +1579,30 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600523192731.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902387264d3b816f63acde7.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902387264d3b816f63ace10.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902387264d3b816f63ace10.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902387364d3b816f63ace51.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902387364d3b816f63ace51.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902387364d3b816f63ace9d.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902387364d3b816f63ace9d.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902387364d3b816f63aced5.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902387364d3b816f63aced5.jpg"
                 }
             ],
             "category_id": "ebe74201-e046-46a6-be82-c4ac7b3d712b",
@@ -1645,17 +1645,17 @@
                     {
                         "vendor_id": "952d48c6-d930-463d-8cb6-6058cbb52b0a",
                         "name": "Hawwaj, Abu Fatira TMP, West Abu Fetera Small Indust",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/HAWWAJ_LOGO_637277563291821040.jpg"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/HAWWAJ_LOGO_637277563291821040.jpg"
                     },
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=33995d6c-5b00-48ef-b6b1-c2f307bc8547&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=33995d6c-5b00-48ef-b6b1-c2f307bc8547&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "72a3ac1f-90cb-48d9-8dea-07501f9d01da",
@@ -1685,10 +1685,10 @@
                 "mascara_mp"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce5.jpeg",
-                "https://talabat.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678cfb.jpeg",
-                "https://talabat.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678d33.jpeg",
-                "https://talabat.dhmedia.io/image/product-information-management/683eba8b9d4601c49d678d56.jpeg"
+                "https://sanad.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce5.jpeg",
+                "https://sanad.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678cfb.jpeg",
+                "https://sanad.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678d33.jpeg",
+                "https://sanad.dhmedia.io/image/product-information-management/683eba8b9d4601c49d678d56.jpeg"
             ],
             "attributes": [
                 {
@@ -1867,19 +1867,19 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "1 Piece",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce5.jpeg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce5.jpeg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce5.jpeg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce5.jpeg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678cfb.jpeg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678cfb.jpeg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678d33.jpeg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678d33.jpeg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683eba8b9d4601c49d678d56.jpeg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683eba8b9d4601c49d678d56.jpeg"
                 }
             ],
             "category_id": "ff04621b-ef6e-4076-ba68-2c14ef3473df",
@@ -1923,12 +1923,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=72a3ac1f-90cb-48d9-8dea-07501f9d01da&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=72a3ac1f-90cb-48d9-8dea-07501f9d01da&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "88beb550-723a-4a6e-bd0d-c9c6ed7e7829",
@@ -1958,10 +1958,10 @@
                 "mascara_mp"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/68c29a175d9e5c3043f77ca5.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68c29a185d9e5c3043f77ceb.jpeg",
-                "https://talabat.dhmedia.io/image/product-information-management/68c29a1a5d9e5c3043f77dc8.jpeg",
-                "https://talabat.dhmedia.io/image/product-information-management/68c29a1b5d9e5c3043f77e05.jpeg"
+                "https://sanad.dhmedia.io/image/product-information-management/68c29a175d9e5c3043f77ca5.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68c29a185d9e5c3043f77ceb.jpeg",
+                "https://sanad.dhmedia.io/image/product-information-management/68c29a1a5d9e5c3043f77dc8.jpeg",
+                "https://sanad.dhmedia.io/image/product-information-management/68c29a1b5d9e5c3043f77e05.jpeg"
             ],
             "attributes": [
                 {
@@ -2145,23 +2145,23 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68c29a175d9e5c3043f77ca5.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68c29a175d9e5c3043f77ca5.jpg"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68c29a175d9e5c3043f77ca5.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/68c29a175d9e5c3043f77ca5.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68c29a175d9e5c3043f77ca5.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68c29a175d9e5c3043f77ca5.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68c29a185d9e5c3043f77ceb.jpeg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68c29a185d9e5c3043f77ceb.jpeg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68c29a1a5d9e5c3043f77dc8.jpeg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68c29a1a5d9e5c3043f77dc8.jpeg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68c29a1b5d9e5c3043f77e05.jpeg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68c29a1b5d9e5c3043f77e05.jpeg"
                 }
             ],
             "category_id": "ff04621b-ef6e-4076-ba68-2c14ef3473df",
@@ -2205,12 +2205,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=88beb550-723a-4a6e-bd0d-c9c6ed7e7829&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=88beb550-723a-4a6e-bd0d-c9c6ed7e7829&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "9b7c3e34-44aa-4baf-8d5a-3fd12e31730c",
@@ -2240,10 +2240,10 @@
                 "skincare_vlp"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/67a31d4f6be5b0be72812819.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/67179d924b7b0fa6bb8af5ea.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/67179d934b7b0fa6bb8af5eb.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/67179d944b7b0fa6bb8af5ec.JPG"
+                "https://sanad.dhmedia.io/image/product-information-management/67a31d4f6be5b0be72812819.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/67179d924b7b0fa6bb8af5ea.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/67179d934b7b0fa6bb8af5eb.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/67179d944b7b0fa6bb8af5ec.JPG"
             ],
             "attributes": [
                 {
@@ -2422,19 +2422,19 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "15 ml",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/67a31d4f6be5b0be72812819.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/67a31d4f6be5b0be72812819.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/67a31d4f6be5b0be72812819.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/67a31d4f6be5b0be72812819.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/67179d924b7b0fa6bb8af5ea.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/67179d924b7b0fa6bb8af5ea.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/67179d934b7b0fa6bb8af5eb.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/67179d934b7b0fa6bb8af5eb.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/67179d944b7b0fa6bb8af5ec.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/67179d944b7b0fa6bb8af5ec.JPG"
                 }
             ],
             "category_id": "0d2ad18c-1c11-4cf4-a795-e5f8267c4475",
@@ -2478,12 +2478,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=9b7c3e34-44aa-4baf-8d5a-3fd12e31730c&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=9b7c3e34-44aa-4baf-8d5a-3fd12e31730c&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "e8f41a9b-582e-4fa7-9a52-3f33304645bc",
@@ -2512,11 +2512,11 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/670d0fdd628b3c65fad7cc57.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/670d0fde628b3c65fad7cc58",
-                "https://talabat.dhmedia.io/image/product-information-management/670d0fdf628b3c65fad7cc59.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/670d0fdf628b3c65fad7cc5a",
-                "https://talabat.dhmedia.io/image/product-information-management/670d0fe0628b3c65fad7cc5b"
+                "https://sanad.dhmedia.io/image/product-information-management/670d0fdd628b3c65fad7cc57.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/670d0fde628b3c65fad7cc58",
+                "https://sanad.dhmedia.io/image/product-information-management/670d0fdf628b3c65fad7cc59.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/670d0fdf628b3c65fad7cc5a",
+                "https://sanad.dhmedia.io/image/product-information-management/670d0fe0628b3c65fad7cc5b"
             ],
             "attributes": [
                 {
@@ -2690,22 +2690,22 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "1 Piece",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/670d0fdd628b3c65fad7cc57.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/670d0fdd628b3c65fad7cc57.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/670d0fdd628b3c65fad7cc57.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/670d0fdd628b3c65fad7cc57.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/670d0fde628b3c65fad7cc58"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/670d0fde628b3c65fad7cc58"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/670d0fdf628b3c65fad7cc59.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/670d0fdf628b3c65fad7cc59.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/670d0fdf628b3c65fad7cc5a"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/670d0fdf628b3c65fad7cc5a"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/670d0fe0628b3c65fad7cc5b"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/670d0fe0628b3c65fad7cc5b"
                 }
             ],
             "category_id": "ebe74201-e046-46a6-be82-c4ac7b3d712b",
@@ -2748,12 +2748,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=e8f41a9b-582e-4fa7-9a52-3f33304645bc&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=e8f41a9b-582e-4fa7-9a52-3f33304645bc&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "3d7a6598-4841-4350-980c-3cb1347f91ac",
@@ -2782,10 +2782,10 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68df7d09cfef70d93a2371f7.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68df7d09cfef70d93a2371f8.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371f9.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68df7d09cfef70d93a2371f7.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68df7d09cfef70d93a2371f8.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371f9.jpg"
             ],
             "attributes": [
                 {
@@ -2969,31 +2969,31 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7d09cfef70d93a2371f7.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7d09cfef70d93a2371f7.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7d09cfef70d93a2371f8.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7d09cfef70d93a2371f8.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371f9.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371f9.jpg"
                 }
             ],
             "category_id": "d941e51b-c079-4872-9381-a64fc14ab445",
@@ -3037,12 +3037,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=3d7a6598-4841-4350-980c-3cb1347f91ac&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=3d7a6598-4841-4350-980c-3cb1347f91ac&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "10dd2f2e-6760-472a-a77e-488ea4e25301",
@@ -3071,9 +3071,9 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/6902381a64d3b816f63ab712.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/6902381b64d3b816f63ab71d.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/6902381b64d3b816f63ab790.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/6902381a64d3b816f63ab712.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/6902381b64d3b816f63ab71d.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/6902381b64d3b816f63ab790.jpg"
             ],
             "attributes": [
                 {
@@ -3247,16 +3247,16 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "1 Piece",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902381a64d3b816f63ab712.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/6902381a64d3b816f63ab712.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902381a64d3b816f63ab712.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902381a64d3b816f63ab712.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902381b64d3b816f63ab71d.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902381b64d3b816f63ab71d.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902381b64d3b816f63ab790.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902381b64d3b816f63ab790.jpg"
                 }
             ],
             "category_id": "ebe74201-e046-46a6-be82-c4ac7b3d712b",
@@ -3299,12 +3299,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=10dd2f2e-6760-472a-a77e-488ea4e25301&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=10dd2f2e-6760-472a-a77e-488ea4e25301&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "ace5ef04-f443-4d2f-8843-6856ef794fd3",
@@ -3333,10 +3333,10 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a2371ff.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a237200.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a237201.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a2371ff.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a237200.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a237201.jpg"
             ],
             "attributes": [
                 {
@@ -3520,31 +3520,31 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a2371ff.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a2371ff.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a237200.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a237200.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a237201.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0bcfef70d93a237201.jpg"
                 }
             ],
             "category_id": "d941e51b-c079-4872-9381-a64fc14ab445",
@@ -3588,12 +3588,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=ace5ef04-f443-4d2f-8843-6856ef794fd3&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=ace5ef04-f443-4d2f-8843-6856ef794fd3&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "8439ec7d-9308-417d-b508-ec02979dbfd7",
@@ -3622,10 +3622,10 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ec1.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ee1.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/6902378a64d3b816f63a9f0f.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ec1.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ee1.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/6902378a64d3b816f63a9f0f.jpg"
             ],
             "attributes": [
                 {
@@ -3809,31 +3809,31 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7d08cfef70d93a2371f6.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68df7d0acfef70d93a2371fe.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ea5.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ec1.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ec1.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ee1.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902378964d3b816f63a9ee1.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/6902378a64d3b816f63a9f0f.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/6902378a64d3b816f63a9f0f.jpg"
                 }
             ],
             "category_id": "d941e51b-c079-4872-9381-a64fc14ab445",
@@ -3877,12 +3877,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=8439ec7d-9308-417d-b508-ec02979dbfd7&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=8439ec7d-9308-417d-b508-ec02979dbfd7&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "f0915d05-299d-4eeb-a4e9-951aa267597b",
@@ -3911,12 +3911,12 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v1.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v2.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v3.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v4.jpg",
-                "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v5.jpg"
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v1.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v2.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v3.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v4.jpg",
+                "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v5.jpg"
             ],
             "attributes": [
                 {
@@ -4090,25 +4090,25 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "1 Piece",
-            "image_url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v1.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v1.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v2.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v2.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v3.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v3.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v4.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v4.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v5.jpg"
+                    "url": "https://sanad.dhmedia.io/image/darkstores/groceries-catalog/products-uae/UAE_3600522599388v5.jpg"
                 }
             ],
             "category_id": "ebe74201-e046-46a6-be82-c4ac7b3d712b",
@@ -4151,12 +4151,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=f0915d05-299d-4eeb-a4e9-951aa267597b&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=f0915d05-299d-4eeb-a4e9-951aa267597b&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "75b58302-1448-40c9-bf2f-3df924a4728f",
@@ -4186,10 +4186,10 @@
                 "mascara_mp"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce8.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678cfe.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/683eba8b9d4601c49d678d4a.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/683eba8c9d4601c49d678d8d.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce8.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678cfe.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/683eba8b9d4601c49d678d4a.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/683eba8c9d4601c49d678d8d.jpg"
             ],
             "attributes": [
                 {
@@ -4368,19 +4368,19 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "12 ml",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce8.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce8.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce8.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683eba899d4601c49d678ce8.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678cfe.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683eba8a9d4601c49d678cfe.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683eba8b9d4601c49d678d4a.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683eba8b9d4601c49d678d4a.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683eba8c9d4601c49d678d8d.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683eba8c9d4601c49d678d8d.jpg"
                 }
             ],
             "category_id": "ff04621b-ef6e-4076-ba68-2c14ef3473df",
@@ -4424,12 +4424,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=75b58302-1448-40c9-bf2f-3df924a4728f&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=75b58302-1448-40c9-bf2f-3df924a4728f&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "934d0fae-d552-4cd1-81ae-b3faa362ee2d",
@@ -4459,8 +4459,8 @@
                 "mascara_mp"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/68a34d9395cc9b36904cee6e.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68a34d9495cc9b36904ceebe.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/68a34d9395cc9b36904cee6e.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68a34d9495cc9b36904ceebe.jpg"
             ],
             "attributes": [
                 {
@@ -4639,13 +4639,13 @@
             "is_sponsored": false,
             "display_tags": [],
             "net_contents_description": "1 Piece",
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68a34d9395cc9b36904cee6e.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/68a34d9395cc9b36904cee6e.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68a34d9395cc9b36904cee6e.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68a34d9395cc9b36904cee6e.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68a34d9495cc9b36904ceebe.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68a34d9495cc9b36904ceebe.jpg"
                 }
             ],
             "category_id": "ff04621b-ef6e-4076-ba68-2c14ef3473df",
@@ -4689,12 +4689,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=934d0fae-d552-4cd1-81ae-b3faa362ee2d&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=934d0fae-d552-4cd1-81ae-b3faa362ee2d&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "be3b9b17-a7eb-4104-8d86-78ce5d6548fd",
@@ -4724,11 +4724,11 @@
                 "eyeshadow"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d179.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d17a.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17b.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17c.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17d.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d179.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d17a.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17b.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17c.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17d.jpg"
             ],
             "attributes": [
                 {
@@ -4912,34 +4912,34 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d179.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d179.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/683ebbe69d4601c49d67a7a5.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/683ebbe69d4601c49d67a7a5.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/683ebbe39d4601c49d67a79b.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/683ebbe39d4601c49d67a79b.jpg"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d179.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d179.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d179.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d179.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d17a.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68a3574b95cc9b369053d17a.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17b.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17b.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17c.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17c.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17d.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68a3574c95cc9b369053d17d.jpg"
                 }
             ],
             "category_id": "1087b94f-d2c7-408f-a398-9d35d2fa7959",
@@ -4983,12 +4983,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=be3b9b17-a7eb-4104-8d86-78ce5d6548fd&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=be3b9b17-a7eb-4104-8d86-78ce5d6548fd&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "4878519f-662d-46e1-908d-1a2f4472fb5c",
@@ -5017,7 +5017,7 @@
                 "lipmakeup"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/683c379df578ac99193a92b1.jpg"
+                "https://sanad.dhmedia.io/image/product-information-management/683c379df578ac99193a92b1.jpg"
             ],
             "attributes": [
                 {
@@ -5201,14 +5201,14 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/683c379df578ac99193a92b1.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/683c379df578ac99193a92b1.jpg"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/683c379df578ac99193a92b1.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/683c379df578ac99193a92b1.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/683c379df578ac99193a92b1.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/683c379df578ac99193a92b1.jpg"
                 }
             ],
             "category_id": "ab835646-483e-45d6-a7a7-95ae75d702a1",
@@ -5252,12 +5252,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=4878519f-662d-46e1-908d-1a2f4472fb5c&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=4878519f-662d-46e1-908d-1a2f4472fb5c&shopClickOrigin=deeplink&multiVendor=true"
         },
         {
             "id": "4ddad8df-298d-4686-83db-8e7e0ac16ae6",
@@ -5286,14 +5286,14 @@
                 "orangefridayy1"
             ],
             "urls": [
-                "https://talabat.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1be.jpg",
-                "https://talabat.dhmedia.io/image/product-information-management/68b00d93b0fee7b1381ee1c4.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/68b00d94b0fee7b1381ee1c8.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/68b00d95b0fee7b1381ee1cd.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/68b00d95b0fee7b1381ee1d2.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/68b00d96b0fee7b1381ee1d7.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/68b00d97b0fee7b1381ee1dc.JPG",
-                "https://talabat.dhmedia.io/image/product-information-management/68b00d98b0fee7b1381ee1e1.JPG"
+                "https://sanad.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1be.jpg",
+                "https://sanad.dhmedia.io/image/product-information-management/68b00d93b0fee7b1381ee1c4.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/68b00d94b0fee7b1381ee1c8.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/68b00d95b0fee7b1381ee1cd.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/68b00d95b0fee7b1381ee1d2.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/68b00d96b0fee7b1381ee1d7.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/68b00d97b0fee7b1381ee1dc.JPG",
+                "https://sanad.dhmedia.io/image/product-information-management/68b00d98b0fee7b1381ee1e1.JPG"
             ],
             "attributes": [
                 {
@@ -5477,55 +5477,55 @@
                 "products": [
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1be.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1be.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1c1.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1c1.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1bf.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1bf.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/692c211ceb92e636ec01e86b.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/692c211ceb92e636ec01e86b.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1c0.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1c0.jpg"
                     },
                     {
                         "country_code": "",
-                        "image_url": "https://talabat.dhmedia.io/image/product-information-management/68ccfd0cf45c35f9e6c40d39.jpg"
+                        "image_url": "https://sanad.dhmedia.io/image/product-information-management/68ccfd0cf45c35f9e6c40d39.jpg"
                     }
                 ]
             },
-            "image_url": "https://talabat.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1be.jpg",
+            "image_url": "https://sanad.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1be.jpg",
             "image_urls": [
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1be.jpg"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68b00d92b0fee7b1381ee1be.jpg"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68b00d93b0fee7b1381ee1c4.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68b00d93b0fee7b1381ee1c4.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68b00d94b0fee7b1381ee1c8.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68b00d94b0fee7b1381ee1c8.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68b00d95b0fee7b1381ee1cd.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68b00d95b0fee7b1381ee1cd.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68b00d95b0fee7b1381ee1d2.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68b00d95b0fee7b1381ee1d2.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68b00d96b0fee7b1381ee1d7.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68b00d96b0fee7b1381ee1d7.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68b00d97b0fee7b1381ee1dc.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68b00d97b0fee7b1381ee1dc.JPG"
                 },
                 {
-                    "url": "https://talabat.dhmedia.io/image/product-information-management/68b00d98b0fee7b1381ee1e1.JPG"
+                    "url": "https://sanad.dhmedia.io/image/product-information-management/68b00d98b0fee7b1381ee1e1.JPG"
                 }
             ],
             "category_id": "9745a7e7-9bb9-491e-a042-c309ed076949",
@@ -5569,12 +5569,12 @@
                     {
                         "vendor_id": "a9ea3e3d-5ad5-4840-b030-1064def6e3f6",
                         "name": "Centrepoint Beauty, Kuwait City",
-                        "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
+                        "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/NEW_LS_at_CP_Logos_TRANSP638956022746706797.png"
                     }
                 ]
             },
             "discount": 0,
-            "deeplink": "talabat://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=4ddad8df-298d-4686-83db-8e7e0ac16ae6&shopClickOrigin=deeplink&multiVendor=true"
+            "deeplink": "sanad://qcommerce/branches/a9ea3e3d-5ad5-4840-b030-1064def6e3f6/product?eventOrigin=brand_product_listing&productSku=4ddad8df-298d-4686-83db-8e7e0ac16ae6&shopClickOrigin=deeplink&multiVendor=true"
         }
     ],
     "page_info": {
@@ -5584,7 +5584,7 @@
     "filters": {
         "categories": []
     },
-    "background_image_url": "https://images.dhmedia.io/image/talabat/Beauty/brands/backgrounds/l_oreal_paris_en.png",
+    "background_image_url": "https://images.dhmedia.io/image/sanad/Beauty/brands/backgrounds/l_oreal_paris_en.png",
     "background_color": "",
     "attribute_filters": [
     {

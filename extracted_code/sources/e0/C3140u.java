@@ -3,7 +3,7 @@ package e0;
 import V3.C0989t;
 import a1.AbstractC1115o;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import g0.AbstractC3340o;
 import h0.C3497m0;
 import h0.C3498n;

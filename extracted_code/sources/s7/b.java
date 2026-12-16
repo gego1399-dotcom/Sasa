@@ -12,7 +12,7 @@ import com.checkout.components.interfaces.error.CheckoutErrorCode;
 import com.checkout.components.interfaces.error.CheckoutErrorDetails;
 import com.checkout.components.interfaces.model.CardCvvComponentConfig;
 import com.checkout.components.interfaces.model.ComponentName;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3497m0;
 import h0.C3507s;
 import h0.InterfaceC3500o;

@@ -20,7 +20,7 @@ import android.view.Window;
 import android.view.WindowInsets;
 import android.widget.OverScroller;
 import androidx.recyclerview.widget.LinearLayoutManager;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.WeakHashMap;
 import l.C4093L;
 import p.C4552j;

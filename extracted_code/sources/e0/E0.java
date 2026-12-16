@@ -12,7 +12,7 @@ import S0.C0876k;
 import S0.InterfaceC0877l;
 import a1.AbstractC1115o;
 import androidx.compose.foundation.layout.HorizontalAlignElement;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3474b;
 import h0.C3498n;
 import h0.C3507s;

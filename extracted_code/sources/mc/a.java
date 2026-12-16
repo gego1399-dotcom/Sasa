@@ -1,7 +1,7 @@
 package Mc;
 
 import android.content.Context;
-import com.talabat.R;
+import com.sanad.R;
 import kc.d;
 import x8.AbstractC5192a;
 

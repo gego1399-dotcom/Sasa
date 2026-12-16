@@ -30,24 +30,24 @@ public final class B extends MultiAutoCompleteTextView {
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public B(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, com.talabat.R.attr.autoCompleteTextViewStyle);
+        super(context, attributeSet, com.sanad.R.attr.autoCompleteTextViewStyle);
         Y0.a(context);
         X0.a(this, getContext());
-        com.google.android.gms.auth.api.signin.internal.i J10 = com.google.android.gms.auth.api.signin.internal.i.J(getContext(), attributeSet, f20335d, com.talabat.R.attr.autoCompleteTextViewStyle);
+        com.google.android.gms.auth.api.signin.internal.i J10 = com.google.android.gms.auth.api.signin.internal.i.J(getContext(), attributeSet, f20335d, com.sanad.R.attr.autoCompleteTextViewStyle);
         if (((TypedArray) J10.f28678c).hasValue(0)) {
             setDropDownBackgroundDrawable(J10.z(0));
         }
         J10.K();
         C1251s c1251s = new C1251s(this);
         this.f20336a = c1251s;
-        c1251s.d(attributeSet, com.talabat.R.attr.autoCompleteTextViewStyle);
+        c1251s.d(attributeSet, com.sanad.R.attr.autoCompleteTextViewStyle);
         C1217a0 c1217a0 = new C1217a0(this);
         this.f20337b = c1217a0;
-        c1217a0.f(attributeSet, com.talabat.R.attr.autoCompleteTextViewStyle);
+        c1217a0.f(attributeSet, com.sanad.R.attr.autoCompleteTextViewStyle);
         c1217a0.b();
         C1261x c1261x = new C1261x(this);
         this.f20338c = c1261x;
-        c1261x.b(attributeSet, com.talabat.R.attr.autoCompleteTextViewStyle);
+        c1261x.b(attributeSet, com.sanad.R.attr.autoCompleteTextViewStyle);
         KeyListener keyListener = getKeyListener();
         if (keyListener instanceof NumberKeyListener) {
             return;

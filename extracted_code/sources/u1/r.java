@@ -15,7 +15,7 @@ import androidx.lifecycle.Z;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import com.google.android.material.card.MaterialCardView;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import e0.C3130o0;
 import h0.AbstractC3510v;
 import h0.C3497m0;

@@ -2,7 +2,7 @@
     "timestamp": "2026-02-06T07:59:06.8472662+00:00",
     "hasserror": false,
     "error": null,
-    "base_url": "https://images.deliveryhero.io/image/talabat/",
+    "base_url": "https://images.deliveryhero.io/image/sanad/",
     "result": {
         "delivery_mode": null,
         "vendors": [
@@ -82,7 +82,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 775995,
@@ -151,7 +151,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -220,7 +220,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -242,7 +242,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 660984,
@@ -311,7 +311,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -340,7 +340,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 660983,
@@ -409,7 +409,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -438,7 +438,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 676045,
@@ -502,7 +502,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -524,7 +524,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 661007,
@@ -588,7 +588,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -610,7 +610,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 661011,
@@ -674,7 +674,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -696,7 +696,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 682317,
@@ -760,7 +760,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -789,7 +789,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 666945,
@@ -853,7 +853,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -875,7 +875,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 661042,
@@ -939,7 +939,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -961,7 +961,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 722902,
@@ -1025,7 +1025,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1047,7 +1047,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 661069,
@@ -1116,7 +1116,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1145,7 +1145,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 673268,
@@ -1214,7 +1214,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1236,7 +1236,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 744693,
@@ -1305,7 +1305,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1327,7 +1327,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 704908,
@@ -1391,7 +1391,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1413,7 +1413,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 661078,
@@ -1482,7 +1482,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1511,7 +1511,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 716139,
@@ -1580,7 +1580,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1602,7 +1602,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 661062,
@@ -1671,7 +1671,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1693,7 +1693,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 725769,
@@ -1757,7 +1757,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1779,7 +1779,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 708675,
@@ -1843,7 +1843,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1865,7 +1865,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 691562,
@@ -1934,7 +1934,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -1956,7 +1956,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 704909,
@@ -2025,7 +2025,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -2047,7 +2047,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 672786,
@@ -2111,7 +2111,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -2133,7 +2133,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 721930,
@@ -2202,7 +2202,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -2231,7 +2231,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 723926,
@@ -2263,7 +2263,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 660984,
@@ -2341,7 +2341,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -2353,7 +2353,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -2444,7 +2444,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -2456,7 +2456,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -2485,7 +2485,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 699895,
@@ -2574,7 +2574,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -2586,7 +2586,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -2608,7 +2608,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 722864,
@@ -2640,7 +2640,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 699895,
@@ -2708,7 +2708,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -2730,7 +2730,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 602225,
@@ -2788,7 +2788,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -2810,7 +2810,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 50868,
@@ -2905,7 +2905,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 719126,
@@ -2982,7 +2982,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 786631,
@@ -3055,7 +3055,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -3077,7 +3077,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 755287,
@@ -3140,7 +3140,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -3162,7 +3162,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 696434,
@@ -3255,7 +3255,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 49034,
@@ -3334,7 +3334,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 769734,
@@ -3402,7 +3402,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -3424,7 +3424,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 777614,
@@ -3496,7 +3496,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 706818,
@@ -3595,7 +3595,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 747627,
@@ -3673,7 +3673,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -3764,7 +3764,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -3793,7 +3793,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 625166,
@@ -3881,7 +3881,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 753364,
@@ -3913,7 +3913,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 625166,
@@ -3990,7 +3990,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 637674,
@@ -4063,7 +4063,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -4085,7 +4085,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 760008,
@@ -4148,7 +4148,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -4160,7 +4160,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -4229,7 +4229,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -4241,7 +4241,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -4263,7 +4263,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 20625,
@@ -4337,7 +4337,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -4349,7 +4349,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -4371,7 +4371,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 740548,
@@ -4403,7 +4403,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 20625,
@@ -4471,7 +4471,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -4493,7 +4493,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 703082,
@@ -4585,7 +4585,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 751486,
@@ -4648,7 +4648,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -4670,7 +4670,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 727320,
@@ -4742,7 +4742,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 769298,
@@ -4815,7 +4815,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -4837,7 +4837,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 32880,
@@ -4905,7 +4905,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -4927,7 +4927,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 751124,
@@ -5019,7 +5019,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 727790,
@@ -5082,7 +5082,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -5151,7 +5151,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -5173,7 +5173,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 633275,
@@ -5251,7 +5251,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 716717,
@@ -5329,7 +5329,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": false,
+                                    "is_sanad_pro": false,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 750202,
@@ -5361,7 +5361,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 633275,
@@ -5419,7 +5419,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -5431,7 +5431,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -5453,7 +5453,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 607157,
@@ -5526,7 +5526,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -5548,7 +5548,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 758266,
@@ -5620,7 +5620,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 685226,
@@ -5748,7 +5748,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 50313,
@@ -5831,7 +5831,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 744311,
@@ -5904,7 +5904,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 734661,
@@ -5936,7 +5936,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 50313,
@@ -6004,7 +6004,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -6026,7 +6026,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 781765,
@@ -6128,7 +6128,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 745818,
@@ -6225,7 +6225,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 747664,
@@ -6313,7 +6313,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -6407,7 +6407,7 @@
                                             "textColor": "FFFFFF",
                                             "backgroundColor": "030CCB",
                                             "icon": {
-                                                "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                                                "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                                                 "color": "",
                                                 "size": 16
                                             }
@@ -6429,7 +6429,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 734603,
@@ -6527,7 +6527,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 766023,
@@ -6559,7 +6559,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 734603,
@@ -6622,7 +6622,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -6644,7 +6644,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 767265,
@@ -6731,7 +6731,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 766933,
@@ -6798,7 +6798,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 647456,
@@ -6892,7 +6892,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 752199,
@@ -6974,7 +6974,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 725016,
@@ -7052,7 +7052,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -7074,7 +7074,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 734866,
@@ -7152,7 +7152,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -7181,7 +7181,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 648508,
@@ -7234,7 +7234,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -7256,7 +7256,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 723397,
@@ -7394,7 +7394,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 735367,
@@ -7489,7 +7489,7 @@
                                     "is_grl_enabled": false,
                                     "is_dark_store": false,
                                     "is_tgo": true,
-                                    "is_talabat_pro": true,
+                                    "is_sanad_pro": true,
                                     "is_migrated": false,
                                     "menu_type": 1,
                                     "vendor_id": 650433,
@@ -7521,7 +7521,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 735367,
@@ -7588,7 +7588,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 729744,
@@ -7645,7 +7645,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 790309,
@@ -7732,7 +7732,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 761485,
@@ -7815,7 +7815,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -7837,7 +7837,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 724437,
@@ -7900,7 +7900,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -7922,7 +7922,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 34838,
@@ -8000,7 +8000,7 @@
                         "textColor": "FFFFFF",
                         "backgroundColor": "030CCB",
                         "icon": {
-                            "url": "https://images.deliveryhero.io/image/talabat/vendor-list/tags/pro.svg",
+                            "url": "https://images.deliveryhero.io/image/sanad/vendor-list/tags/pro.svg",
                             "color": "",
                             "size": 16
                         }
@@ -8022,7 +8022,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": false,
+                "is_sanad_pro": false,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 731422,
@@ -8094,7 +8094,7 @@
                 "is_grl_enabled": false,
                 "is_dark_store": false,
                 "is_tgo": true,
-                "is_talabat_pro": true,
+                "is_sanad_pro": true,
                 "is_migrated": false,
                 "menu_type": 1,
                 "vendor_id": 716649,

@@ -10,7 +10,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ListAdapter;
 import android.widget.ListView;
-import com.talabat.R;
+import com.sanad.R;
 import java.lang.reflect.InvocationTargetException;
 
 /* renamed from: androidx.appcompat.widget.x0, reason: case insensitive filesystem */

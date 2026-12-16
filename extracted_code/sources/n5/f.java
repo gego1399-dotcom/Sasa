@@ -6,7 +6,7 @@ import android.net.Uri;
 import android.webkit.MimeTypeMap;
 import android.widget.ImageView;
 import androidx.recyclerview.widget.LinearLayoutManager;
-import com.talabat.R;
+import com.sanad.R;
 import g0.AbstractC3328c;
 import j5.t;
 import java.io.Closeable;

@@ -3,7 +3,7 @@ package T0;
 import android.view.View;
 import androidx.compose.ui.platform.AndroidComposeView;
 import androidx.compose.ui.platform.AndroidCompositionLocals_androidKt;
-import com.talabat.R;
+import com.sanad.R;
 import h0.C3474b;
 import h0.C3498n;
 import h0.C3507s;

@@ -6,7 +6,7 @@ import N8.c;
 import O7.g;
 import androidx.lifecycle.g0;
 import com.checkout.components.ui.model.CardScheme;
-import com.talabat.R;
+import com.sanad.R;
 import dl.J;
 import gl.l0;
 import h0.H0;

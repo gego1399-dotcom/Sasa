@@ -49,19 +49,19 @@
     },
     "vendor": {
         "chain_id": 25065,
-        "chain_name": "talabat mart",
+        "chain_name": "sanad mart",
         "global_id": "0d99e654-e7e8-467c-b401-883105d4873e",
         "is_dark_store": true,
         "is_migrated": false,
         "is_tgo": true,
         "is_tpro": true,
-        "logo": "https://images.deliveryhero.io/image/talabat/restaurants/Small_logo638731419411192097.jpg",
+        "logo": "https://images.deliveryhero.io/image/sanad/restaurants/Small_logo638731419411192097.jpg",
         "shop_type": "darkstores",
-        "talabat_id": 600398,
+        "sanad_id": 600398,
         "value_prop_tags": [
             "freshness_guaranteed"
         ],
-        "vendor_name": "talabat mart , Jumeirah 1",
+        "vendor_name": "sanad mart , Jumeirah 1",
         "vertical_type": 1
     }
 }

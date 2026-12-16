@@ -7,7 +7,7 @@ import androidx.lifecycle.i0;
 import com.checkout.address.di.AddressDIComponent;
 import com.checkout.address.model.StatePickerStyle;
 import com.checkout.components.interfaces.model.contact.Country;
-import com.talabat.R;
+import com.sanad.R;
 import kotlin.jvm.internal.Intrinsics;
 
 /* renamed from: h7.b, reason: case insensitive filesystem */

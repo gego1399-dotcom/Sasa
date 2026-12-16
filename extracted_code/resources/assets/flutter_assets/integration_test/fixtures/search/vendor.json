@@ -2,7 +2,7 @@
   "timestamp": "2025-11-05T07:57:52.6880297+00:00",
   "hasserror": false,
   "error": null,
-  "base_url": "https://images.deliveryhero.io/image/talabat/",
+  "base_url": "https://images.deliveryhero.io/image/sanad/",
   "result": {
     "delivery_mode": null,
     "vendors": [
@@ -49,7 +49,7 @@
         "is_grl_enabled": false,
         "is_dark_store": false,
         "is_tgo": true,
-        "is_talabat_pro": false,
+        "is_sanad_pro": false,
         "is_migrated": false,
         "menu_type": 1,
         "vendor_id": 673268,

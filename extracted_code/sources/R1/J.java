@@ -2,7 +2,7 @@ package R1;
 
 import android.os.Build;
 import android.view.View;
-import com.talabat.R;
+import com.sanad.R;
 
 /* loaded from: classes3.dex */
 public final class J {

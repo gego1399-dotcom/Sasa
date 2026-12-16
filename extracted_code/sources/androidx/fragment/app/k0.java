@@ -14,7 +14,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.lifecycle.EnumC1343q;
 import androidx.lifecycle.InterfaceC1349x;
-import com.talabat.R;
+import com.sanad.R;
 import e.C3077C;
 import e.InterfaceC3078D;
 import i.AbstractC3621h;

@@ -6,7 +6,7 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import androidx.recyclerview.widget.AbstractC1361e0;
 import androidx.recyclerview.widget.G0;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.Locale;
 
 /* loaded from: classes3.dex */

@@ -230,7 +230,7 @@ public final class h implements View.OnClickListener {
                 }
                 if (r22 != 0) {
                     activity = activity3;
-                    String string = activity.getString(com.talabat.R.string.dbenefitpay);
+                    String string = activity.getString(com.sanad.R.string.dbenefitpay);
                     linkedHashMap = linkedHashMap2;
                     linkedHashMap.put("mobi.foo.benefitdev", string);
                     str = string;
@@ -240,10 +240,10 @@ public final class h implements View.OnClickListener {
                     str = r22;
                 }
                 if (z5) {
-                    linkedHashMap.put("mobi.foo.benefittest", activity.getString(com.talabat.R.string.tbenefitpay));
+                    linkedHashMap.put("mobi.foo.benefittest", activity.getString(com.sanad.R.string.tbenefitpay));
                 }
                 if (z6) {
-                    linkedHashMap.put("mobi.foo.benefit", activity.getString(com.talabat.R.string.benefitpay));
+                    linkedHashMap.put("mobi.foo.benefit", activity.getString(com.sanad.R.string.benefitpay));
                 }
                 if (linkedHashMap.size() > 1) {
                     ArrayList arrayList3 = new ArrayList();
@@ -251,8 +251,8 @@ public final class h implements View.OnClickListener {
                     while (it2.hasNext()) {
                         arrayList3.add((String) it2.next());
                     }
-                    ArrayAdapter arrayAdapter = new ArrayAdapter(activity, com.talabat.R.layout.item_alert_dialog, arrayList3);
-                    C4100g c4100g = new C4100g(activity, com.talabat.R.style.MyAlertDialogTheme);
+                    ArrayAdapter arrayAdapter = new ArrayAdapter(activity, com.sanad.R.layout.item_alert_dialog, arrayList3);
+                    C4100g c4100g = new C4100g(activity, com.sanad.R.style.MyAlertDialogTheme);
                     Dl.d dVar = new Dl.d(gVar, arrayList3);
                     C4097d c4097d = c4100g.f51108a;
                     c4097d.m = arrayAdapter;

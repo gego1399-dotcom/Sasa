@@ -3,7 +3,7 @@ package y4;
 import android.animation.ObjectAnimator;
 import android.view.View;
 import com.huawei.hms.maps.model.BitmapDescriptorFactory;
-import com.talabat.R;
+import com.sanad.R;
 import java.util.HashMap;
 
 /* renamed from: y4.h, reason: case insensitive filesystem */

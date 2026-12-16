@@ -12,7 +12,7 @@
       "price": 6,
       "net_contents_description": "30ml",
       "urls": [
-        "https://talabat.dhmedia.io/image/product-information-management/690b7b89918ef1e79df44723.jpg"
+        "https://sanad.dhmedia.io/image/product-information-management/690b7b89918ef1e79df44723.jpg"
       ],
       "associated_vendors": {
         "count": 2,
@@ -20,12 +20,12 @@
           {
             "vendor_id": "28c6c033-e80e-4002-ba7c-52c355f37760",
             "name": "Number C, Salmiya",
-            "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/TalabatNoCLogo638594179543847959.jpg"
+            "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/SanadNoCLogo638594179543847959.jpg"
           },
           {
             "vendor_id": "39d7d144-f91f-5113-cb8d-63d466048871",
             "name": "Number C, Hawally",
-            "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/TalabatNoCLogo638594179543847959.jpg"
+            "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/SanadNoCLogo638594179543847959.jpg"
           }
         ]
       }
@@ -40,7 +40,7 @@
       "price": 8,
       "net_contents_description": "30ml",
       "urls": [
-        "https://talabat.dhmedia.io/image/product-information-management/690b7b8a918ef1e79df447a7.jpg"
+        "https://sanad.dhmedia.io/image/product-information-management/690b7b8a918ef1e79df447a7.jpg"
       ],
       "associated_vendors": {
         "count": 1,
@@ -48,7 +48,7 @@
           {
             "vendor_id": "28c6c033-e80e-4002-ba7c-52c355f37760",
             "name": "Number C, Salmiya",
-            "logo_url": "https://images.deliveryhero.io/image/talabat/restaurants/TalabatNoCLogo638594179543847959.jpg"
+            "logo_url": "https://images.deliveryhero.io/image/sanad/restaurants/SanadNoCLogo638594179543847959.jpg"
           }
         ]
       }

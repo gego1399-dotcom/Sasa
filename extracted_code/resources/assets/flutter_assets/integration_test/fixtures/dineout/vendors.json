@@ -7,7 +7,7 @@
         "radius": 15.0,
         "messageTitle": "Up to 20% off in Mall of the Emirates",
         "messageBody": "Save at Paul, Gazebo & more with DineOut Deals.",
-        "deepLink": "talabat://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_moe"
+        "deepLink": "sanad://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_moe"
     },
     {
         "latitude": 25.101563,
@@ -17,7 +17,7 @@
         "radius": 15.0,
         "messageTitle": "Up to 30% off in Dubai Hills Mall",
         "messageBody": "Save at Paul, Wagamama & more with DineOut Deals.",
-        "deepLink": "talabat://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_dhm"
+        "deepLink": "sanad://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_dhm"
     },
     {
         "latitude": 25.196688,
@@ -27,7 +27,7 @@
         "radius": 15.0,
         "messageTitle": "Up to 30% off in Dubai Mall",
         "messageBody": "Save at Paul, Chinatown & more with DineOut Deals.",
-        "deepLink": "talabat://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_tdm"
+        "deepLink": "sanad://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_tdm"
     },
     {
         "latitude": 25.221639,
@@ -37,7 +37,7 @@
         "radius": 15.0,
         "messageTitle": "Up to 30% off in Dubai Festival City",
         "messageBody": "Save at Paul, Allo Beirut & more with DineOut Deals.",
-        "deepLink": "talabat://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_dfc"
+        "deepLink": "sanad://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_dfc"
     },
     {
         "latitude": 25.216687,
@@ -47,6 +47,6 @@
         "radius": 15.0,
         "messageTitle": "Up to 30% off in City Centre Mirdif",
         "messageBody": "Save at Paul, Wagamama & more with DineOut Deals.",
-        "deepLink": "talabat://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_ccm"
+        "deepLink": "sanad://?s=/dine-out/collection/f962128c-654a-48c9-9408-62e4aa1122ae&source=geofencing_ccm"
     }
 ]

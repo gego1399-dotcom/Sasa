@@ -6,7 +6,7 @@ import android.text.TextUtils;
 import com.google.android.gms.common.api.Status;
 import com.google.android.gms.common.internal.Preconditions;
 import com.google.android.gms.common.internal.StringResourceValueReader;
-import com.talabat.R;
+import com.sanad.R;
 
 @Deprecated
 /* loaded from: classes3.dex */
